@@ -1,0 +1,114 @@
+{
+ "path": "/glitter-tattoo-style",
+ "title": "Glitter Tattoo Style",
+ "docTitle": "Glitter Tattoo Style – Find Your Inspiration",
+ "hero": {
+  "title": "Glitter Tattoo Style",
+  "s": {
+   "backgroundColor": "rgb(103, 83, 233)",
+   "backgroundImage": "/wp-content/uploads/2025/02/Dark-Art-Photography.jpg",
+   "backgroundSize": "cover",
+   "backgroundPosition": "67% 31%",
+   "paddingTop": "100px",
+   "paddingLeft": "20px",
+   "paddingRight": "20px",
+   "color": "rgb(255, 255, 255)",
+   "overlay": "rgb(0, 0, 0)/0.6"
+  },
+  "ts": {
+   "color": "rgb(255, 255, 255)",
+   "fontFamily": "Yeseva One",
+   "fontSize": "60.8px",
+   "fontWeight": "400",
+   "lineHeight": "76.608px"
+  },
+  "h": 327
+ },
+ "blocks": [
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 100,
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "p",
+         "html": "Glitter tattoos bring a bold sense of glamour and playfulness to body art. Designed to mimic the look of real glitter shimmering under light, this style turns the skin into a canvas for sparkle, shine, and statement-making beauty. It is vibrant, eye-catching, and full of personality — perfect for those who want their tattoo to dazzle as much as it inspires.<br>This style creates the illusion of glitter using carefully placed highlights, dotwork, and fine color blending. Artists use contrasting tones, soft fades, and pinpoint white accents to replicate the textured sparkle of glitter flakes. The result is a tattoo that appears to shimmer, even though it is completely flat. When done right, it tricks the eye and feels as though the ink is catching light from every angle.",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/06/Glitter-1.png",
+         "w": 432,
+         "h": 432,
+         "alt": "",
+         "dw": 432,
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br><br>Glitter tattoos often feature playful and glamorous themes. Popular designs include hearts, bows, magical creatures, lip prints, cosmetics, stars, candy, cartoon elements, or cute script. The style is also used to add a shimmering effect to other tattoo designs — such as giving glitter to butterfly wings, makeup on a pin-up girl, or sparkle in a cosmic galaxy piece.<br>Color is the heart of glitter style. Artists often use bright pinks, purples, silvers, blues, and golds to build the illusion. Layering color gradients and adding small white dots or “sparkle flares” gives the tattoo that light-reflective, twinkling effect that defines the look.<br><br>Despite the visual softness and fun vibe, glitter tattoos require precision and artistic control. The highlights must be placed in the right spots to reflect believable lighting, and the layering must be done smoothly to maintain the illusion. It is a technical style wrapped in playful energy — lighthearted but highly skilled.<br>This style works beautifully on smaller areas of the body where the shimmer can stand out — wrists, ankles, shoulders, hands, or collarbones. It is also commonly used in decorative compositions like stickers, patch-style collections, or pop-art inspired pieces.",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/06/Glitter-2.png",
+         "w": 432,
+         "h": 432,
+         "alt": "",
+         "dw": 432,
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br><br>Glitter tattoos are a favorite among clients who love sparkle, fashion, and flair. They are perfect for those who want to celebrate their personality with ink that feels bold, feminine, joyful, or magical. Whether subtle or full of flash, glitter style tattoos shine with confidence and creativity.<br><br>A glitter tattoo is not just ink. It is energy, joy, and radiance captured on skin. For those who love to shine, this style turns the body into a living celebration of sparkle.",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "unknown": []
+}

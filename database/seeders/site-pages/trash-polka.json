@@ -1,0 +1,106 @@
+{
+ "path": "/trash-polka",
+ "title": "Trash Polka",
+ "docTitle": "Trash Polka – Find Your Inspiration",
+ "hero": {
+  "title": "Trash Polka",
+  "s": {
+   "backgroundColor": "rgb(103, 83, 233)",
+   "backgroundImage": "/wp-content/uploads/2025/02/Dark-Art-Photography.jpg",
+   "backgroundSize": "cover",
+   "backgroundPosition": "67% 31%",
+   "paddingTop": "100px",
+   "paddingLeft": "20px",
+   "paddingRight": "20px",
+   "color": "rgb(255, 255, 255)",
+   "overlay": "rgb(0, 0, 0)/0.6"
+  },
+  "ts": {
+   "color": "rgb(255, 255, 255)",
+   "fontFamily": "Yeseva One",
+   "fontSize": "60.8px",
+   "fontWeight": "400",
+   "lineHeight": "76.608px"
+  },
+  "h": 327
+ },
+ "blocks": [
+  {
+   "t": "p",
+   "html": "Explore the bold and distinctive tattoo style known as Trash Polka, originating in Eastern Europe and gaining popularity in the last two decades. This avant-garde approach combines black and red ink, blending abstract and realistic elements to create a visually striking and chaotic collage effect. Trash Polka designs often feature intricate geometric elements, photo-realistic components, and occasionally include lettering, covering expansive areas of the body.",
+   "m": [
+    0,
+    16
+   ]
+  },
+  {
+   "t": "img",
+   "src": "/wp-content/uploads/2025/01/styles_TrashPolka1.png",
+   "w": 750,
+   "h": 750,
+   "alt": "",
+   "dw": 750,
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "The genesis of Trash Polka is attributed to German tattoo artists Simone Pfaff and Volker Merschky, who established the style at their Bavarian studio, Buena Vista Tattoo Club, in the late 90s. This innovative tattoo style diverges from traditional ones, incorporating dissociative imagery—seemingly unrelated images that weaken the apparent meaning behind the tattoo’s imagery and its connection to the wearer.",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "Trash Polka tattoos may encompass common motifs like roses, wolves, lions, ships, flowers, and portraiture, presented in a realistic style. The inclusion of typewriter font for words creates a collage or ransom note effect. The juxtaposition of photo-realistic images with large contrasting black and red areas, resembling brush strokes or abstract shapes, characterizes Trash Polka.",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "img",
+   "src": "/wp-content/uploads/2025/01/styles_TrashPolka2.png",
+   "w": 750,
+   "h": 750,
+   "alt": "",
+   "dw": 750,
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "The name “Realistic Trash Polka” originally described the style, signifying a blend of realism, graphic lettering, and unity akin to a musical composition. Over time, the term “realistic” was dropped to avoid restricting the evolving nature of the style.",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "img",
+   "src": "/wp-content/uploads/2025/01/styles_Trashpolka3.png",
+   "w": 750,
+   "h": 750,
+   "alt": "",
+   "dw": 750,
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "Trash Polka aims to convey brutality, passion, and aggressiveness by uniting seemingly opposing elements into a cohesive final image. Those interested in this style should consider a large canvas, such as an arm or leg sleeve, to accommodate the small details inherent in Trash Polka, like typewriter font. Additionally, due to its unique characteristics, extra care should be taken to protect the tattoo from the sun to prevent blurring or fading over time. Now equipped with knowledge about Trash Polka tattoos, you’ve delved into a distinctive and cutting-edge realm of tattoo artistry.",
+   "m": [
+    16,
+    0
+   ]
+  }
+ ],
+ "unknown": []
+}

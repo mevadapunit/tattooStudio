@@ -1,0 +1,114 @@
+{
+ "path": "/oriental-tattoo-style",
+ "title": "Oriental Tattoo Style",
+ "docTitle": "Oriental Tattoo Style – Find Your Inspiration",
+ "hero": {
+  "title": "Oriental Tattoo Style",
+  "s": {
+   "backgroundColor": "rgb(103, 83, 233)",
+   "backgroundImage": "/wp-content/uploads/2025/02/Dark-Art-Photography.jpg",
+   "backgroundSize": "cover",
+   "backgroundPosition": "67% 31%",
+   "paddingTop": "100px",
+   "paddingLeft": "20px",
+   "paddingRight": "20px",
+   "color": "rgb(255, 255, 255)",
+   "overlay": "rgb(0, 0, 0)/0.6"
+  },
+  "ts": {
+   "color": "rgb(255, 255, 255)",
+   "fontFamily": "Yeseva One",
+   "fontSize": "60.8px",
+   "fontWeight": "400",
+   "lineHeight": "76.608px"
+  },
+  "h": 327
+ },
+ "blocks": [
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 100,
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "p",
+         "html": "Oriental tattoo style refers to the classical art traditions of East Asia — drawing primarily from Chinese, Japanese, and Korean visual symbolism, folklore, and brushwork. This style is known for its graceful lines, balanced composition, and rich cultural storytelling. It blends myth, nature, and philosophy into timeless pieces that flow beautifully with the body.<br>Influenced by ancient ink painting, scroll art, temple carvings, and traditional calligraphy, this tattoo style often features subjects such as dragons, koi fish, tigers, cranes, lotus flowers, peonies, waves, clouds, mountains, and spiritual figures. Each element holds symbolic meaning — whether it’s strength, wisdom, harmony, prosperity, or resilience.",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/06/Oriental-2.png",
+         "w": 432,
+         "h": 432,
+         "alt": "",
+         "dw": 432,
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br><br>Unlike Western traditional tattooing, which emphasizes bold outlines and solid fill, this style focuses on movement, flow, and composition. Designs are created to complement the shape of the body, wrapping naturally around the arms, legs, chest, or back like a living tapestry. The art breathes with the person wearing it.<br>Color is a defining feature. Rich reds, muted greens, golds, and charcoal black are commonly used, often paired with soft gradients and layered ink washes to mimic the look of brush-painted silk. Some designs stay purely in black and gray, using fine linework and negative space to capture a more subtle and refined aesthetic.<br><br>Artists who specialize in this style must be deeply familiar with the symbolic language and artistic principles of East Asian art. Balance, harmony, rhythm, and contrast are all essential to achieving the right feel. Many pieces are large-scale — sleeves, chest panels, and full-back compositions — designed to tell a story through imagery, posture, and flow.<br>While deeply rooted in tradition, this style also offers room for personal interpretation. Modern artists may blend classical themes with contemporary shading or fusion elements, allowing clients to honor heritage while expressing something uniquely their own.",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/06/Oriental-3.png",
+         "w": 432,
+         "h": 432,
+         "alt": "",
+         "dw": 432,
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br><br>This style is ideal for those who are drawn to Eastern philosophy, mythology, or visual storytelling. It carries a sense of grace, wisdom, and connection to something timeless and profound. Whether honoring ancestors, embracing symbolic meaning, or simply captivated by the beauty of the style, this tattoo tradition continues to inspire across cultures and generations.<br><br>A traditional East Asian tattoo is not just decoration. It is art in motion, culture in ink, and a bridge between spirit, story, and skin.",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "unknown": []
+}

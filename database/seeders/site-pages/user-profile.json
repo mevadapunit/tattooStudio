@@ -1,0 +1,38 @@
+{
+ "path": "/user-profile",
+ "title": "User Profile",
+ "docTitle": "User Profile – Find Your Inspiration",
+ "hero": {
+  "title": "User Profile",
+  "s": {
+   "backgroundColor": "rgb(103, 83, 233)",
+   "backgroundImage": "/wp-content/uploads/2025/02/Dark-Art-Photography.jpg",
+   "backgroundSize": "cover",
+   "backgroundPosition": "67% 31%",
+   "paddingTop": "100px",
+   "paddingLeft": "20px",
+   "paddingRight": "20px",
+   "color": "rgb(255, 255, 255)",
+   "overlay": "rgb(0, 0, 0)/0.6"
+  },
+  "ts": {
+   "color": "rgb(255, 255, 255)",
+   "fontFamily": "Yeseva One",
+   "fontSize": "60.8px",
+   "fontWeight": "400",
+   "lineHeight": "76.608px"
+  },
+  "h": 327
+ },
+ "blocks": [
+  {
+   "t": "p",
+   "html": "[em_profile]",
+   "m": [
+    0,
+    0
+   ]
+  }
+ ],
+ "unknown": []
+}

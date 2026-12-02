@@ -1,0 +1,188 @@
+{
+ "path": "/green-screen-tattoo",
+ "title": "Green Screen Tattoo",
+ "docTitle": "Green Screen Tattoo – Find Your Inspiration",
+ "hero": {
+  "title": "Green Screen Tattoo",
+  "s": {
+   "backgroundColor": "rgb(103, 83, 233)",
+   "backgroundImage": "/wp-content/uploads/2025/02/Dark-Art-Photography.jpg",
+   "backgroundSize": "cover",
+   "backgroundPosition": "67% 31%",
+   "paddingTop": "100px",
+   "paddingLeft": "20px",
+   "paddingRight": "20px",
+   "color": "rgb(255, 255, 255)",
+   "overlay": "rgb(0, 0, 0)/0.6"
+  },
+  "ts": {
+   "color": "rgb(255, 255, 255)",
+   "fontFamily": "Yeseva One",
+   "fontSize": "60.8px",
+   "fontWeight": "400",
+   "lineHeight": "76.608px"
+  },
+  "h": 327
+ },
+ "blocks": [
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 100,
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "p",
+         "html": "Green Screen Tattoos: A Futuristic Trend or Passing Fad?<br>A tattoo clip from 2018 has resurfaced and gone viral again, featuring none other than fan-favorite cartoon duo Rick and Morty. But the real showstopper? It wasn’t just a tattoo—it was a video!<br>Well… sort of.",
+         "s": {
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br>This mind-bending ink was created by tattoo artist Roy Lee Rowlett, who stumbled upon the concept of a “green screen tattoo” and decided to bring it to life. But is this the next big thing in tattoo artistry, or just a fleeting trend? Let’s break it down.",
+         "s": {
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/03/rick-and-morty-green-screen-tattoo.jpg",
+         "w": 959,
+         "h": 653,
+         "alt": "",
+         "dw": 959,
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br>How Does It Work?<br>If you’re picturing a high-tech, animated tattoo embedded in the skin, we hate to break the illusion. The magic behind green screen tattoos is the same technology Hollywood has used for years.",
+         "s": {
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br>In blockbuster movies like <em>Avengers: Endgame</em>, actors perform in front of a massive green screen, which is later replaced with digital effects. Now, thanks to smartphone apps, anyone can achieve a similar effect—no movie studio required.",
+         "s": {
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br>Here’s how it works: the tattoo is simply a patch of bright green ink. When recorded with a chroma key app, the green area is replaced with a video, like the <em>Rick and Morty</em> clip seen in the viral tattoo video.",
+         "s": {
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br>Why Green?<br>You might wonder—why green? The answer is practical rather than magical. Chroma key technology can technically filter out any color, but green was chosen because it’s the least likely to appear naturally in clothing, skin tones, or hair.<br>Imagine wearing a brown or black outfit—if those colors were used for chroma keying, parts of your body might disappear in the effect! Unless you plan on rocking neon green shirts daily, this color remains the safest bet.",
+         "s": {
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/03/nasa-green-screen-tattoo.jpg",
+         "w": 1080,
+         "h": 652,
+         "alt": "",
+         "dw": 1080,
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br>Is It Here to Stay?<br>So, should you rush out and get a green screen tattoo? That depends.<br>The good news? These tattoos are easy to get and don’t require special ink. Plus, with free or inexpensive chroma key apps, anyone can make their ink come to life on screen.",
+         "s": {
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "embed",
+         "src": "https://www.youtube.com/embed/WDHZ-rpyIV4?feature=oembed",
+         "h": 281,
+         "w": 500,
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br>The downside? Without a phone and the right app, it’s just a bright green splotch on your skin. It might wow friends at parties, but long-term appeal is questionable.<br>Like many viral tattoo trends, green screen ink is fun but may not stand the test of time. Would you get one? Let us know your thoughts!",
+         "s": {
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "unknown": []
+}

@@ -1,0 +1,259 @@
+{
+ "path": "/tattoos-on-famous-actors",
+ "title": "Tattoos on Famous Actors",
+ "docTitle": "Tattoos on Famous Actors – Find Your Inspiration",
+ "hero": {
+  "title": "Tattoos on Famous Actors",
+  "s": {
+   "backgroundColor": "rgb(103, 83, 233)",
+   "backgroundImage": "/wp-content/uploads/2025/02/Dark-Art-Photography.jpg",
+   "backgroundSize": "cover",
+   "backgroundPosition": "67% 31%",
+   "paddingTop": "100px",
+   "paddingLeft": "20px",
+   "paddingRight": "20px",
+   "color": "rgb(255, 255, 255)",
+   "overlay": "rgb(0, 0, 0)/0.6"
+  },
+  "ts": {
+   "color": "rgb(255, 255, 255)",
+   "fontFamily": "Yeseva One",
+   "fontSize": "60.8px",
+   "fontWeight": "400",
+   "lineHeight": "76.608px"
+  },
+  "h": 327
+ },
+ "blocks": [
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 100,
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "p",
+         "html": "The <em>John Wick</em> movies continue to soar in popularity, and it’s no surprise! With Keanu Reeves at the helm and a non-stop action-packed storyline, it’s a winning formula for an exciting movie experience.",
+         "s": {
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br>Recently, however, fans have been buzzing about something else: <em>John Wick’s</em> epic back tattoo! People are curious about its meaning and how it fits into the larger narrative of the movie.<br>If you’re intrigued, keep reading to dive into the symbolism behind John Wick’s tattoo and check out some of our favorite cinematic tattoos!",
+         "s": {
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br>The John Wick Tattoo",
+         "s": {
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/03/john-wick-tattoo.jpg",
+         "w": 1280,
+         "h": 754,
+         "alt": "",
+         "dw": 1172,
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br>John Wick’s back is adorned with several tattoos, but one of the most prominent images is the pair of praying hands located at the center. However, what really gets people talking is the phrase: “Fortis Fortuna Adiuvat.”",
+         "s": {
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br>The text is in Latin, but what does it really mean? There are a few interpretations:<br>A direct translation is “fortune favors the bold,” a classic saying often attributed to the poet Virgil. It conveys the idea that good things happen to those who take risks and act with courage.",
+         "s": {
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br>But some believe the Latin could mean something slightly different. For example, Mike Smith suggests it’s better interpreted as “Fortune will come to save the strong ones.” In this context, it refers to Fortuna, the Roman goddess of luck, favoring those who demonstrate strength and perseverance.<br>Now that we’ve decoded the John Wick tattoo, here are a few more of our favorite movie tattoos!",
+         "s": {
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br>Aquaman",
+         "s": {
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/03/aquaman-arm-tattoo.jpg",
+         "w": 1024,
+         "h": 718,
+         "alt": "",
+         "dw": 1024,
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br>We’ve previously shared our admiration for Jason Momoa’s tattoos in <em>Justice League</em> and <em>Aquaman</em>. His tattoos only seem to get cooler over time.<br>While he’s got more tattoos than you can count in a single viewing, our favorite is the forearm tattoo. According to Momoa, it represents interlacing shark teeth, symbolizing the spirit guardian of his family.",
+         "s": {
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br>From Dusk Till Dawn",
+         "s": {
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/03/clooney-tattoo.jpg",
+         "w": 960,
+         "h": 577,
+         "alt": "",
+         "dw": 960,
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br><br><em>From Dusk Till Dawn</em> is a wild movie—part vampire survival horror, part crime thriller. George Clooney plays a ruthless criminal who must face off against undead creatures.<br>In the film, Clooney’s character sports a giant tattoo running from his arm to his neck. While it’s often obscured by his clothes, it’s still visible enough to add a cool edge to his tough persona.",
+         "s": {
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br>Wanted",
+         "s": {
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/03/jolie-back-tattoo.jpg",
+         "w": 900,
+         "h": 543,
+         "alt": "",
+         "dw": 900,
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br><br>In <em>Wanted</em>, Angelina Jolie flaunts a range of tattoos. Fun fact: many of them were already on her body before filming, though a few were added for the role.<br>On her back, you can spot animal tattoos, sleek patterns, and some text. Her body had already been covered with meaningful ink before the movie, including “strength of will” in various languages and quotes from playwright Tennessee Williams.",
+         "s": {
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br>Final Thoughts<br>Now that you know more about John Wick’s tattoo and other memorable movie tattoos, where can you find more of the best tattoo news? Keep your eyes peeled for more updates in the world of inked art!",
+         "s": {
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "unknown": []
+}

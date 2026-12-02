@@ -1,0 +1,257 @@
+{
+ "path": "/eyeball-tattoos",
+ "title": "Eyeball Tattoos",
+ "docTitle": "Eyeball Tattoos – Find Your Inspiration",
+ "hero": {
+  "title": "Eyeball Tattoos",
+  "s": {
+   "backgroundColor": "rgb(103, 83, 233)",
+   "backgroundImage": "/wp-content/uploads/2025/02/Dark-Art-Photography.jpg",
+   "backgroundSize": "cover",
+   "backgroundPosition": "67% 31%",
+   "paddingTop": "100px",
+   "paddingLeft": "20px",
+   "paddingRight": "20px",
+   "color": "rgb(255, 255, 255)",
+   "overlay": "rgb(0, 0, 0)/0.6"
+  },
+  "ts": {
+   "color": "rgb(255, 255, 255)",
+   "fontFamily": "Yeseva One",
+   "fontSize": "60.8px",
+   "fontWeight": "400",
+   "lineHeight": "76.608px"
+  },
+  "h": 327
+ },
+ "blocks": [
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 100,
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "p",
+         "html": "Tattoo clients seek ink in a variety of places, from their tongues to their eyelids. One of the most extreme locations for a tattoo, however, is the eyeball itself.<br>An eyeball tattoo is an uncommon and highly dangerous form of cosmetic body modification. While we strongly advise against attempting this procedure without extensive tattooing experience, it’s important to understand the risks and proper techniques involved.",
+         "s": {
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2026/06/c_eyes3.png",
+         "w": 1448,
+         "h": 1086,
+         "alt": "",
+         "dw": 1172,
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br>What This Article Covers:<br>How eyeball tattoos are performed<br>The type of ink used in scleral tattoos<br>How Does an Eyeball Tattoo Work?",
+         "s": {
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br>Eyeball tattoos involve injecting ink into the sclera, the white part of the eye. The sclera is a tough, fibrous tissue that protects the eye. Unlike traditional tattoos, which create designs on the skin, scleral tattoos aim to dye the whites of the eyes a different color, making this one of the most extreme body modifications.<br>Medical Scleral Tattoos",
+         "s": {
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br>In some cases, ophthalmological surgeons perform scleral tattoos to correct discoloration in the eye due to damage or medical conditions. However, these procedures are rare due to the high risk of complications.<br>Eyeball Tattoo Procedure",
+         "s": {
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br>A scleral tattoo involves injecting water-based tattoo ink between two eye layers: the sclera and the conjunctiva, a thin membrane covering the white of the eye. The ink spreads from a few carefully placed injection points.<br>Unlike traditional tattoos that require multiple needle punctures, scleral tattoos only need a few precise injections. However, the ink must be deposited correctly between the eye layers for the procedure to be successful.",
+         "s": {
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br>Are Scleral Tattoos Permanent?<br>Yes. Unlike skin tattoos, which may fade over time, scleral tattoos are permanent and last a lifetime.<br>Can You Remove an Eyeball Tattoo?",
+         "s": {
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br>Unlike skin tattoos, which can be removed with lasers, there is currently no reliable method for removing ink from the eyeball. Some research suggests that removal may be theoretically possible, but it would likely be costly, painful, and dangerous.",
+         "s": {
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br>Are Eye Tattoos Safe?<br>While scleral tattooing can be done safely, the procedure is highly complex and should not be attempted without extensive formal training in eye anatomy. Even Luna Cobra, the artist who pioneered eyeball tattoos, has stated that he does not believe they are safe for general practice.<br>Ideally, an eye tattoo should only be performed by an ophthalmological surgeon. Tattoo artists without medical training should not attempt this procedure.",
+         "s": {
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2026/06/c_eyes2.png",
+         "w": 1536,
+         "h": 1024,
+         "alt": "",
+         "dw": 1172,
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br>A Notable Case of an Eye Tattoo Gone Wrong<br>In 2017, Canadian model Catt Gallinger experienced severe complications after having purple ink injected into her eye. The artist used ink that was too thick and created too few injection points, leading to swelling, leakage, and partial blindness.<br>Risks of Eyeball Tattoos",
+         "s": {
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2026/06/c_eyes1.png",
+         "w": 1536,
+         "h": 1024,
+         "alt": "",
+         "dw": 1172,
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br>Compared to traditional tattoos, scleral tattoos carry significantly higher risks. The procedure requires surgical precision to avoid severe complications. Errors such as injecting the needle too deep, using excessive dye, or applying overly thick ink can cause immediate and irreversible damage.",
+         "s": {
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br>Dr. Paul Freund and other experts have studied the risks associated with scleral tattooing, which include:<br>Decreased vision or complete blindness<br>Detached retinas<br>Eye infections at the injection sites<br>Persistent swelling<br>Sensitivity to light<br>A constant sensation of having a foreign object in the eye<br>Complete eye loss (requiring surgical removal)<br>Bloodborne infections<br>Sympathetic ophthalmia (inflammatory response in both eyes)<br>Delayed diagnosis of other eye conditions due to reduced visibility<br>Due to these severe risks, medical professionals strongly recommend safer alternatives, such as colored contact lenses.<br>A Case of Permanent Damage from Scleral Tattooing<br>Scientific studies on scleral tattoos are limited. However, ophthalmologists Paul Freund and Mark Greve reported a case in which a person had to undergo eye removal surgery due to pain and infection following an eyeball tattoo.",
+         "s": {
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br>Talking to Clients About Eyeball Tattoos<br>Most clients who inquire about eyeball tattoos are simply curious. However, if someone expresses genuine interest in undergoing the procedure, it’s crucial to inform them of the following:<br>Only a medical professional should perform this procedure.<br>Complications can lead to severe infections, vision impairment, and permanent damage.<br>The ink is irreversible and does not fade over time.",
+         "s": {
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br>Suggesting alternatives, such as cosmetic contact lenses, can be helpful. Costume contacts allow individuals to change their eye color safely, with the only ongoing costs being the lenses and maintenance solution.",
+         "s": {
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br>Final Thoughts<br>Given the extreme risks associated with eyeball tattoos, they should only be performed by medical professionals. If a client is considering this procedure, it’s essential to educate them on the potential dangers and safer alternatives available.",
+         "s": {
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "unknown": []
+}

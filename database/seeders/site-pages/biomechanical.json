@@ -1,0 +1,114 @@
+{
+ "path": "/biomechanical",
+ "title": "Biomechanical",
+ "docTitle": "Biomechanical – Find Your Inspiration",
+ "hero": {
+  "title": "Biomechanical",
+  "s": {
+   "backgroundColor": "rgb(103, 83, 233)",
+   "backgroundImage": "/wp-content/uploads/2025/02/Dark-Art-Photography.jpg",
+   "backgroundSize": "cover",
+   "backgroundPosition": "67% 31%",
+   "paddingTop": "100px",
+   "paddingLeft": "20px",
+   "paddingRight": "20px",
+   "color": "rgb(255, 255, 255)",
+   "overlay": "rgb(0, 0, 0)/0.6"
+  },
+  "ts": {
+   "color": "rgb(255, 255, 255)",
+   "fontFamily": "Yeseva One",
+   "fontSize": "60.8px",
+   "fontWeight": "400",
+   "lineHeight": "76.608px"
+  },
+  "h": 327
+ },
+ "blocks": [
+  {
+   "t": "p",
+   "html": "Biomechanical tattoos are unique and customized designs that delve into the fusion of nature, science fiction, and realism to depict what lies beneath the skin. Both styles draw inspiration from science fiction and seamlessly combine elements of the natural world with supernatural and mechanical components.",
+   "m": [
+    0,
+    16
+   ]
+  },
+  {
+   "t": "img",
+   "src": "/wp-content/uploads/2025/01/styles_Biomechanical1-1024x1024.png",
+   "w": 1024,
+   "h": 1024,
+   "alt": "",
+   "dw": 840,
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "Bioorganic tattoos focus on incorporating only “natural” earth elements, including human beings, bones of animals, and other creatures. In contrast, Biomechanical tattoos share a similar design but infuse it with machinery and artificial technology. The distinction lies in the inclusion of machine elements in Biomechanical tattoos.",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "img",
+   "src": "/wp-content/uploads/2025/01/styles_Biomechanical2-1024x1024.png",
+   "w": 1024,
+   "h": 1024,
+   "alt": "",
+   "dw": 840,
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "These styles gained popularity in the wake of the 1979 science fiction film Alien, with Swiss artist H.R. Giger, the visionary behind the film’s artistic concept, leading the way. Artists like Boris Vallejo and Frank Frazetta also inspired tattooers exploring Biomechanical and Bioorganic styles.",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "img",
+   "src": "/wp-content/uploads/2025/01/styles_Biomechanical3-1024x1024.png",
+   "w": 1024,
+   "h": 1024,
+   "alt": "",
+   "dw": 840,
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "When choosing a Biomechanical tattoo, it’s essential to find an artist who understands the complexity of designing these tattoos to seamlessly fit with the individual’s unique anatomy. Popular placements include the back, mid-section, shoulders, legs, hands, and feet.",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "While the color palette for these tattoos varies, some artists opt for an all-black and grey scheme, while others incorporate bright colors or muted hues with splashes of vibrant tones. The incorporation of machine elements, such as steel bars and gears, distinguishes Biomechanical tattoos from Bioorganic ones.",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "In terms of cost, these tattoos generally require a higher investment due to their intricate and personalized nature. If you seek a tattoo that is truly one-of-a-kind and tailored to your body, Biomechanical  styles might be the ideal choice.",
+   "m": [
+    16,
+    0
+   ]
+  }
+ ],
+ "unknown": []
+}

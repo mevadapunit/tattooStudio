@@ -1,0 +1,153 @@
+{
+ "path": "/new-artist-signup",
+ "title": "New Artist SignUp",
+ "docTitle": "New Artist SignUp – Find Your Inspiration",
+ "hero": {
+  "title": "New Artist SignUp",
+  "s": {
+   "backgroundColor": "rgb(103, 83, 233)",
+   "backgroundImage": "/wp-content/uploads/2025/02/Dark-Art-Photography.jpg",
+   "backgroundSize": "cover",
+   "backgroundPosition": "67% 31%",
+   "paddingTop": "100px",
+   "paddingLeft": "20px",
+   "paddingRight": "20px",
+   "color": "rgb(255, 255, 255)",
+   "overlay": "rgb(0, 0, 0)/0.6"
+  },
+  "ts": {
+   "color": "rgb(255, 255, 255)",
+   "fontFamily": "Yeseva One",
+   "fontSize": "60.8px",
+   "fontWeight": "400",
+   "lineHeight": "76.608px"
+  },
+  "h": 327
+ },
+ "blocks": [
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 100,
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "h",
+         "l": 2,
+         "html": "Artist Account Request",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontFamily": "Yeseva One",
+          "fontSize": "42px",
+          "fontWeight": "400",
+          "lineHeight": "48.006px"
+         },
+         "m": [
+          10,
+          14
+         ]
+        },
+        {
+         "t": "p",
+         "html": "\n    Thank you for your interest in TattooMe. To facilitate access to our Website, please fill out the\n    following fields so that we can create your Artist Account.\n  ",
+         "m": [
+          0,
+          10
+         ]
+        },
+        {
+         "t": "p",
+         "html": "\n    After verification, you will receive a temporary password to login. You can change your temporary\n    password at your discretion.\n  ",
+         "m": [
+          0,
+          10
+         ]
+        },
+        {
+         "t": "widget",
+         "kind": "form",
+         "action": "/wp-content/themes/kubio/tattoome-artist-request/artist-request-handler.php",
+         "fields": [
+          {
+           "name": "full_name",
+           "type": "text",
+           "label": "First Name + Last Name",
+           "required": true
+          },
+          {
+           "name": "preferred_username",
+           "type": "text",
+           "label": "Preferred User Name",
+           "required": true
+          },
+          {
+           "name": "email",
+           "type": "email",
+           "label": "Email Address",
+           "required": true
+          },
+          {
+           "name": "cell_phone",
+           "type": "tel",
+           "label": "Cell Phone",
+           "required": true
+          },
+          {
+           "name": "instagram",
+           "type": "text",
+           "label": "@yourhandle"
+          },
+          {
+           "name": "shop_address",
+           "type": "text",
+           "label": "Shop Address"
+          },
+          {
+           "name": "referred_by_name",
+           "type": "text",
+           "label": "Referred By Name or Source"
+          },
+          {
+           "name": "referred_by_email",
+           "type": "email",
+           "label": "Referred By Email (if applicable)"
+          },
+          {
+           "name": "human_year",
+           "type": "text",
+           "label": "Enter the current year (YYYY)",
+           "required": true
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "unknown": []
+}

@@ -1,0 +1,114 @@
+{
+ "path": "/magic-realism-tattoo-style",
+ "title": "Magic Realism Tattoo Style",
+ "docTitle": "Magic Realism Tattoo Style – Find Your Inspiration",
+ "hero": {
+  "title": "Magic Realism Tattoo Style",
+  "s": {
+   "backgroundColor": "rgb(103, 83, 233)",
+   "backgroundImage": "/wp-content/uploads/2025/02/Dark-Art-Photography.jpg",
+   "backgroundSize": "cover",
+   "backgroundPosition": "67% 31%",
+   "paddingTop": "100px",
+   "paddingLeft": "20px",
+   "paddingRight": "20px",
+   "color": "rgb(255, 255, 255)",
+   "overlay": "rgb(0, 0, 0)/0.6"
+  },
+  "ts": {
+   "color": "rgb(255, 255, 255)",
+   "fontFamily": "Yeseva One",
+   "fontSize": "60.8px",
+   "fontWeight": "400",
+   "lineHeight": "76.608px"
+  },
+  "h": 327
+ },
+ "blocks": [
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 100,
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "p",
+         "html": "Magic realism tattoos are where the extraordinary lives quietly inside the ordinary. This style brings surreal elements into realistic imagery, blending the mystical with the familiar in subtle, elegant, and often haunting ways. It is not about fantasy worlds or science fiction. It is about finding enchantment within reality — and letting that wonder live on the skin.<br>Rooted in the visual and literary movement of magical realism, this tattoo style captures dreamlike or symbolic moments through realistic technique. A bird may fly from an open book. A woman’s face might dissolve into petals. A glowing moon may sit inside a teacup. These tattoos feel soft and surreal, yet grounded and believable, as if they belong in a memory or a dream.",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/06/MagicRealism-2.png",
+         "w": 432,
+         "h": 432,
+         "alt": "",
+         "dw": 432,
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br><br>Magic realism tattoos often focus on storytelling. They speak in metaphors, visual poetry, and gentle illusions. The subject matter may be personal or spiritual, symbolic or emotional. It could be a floating staircase, a tree growing from a heart, or a figure whose hair flows into a night sky. These tattoos are not always loud — they whisper, and their beauty unfolds the longer you look.<br>Artists working in this style typically use soft shading, fine linework, and painterly techniques to build a realistic foundation. Surreal elements are then woven in seamlessly, often using subtle distortion, layered imagery, or unexpected transitions. The design flows naturally, allowing the viewer to believe in the impossible.<br><br>Color palettes can range from monochrome to full watercolor. Many artists choose soft, muted tones to maintain a dreamlike quality. Others blend rich jewel tones or warm earth hues to create a feeling of intimacy and wonder. White ink and delicate highlights are often used to add light, glow, or magic within the design.<br>Placement depends on the composition. Some magic realism tattoos work beautifully as medium-sized forearm or calf pieces. Others sprawl across the back, ribs, or thighs, using the full body as a storytelling surface. Because the design is often highly personal, artists typically work closely with clients to shape a piece that carries symbolic meaning and artistic beauty.",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/06/MagicRealism-3.png",
+         "w": 432,
+         "h": 432,
+         "alt": "",
+         "dw": 432,
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br><br>This style is perfect for those who live between worlds — those who find meaning in dreams, poetry, and metaphor. It resonates with writers, artists, spiritual seekers, and anyone who wants their tattoos to hold depth, mystery, and quiet power.<br><br>A magic realism tattoo is not just a picture. It is a moment suspended between reality and the unseen — a secret message to the soul, told in ink and shadow.",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "unknown": []
+}

@@ -1,0 +1,72 @@
+{
+ "path": "/the-dos-and-donts-of-covering-up-names-in-tattoos",
+ "title": "The do’s and don’ts of covering up names in tattoos",
+ "docTitle": "The do’s and don’ts of covering up names in tattoos – Find Your Inspiration",
+ "hero": {
+  "title": "The do’s and don’ts of covering up names in tattoos",
+  "s": {
+   "backgroundColor": "rgb(103, 83, 233)",
+   "backgroundImage": "/wp-content/uploads/2025/02/Dark-Art-Photography.jpg",
+   "backgroundSize": "cover",
+   "backgroundPosition": "67% 31%",
+   "paddingTop": "100px",
+   "paddingLeft": "20px",
+   "paddingRight": "20px",
+   "color": "rgb(255, 255, 255)",
+   "overlay": "rgb(0, 0, 0)/0.6"
+  },
+  "ts": {
+   "color": "rgb(255, 255, 255)",
+   "fontFamily": "Yeseva One",
+   "fontSize": "60.8px",
+   "fontWeight": "400",
+   "lineHeight": "76.608px"
+  },
+  "h": 403
+ },
+ "blocks": [
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 100,
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "p",
+         "html": "<strong>How to Handle One of the Most Common Cover-Up Requests</strong><br>Name cover-ups are one of the most common fixes people ask for. Whether it’s the name of an ex, a faded memory, or just something you’ve outgrown, turning it into new artwork takes planning and the right mindset.<br>✅ <strong>Be open to going bigger<br></strong> Name tattoos are often small and done with light script, which makes them tricky to hide completely. A clean cover-up usually means expanding the design to add bold shapes, color, and shading that distract the eye from the original lines.<br>✅ <strong>Choose a style that allows for creativity and depth<br></strong> Neo-traditional, blackwork, Japanese, and realism all provide enough detail and texture to blend over names effectively. These styles can absorb the original letters into their flow, making the name disappear into the new design.<br>✅ <strong>Work with an artist who specializes in cover-ups<br></strong> They’ll know how to read the structure of your old tattoo and create a concept that feels intentional, not forced. Look for artists with a strong cover-up portfolio and a reputation for being honest about what’s possible.<br>❌ <strong>Don’t expect to cover a name with another name<br></strong> In most cases, trying to replace script with more script leads to a messy or barely hidden result. Covering a name works best when it becomes part of a larger, more dynamic image.<br>❌ <strong>Avoid pushing for a small or minimalist design<br></strong> These usually aren’t strong enough to mask what’s underneath and often lead to disappointment over time. Trust your artist’s advice if they recommend a larger piece for better results.<br>❌ <strong>Don’t skip fading if your artist recommends it<br></strong> If the original name is bold, dark, or in a tough location, consider lightening it with a few laser sessions first. Even a little fading can give your artist much more freedom to create a clean and lasting new tattoo.<br>Covering a name isn’t about erasing your past. It’s about reclaiming your skin and turning it into something that reflects where you are now.",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "unknown": []
+}

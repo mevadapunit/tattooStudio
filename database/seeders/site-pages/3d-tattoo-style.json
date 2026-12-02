@@ -1,0 +1,114 @@
+{
+ "path": "/3d-tattoo-style",
+ "title": "3D Tattoo Style",
+ "docTitle": "3D Tattoo Style – Find Your Inspiration",
+ "hero": {
+  "title": "3D Tattoo Style",
+  "s": {
+   "backgroundColor": "rgb(103, 83, 233)",
+   "backgroundImage": "/wp-content/uploads/2025/02/Dark-Art-Photography.jpg",
+   "backgroundSize": "cover",
+   "backgroundPosition": "67% 31%",
+   "paddingTop": "100px",
+   "paddingLeft": "20px",
+   "paddingRight": "20px",
+   "color": "rgb(255, 255, 255)",
+   "overlay": "rgb(0, 0, 0)/0.6"
+  },
+  "ts": {
+   "color": "rgb(255, 255, 255)",
+   "fontFamily": "Yeseva One",
+   "fontSize": "60.8px",
+   "fontWeight": "400",
+   "lineHeight": "76.608px"
+  },
+  "h": 327
+ },
+ "blocks": [
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 100,
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "p",
+         "html": "3D tattoos are a true fusion of illusion and ink, turning the body into a living canvas that defies the eye. This style stands out for its ability to make designs appear as though they are emerging from, hovering above, or embedded beneath the skin.<br>When executed with precision, a 3D tattoo becomes more than body art. It becomes a visual experience, often stopping people in their tracks as they try to figure out whether what they are seeing is real or inked.",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/05/3D-2.png",
+         "w": 173,
+         "h": 173,
+         "alt": "",
+         "dw": 173,
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br>At the core of the 3D style is a commitment to hyperrealism. Artists working in this genre are not just tattooists — they are visual illusionists who understand the physics of light, the anatomy of the body, and the nuances of shadow and depth.<br>Through carefully layered shading, precise contrast, and strategic use of negative space, they create tattoos that stretch beyond the limits of two-dimensional art and bring a new level of realism to the skin.<br><br>This style demands a high level of technical skill and artistic maturity. It is not just about detail, it is about understanding how to make the tattoo breathe with the body.<br>The angle of a limb, the curve of a shoulder, or the way skin flexes can all affect the illusion. The best 3D artists consider these physical elements as part of the design process, ensuring the tattoo maintains its impact from every viewpoint.<br><br>Designs within the 3D category vary widely, though they often follow themes that enhance the illusion:<br>• Biomechanical pieces that reveal mechanical parts beneath the skin<br> • Realistic insects that look like they are crawling across the body<br> • Optical illusions that distort perception<br> • Cracked stone or torn skin effects<br> • Photorealistic portraits that seem to lift off the skin",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/05/3D-1.png",
+         "w": 432,
+         "h": 432,
+         "alt": "",
+         "dw": 432,
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br><br>Due to their complexity, 3D tattoos typically take longer to complete and may require multiple sessions. They also demand meticulous aftercare to preserve the clarity and depth of the illusion over time.<br>But for those seeking a tattoo that goes beyond the ordinary, the results are well worth the commitment.<br><br>Choosing a 3D tattoo is choosing to make a statement. It is bold, unapologetic, and impossible to ignore.<br>Whether inspired by science fiction, surrealism, fantasy, or lifelike realism, this style transforms the skin into a striking work of art that leaves a lasting impression.",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "unknown": []
+}

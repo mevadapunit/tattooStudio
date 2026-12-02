@@ -1,0 +1,114 @@
+{
+ "path": "/3rl-tattoo-style",
+ "title": "3RL Tattoo Style",
+ "docTitle": "3RL Tattoo Style – Find Your Inspiration",
+ "hero": {
+  "title": "3RL Tattoo Style",
+  "s": {
+   "backgroundColor": "rgb(103, 83, 233)",
+   "backgroundImage": "/wp-content/uploads/2025/02/Dark-Art-Photography.jpg",
+   "backgroundSize": "cover",
+   "backgroundPosition": "67% 31%",
+   "paddingTop": "100px",
+   "paddingLeft": "20px",
+   "paddingRight": "20px",
+   "color": "rgb(255, 255, 255)",
+   "overlay": "rgb(0, 0, 0)/0.6"
+  },
+  "ts": {
+   "color": "rgb(255, 255, 255)",
+   "fontFamily": "Yeseva One",
+   "fontSize": "60.8px",
+   "fontWeight": "400",
+   "lineHeight": "76.608px"
+  },
+  "h": 327
+ },
+ "blocks": [
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 100,
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "p",
+         "html": "3RL tattoos are a celebration of precision, subtlety, and refined artistry. The term “3RL” refers to a specific needle grouping made up of three tiny needles arranged in a circular pattern. This tool is used to create extremely fine lines with a controlled and delicate touch, making it a favorite among artists who specialize in minimal, intricate, or detailed designs.<br>While technically a needle type, 3RL has evolved into a recognizable aesthetic. It defines a tattooing approach that values clean structure, whisper-thin outlines, and soft expression. Designs created with 3RL often appear more like hand-drawn illustrations or pencil sketches than bold traditional tattoos.<br>",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/05/3rl-2.png",
+         "w": 432,
+         "h": 432,
+         "alt": "",
+         "dw": 432,
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br>This style is most commonly associated with fine line work, small symbolic tattoos, minimalism, single needle aesthetics, and micro realism. The soft application lends itself well to tattoos that feel deeply personal, thoughtful, and artistic. These designs are often small in scale but rich in meaning, requiring a high level of discipline and focus from the artist.<br>The beauty of 3RL tattoos lies in their restraint. They do not compete for attention. Instead, they quietly draw the viewer in. Whether it is a delicate flower, an ethereal face, a name written in script, or a sacred symbol, these tattoos hold emotional weight with visual subtlety.<br><br>Using a 3RL needle demands significant technical control. Every line must be placed with intention. Since the margin for error is smaller, even the slightest change in pressure or angle can alter the outcome. This means the tattooing process is often slower and more methodical, requiring a patient hand and a well-trained eye.<br>Healing is also crucial for maintaining the integrity of a 3RL tattoo. Because the lines are so fine, the skin must be treated gently to prevent blurring or fading. When properly cared for, these tattoos age gracefully and retain their crisp beauty for years to come.",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/05/3rl-3.png",
+         "w": 432,
+         "h": 432,
+         "alt": "",
+         "dw": 432,
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br><br>3RL tattoos are often chosen by individuals who want something quiet yet powerful. They work well for people who appreciate elegance in simplicity, or who want their tattoos to feel like hidden gems rather than bold declarations. The style is particularly popular for finger tattoos, ribcage pieces, collarbone designs, and anywhere the body’s natural form can complement the art.<br><br>For those who believe less is more, 3RL tattoos offer a meaningful and masterful way to wear your story.",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "unknown": []
+}

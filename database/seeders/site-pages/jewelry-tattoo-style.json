@@ -1,0 +1,114 @@
+{
+ "path": "/jewelry-tattoo-style",
+ "title": "Jewelry Tattoo Style",
+ "docTitle": "Jewelry Tattoo Style – Find Your Inspiration",
+ "hero": {
+  "title": "Jewelry Tattoo Style",
+  "s": {
+   "backgroundColor": "rgb(103, 83, 233)",
+   "backgroundImage": "/wp-content/uploads/2025/02/Dark-Art-Photography.jpg",
+   "backgroundSize": "cover",
+   "backgroundPosition": "67% 31%",
+   "paddingTop": "100px",
+   "paddingLeft": "20px",
+   "paddingRight": "20px",
+   "color": "rgb(255, 255, 255)",
+   "overlay": "rgb(0, 0, 0)/0.6"
+  },
+  "ts": {
+   "color": "rgb(255, 255, 255)",
+   "fontFamily": "Yeseva One",
+   "fontSize": "60.8px",
+   "fontWeight": "400",
+   "lineHeight": "76.608px"
+  },
+  "h": 327
+ },
+ "blocks": [
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 100,
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "p",
+         "html": "Jewelry tattoos are a graceful fusion of body art and fine adornment. Designed to mimic the elegance of necklaces, bracelets, rings, and gemstones, this style creates the illusion of permanent luxury draped over the skin. Whether subtle or extravagant, jewelry tattoos turn the body into a canvas of delicate sparkle, sacred symbols, and intricate detail.<br>This style takes inspiration from real-life jewelry design — from gold chains and gemstone settings to lace-like filigree, ornamental gems, beaded garlands, and even henna-inspired hand pieces. Each tattoo is placed with the same precision and intentional flow as a handcrafted accessory.",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/06/Jewelry-1.png",
+         "w": 428,
+         "h": 432,
+         "alt": "",
+         "dw": 428,
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br><br>Jewelry tattoos are most often found on areas of the body where real jewelry would naturally sit. Ankles, wrists, fingers, collarbones, sternums, and the backs of the hands are popular placements. The goal is to create a natural flow with the body, enhancing its curves and features with decorative accents that feel both fashionable and personal.<br>Linework is a key element in this style. Artists use ultra-fine lines to create the illusion of chain links, gemstone cuts, and symmetrical details. Dotwork and negative space are often used to give the tattoo depth and delicacy. Some designs appear so intricate they could be mistaken for real gold or silver resting on the skin.<br><br>Color can vary depending on the artist and the desired effect. Black and gray jewelry tattoos offer a subtle and timeless look, while colored versions might use soft pastels, shimmering gold tones, or gemstone hues like sapphire blue or ruby red. White highlights are often added to simulate shine and sparkle, making the piece look as though it’s catching the light.<br>Jewelry tattoos can be standalone pieces, like a dainty ankle bracelet or a hand chain, or they can be layered into larger decorative compositions. They pair beautifully with ornamental, mandala, and spiritual tattoo styles, especially when used to frame or accentuate other symbols or portraits.",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/06/Jewelry-2.png",
+         "w": 432,
+         "h": 432,
+         "alt": "",
+         "dw": 432,
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br><br>Clients who choose this style are often drawn to elegance, beauty, and the fusion of fashion and body art. These tattoos can represent femininity, divine energy, royalty, sensuality, or self-worth. For some, they are symbolic of personal value, grace, or spiritual adornment.<br><br>A jewelry tattoo is more than decoration. It is wearable art, designed to shine eternally with meaning, beauty, and intention.",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "unknown": []
+}

@@ -1,0 +1,72 @@
+{
+ "path": "/getting-a-tattoo-on-scars",
+ "title": "Getting a Tattoo on Scars",
+ "docTitle": "Getting a Tattoo on Scars – Find Your Inspiration",
+ "hero": {
+  "title": "Getting a Tattoo on Scars",
+  "s": {
+   "backgroundColor": "rgb(103, 83, 233)",
+   "backgroundImage": "/wp-content/uploads/2025/02/Dark-Art-Photography.jpg",
+   "backgroundSize": "cover",
+   "backgroundPosition": "67% 31%",
+   "paddingTop": "100px",
+   "paddingLeft": "20px",
+   "paddingRight": "20px",
+   "color": "rgb(255, 255, 255)",
+   "overlay": "rgb(0, 0, 0)/0.6"
+  },
+  "ts": {
+   "color": "rgb(255, 255, 255)",
+   "fontFamily": "Yeseva One",
+   "fontSize": "60.8px",
+   "fontWeight": "400",
+   "lineHeight": "76.608px"
+  },
+  "h": 327
+ },
+ "blocks": [
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 100,
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "p",
+         "html": "<strong>What You Need to Know</strong><br>Tattooing over scars is possible and can even be a powerful way to reclaim your body or cover past trauma. But it comes with unique challenges that require careful consideration and the right artist.<br>🩹 <strong>Types of Scars Matter<br></strong> Not all scars are the same. Flat and well-healed scars are generally easier to tattoo over, while raised (hypertrophic), indented (atrophic), or keloid scars can be more unpredictable. The age, size, and texture of the scar play a big role in how well the tattoo will hold.<br>⌛ <strong>Healing Time is Crucial<br></strong> Scars need to be fully healed before getting tattooed, typically at least 12 to 18 months old. Tattooing over a fresh or still-healing scar can damage the skin further and cause poor ink retention or increased pain.<br>🎨 <strong>Design and Technique<br></strong> Scar tissue absorbs ink differently than normal skin, which can affect how the lines and colors appear. Experienced artists will adjust their needle pressure and design choice to work with the scar’s texture, often using shading, layering, or abstract designs to blend the scar naturally into the artwork.<br>⚠️ <strong>Possible Risks<br></strong> Tattoos on scarred skin may fade faster, heal unevenly, or require more touch-ups. There’s also a slightly higher risk of skin irritation, especially if the scar is sensitive or reactive.<br>🧑‍🎨 <strong>Choose the Right Artist<br></strong> Not all tattoo artists have experience working with scar tissue, so it’s important to find someone skilled in this area. Ask to see their portfolio of similar work and talk openly about the history and feel of your scar.<br>Tattooing over scars can be a transformative experience. Just make sure it’s done safely, thoughtfully, and by the right hands.",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "unknown": []
+}

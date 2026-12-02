@@ -1,0 +1,126 @@
+{
+ "path": "/realism",
+ "title": "Realism",
+ "docTitle": "Realism – Find Your Inspiration",
+ "hero": {
+  "title": "Realism",
+  "s": {
+   "backgroundColor": "rgb(103, 83, 233)",
+   "backgroundImage": "/wp-content/uploads/2025/02/Dark-Art-Photography.jpg",
+   "backgroundSize": "cover",
+   "backgroundPosition": "67% 31%",
+   "paddingTop": "100px",
+   "paddingLeft": "20px",
+   "paddingRight": "20px",
+   "color": "rgb(255, 255, 255)",
+   "overlay": "rgb(0, 0, 0)/0.6"
+  },
+  "ts": {
+   "color": "rgb(255, 255, 255)",
+   "fontFamily": "Yeseva One",
+   "fontSize": "60.8px",
+   "fontWeight": "400",
+   "lineHeight": "76.608px"
+  },
+  "h": 327
+ },
+ "blocks": [
+  {
+   "t": "p",
+   "html": "In this comprehensive guide, we delve into the history, techniques, and notable artists of Realism, Surrealism, and Micro-Realism tattooing styles.",
+   "m": [
+    0,
+    16
+   ]
+  },
+  {
+   "t": "img",
+   "src": "/wp-content/uploads/2025/01/styles_Realism1.png",
+   "w": 750,
+   "h": 750,
+   "alt": "",
+   "dw": 750,
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "<strong>Summary:</strong>",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "list",
+   "html": "<ul><li>The emergence of Photorealism, an evolution of Pop Art, serves as the foundation for many Realism tattoos.</li><li>Realism tattoo creation often involves shadow mapping from photographs, using contour lines akin to a topographic map.</li><li>Diverse styles exist, encompassing celebrity portraits, film scenes, flowers, animals, and paintings.</li><li>Renowned artists in Realism tattooing include Steve Butcher, Thomas Carli Jarlier, David Corden, Liz Venom, Freddy Negrete, Inal Bersekov, Edit Paints, Avi Hoo, and Ralf Nonnweiler.</li></ul>",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "img",
+   "src": "/wp-content/uploads/2025/01/styles_Realism2.png",
+   "w": 750,
+   "h": 750,
+   "alt": "",
+   "dw": 750,
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "<strong>Article Highlights:</strong>",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "list",
+   "html": "<ol><li><strong>History and Origins of Realism Tattooing:</strong>\n<ul><li>Around 500 BC, art transitioned from stoic to realistic, later flourishing in the High Renaissance.</li><li>Old Masters like Michelangelo and Da Vinci set the stage for contemporary artists.</li><li>Realism gained momentum in the 19th century, further propelled by the invention of the camera.</li></ul></li><li><strong>Techniques of Realist Tattooers:</strong>\n<ul><li>Realism tattooing involves meticulous planning, often using contour lines to map shadows and highlights.</li><li>Artists rely on photographic sources for reference, reflecting the precision required in this style.</li></ul></li><li><strong>The Styles and Artists of Realism Tattooing:</strong>\n<ul><li>Diverse approaches exist, with artists like Chris Rigoni combining abstract, illustrative, and realistic forms.</li><li>Some specialize in Black and Grey Realism (e.g., Freddy Negrete), while others focus on highly saturated color (e.g., Phil Garcia).</li></ul></li><li><strong>Micro-Realism:</strong>\n<ul><li>Originating in Seoul, Korea, Micro-Realism introduces incredibly realistic, yet small-scale tattoos.</li><li>Artists like Youyeon, Saegeem, and Sol showcase delicate works with a watercolor and illustrative influence.</li></ul></li><li><strong>Surrealism:</strong>\n<ul><li>Surrealism, a spin-off of Realism, features dreamy lifelike scenes with unexpected and sometimes bizarre combinations.</li><li>Tattooists like 9RUKIM, Waler Montero, and Amanda Piejak exemplify the surrealistic style.</li></ul></li></ol>",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "img",
+   "src": "/wp-content/uploads/2025/01/styles_Realism3.png",
+   "w": 750,
+   "h": 750,
+   "alt": "",
+   "dw": 750,
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "In the world of Realism, Surrealism, and Micro-Realism, artists showcase their ability to capture life’s beauty on the dynamic canvas of the human body.",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "img",
+   "src": "/wp-content/uploads/2025/01/styles_Realism4.jpg",
+   "w": 564,
+   "h": 708,
+   "alt": "",
+   "dw": 564,
+   "m": [
+    16,
+    0
+   ]
+  }
+ ],
+ "unknown": []
+}

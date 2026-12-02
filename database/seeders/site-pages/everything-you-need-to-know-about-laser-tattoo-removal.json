@@ -1,0 +1,72 @@
+{
+ "path": "/everything-you-need-to-know-about-laser-tattoo-removal",
+ "title": "Everything you need to know about laser tattoo removal",
+ "docTitle": "Everything you need to know about laser tattoo removal – Find Your Inspiration",
+ "hero": {
+  "title": "Everything you need to know about laser tattoo removal",
+  "s": {
+   "backgroundColor": "rgb(103, 83, 233)",
+   "backgroundImage": "/wp-content/uploads/2025/02/Dark-Art-Photography.jpg",
+   "backgroundSize": "cover",
+   "backgroundPosition": "67% 31%",
+   "paddingTop": "100px",
+   "paddingLeft": "20px",
+   "paddingRight": "20px",
+   "color": "rgb(255, 255, 255)",
+   "overlay": "rgb(0, 0, 0)/0.6"
+  },
+  "ts": {
+   "color": "rgb(255, 255, 255)",
+   "fontFamily": "Yeseva One",
+   "fontSize": "60.8px",
+   "fontWeight": "400",
+   "lineHeight": "76.608px"
+  },
+  "h": 403
+ },
+ "blocks": [
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 100,
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "p",
+         "html": "<strong>How It Works, What to Expect, and Aftercare Tips</strong><br>Laser tattoo removal is the most effective way to fade or fully remove unwanted tattoos. It’s a safe and proven method, but it requires time, commitment, and the right expectations.<br>🔦 <strong>How It Works<br></strong> Laser technology uses short bursts of intense light that target tattoo ink beneath the skin. The laser breaks the ink into tiny particles, which your body’s immune system gradually flushes out over time. Different wavelengths are used to target different colors, making multi-colored tattoos more complex to remove.<br>⏳ <strong>How Many Sessions You’ll Need<br></strong> Removal isn’t a one-time process. Most tattoos require anywhere from 5 to 12 sessions spaced 6 to 8 weeks apart, depending on the size, color, age of the tattoo, skin tone, and how deep the ink was placed. Black ink is typically the easiest to remove, while colors like green, blue, and yellow are more stubborn.<br>🔥 <strong>Does It Hurt?<br></strong> Laser removal feels like a rubber band snapping against the skin, often more intense than getting a tattoo. Numbing creams or cooling devices are used to minimize discomfort during the session.<br>⚠️ <strong>Possible Side Effects<br></strong> Redness, swelling, blistering, and temporary skin discoloration are common after treatment. There’s a small risk of scarring or pigment changes, especially for darker skin tones or if aftercare isn’t followed properly.<br>🧴 <strong>Aftercare is Everything<br></strong> Keeping the area clean, dry, and protected from the sun is key to proper healing. Avoid picking or scratching the skin, and follow any instructions from your technician closely to avoid infection or scarring.<br>Laser tattoo removal is a commitment, but when done correctly, it can significantly fade or completely erase unwanted ink with minimal long-term effects.",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "unknown": []
+}

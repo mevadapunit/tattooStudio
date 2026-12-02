@@ -1,0 +1,200 @@
+[
+    {
+        "id": 1,
+        "title": "Ankle",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 2,
+        "title": "Arm",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 3,
+        "title": "Back",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 4,
+        "title": "Bicep",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 5,
+        "title": "Buttocks",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 6,
+        "title": "Calf",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 7,
+        "title": "Chest",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 8,
+        "title": "Ear",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 9,
+        "title": "Face",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 10,
+        "title": "Foot",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 11,
+        "title": "Forearm",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 12,
+        "title": "Full back",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 13,
+        "title": "Full leg",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 14,
+        "title": "Half sleeve",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 15,
+        "title": "Hand",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 16,
+        "title": "Head",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 17,
+        "title": "Hip",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 18,
+        "title": "Knee",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 19,
+        "title": "Leg",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 20,
+        "title": "Lip",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 21,
+        "title": "Lower back",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 22,
+        "title": "Mouth",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 23,
+        "title": "Neck",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 24,
+        "title": "Ribcage",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 25,
+        "title": "Shoulder",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 26,
+        "title": "Side",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 27,
+        "title": "Sleeve",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 28,
+        "title": "Sternum",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 29,
+        "title": "Stomach",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 30,
+        "title": "Thigh",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 31,
+        "title": "Torso",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 32,
+        "title": "Upper back",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 33,
+        "title": "Wrist",
+        "created_at": null,
+        "updated_at": null
+    }
+]

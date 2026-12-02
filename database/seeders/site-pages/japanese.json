@@ -1,0 +1,114 @@
+{
+ "path": "/japanese",
+ "title": "Japanese",
+ "docTitle": "Japanese – Find Your Inspiration",
+ "hero": {
+  "title": "Japanese",
+  "s": {
+   "backgroundColor": "rgb(103, 83, 233)",
+   "backgroundImage": "/wp-content/uploads/2025/02/Dark-Art-Photography.jpg",
+   "backgroundSize": "cover",
+   "backgroundPosition": "67% 31%",
+   "paddingTop": "100px",
+   "paddingLeft": "20px",
+   "paddingRight": "20px",
+   "color": "rgb(255, 255, 255)",
+   "overlay": "rgb(0, 0, 0)/0.6"
+  },
+  "ts": {
+   "color": "rgb(255, 255, 255)",
+   "fontFamily": "Yeseva One",
+   "fontSize": "60.8px",
+   "fontWeight": "400",
+   "lineHeight": "76.608px"
+  },
+  "h": 327
+ },
+ "blocks": [
+  {
+   "t": "p",
+   "html": "In this article, we delve into the stylistic elements and influences shaping the world of Japanese tattooing.",
+   "m": [
+    0,
+    16
+   ]
+  },
+  {
+   "t": "img",
+   "src": "/wp-content/uploads/2025/01/styles_Japanese1-1-1024x1024.png",
+   "w": 1024,
+   "h": 1024,
+   "alt": "",
+   "dw": 840,
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "<strong>Aesthetics:</strong> The Japanese tattoo style, commonly known as Irezumi, Wabori, or Harimono, is a traditional form originating in Japan. Recognizable by its distinctive motifs, bold shading, and clarity, this style is traditionally applied as a full-body suit, covering legs, arms, torso, and back. The unique feature is a strip of untouched skin left visible from collarline to navel, ensuring tattoos remain concealed under a kimono.",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "<strong>Motifs &amp; Subject Matter:</strong> The aesthetics and subject matter of Japanese tattoos are said to have evolved from woodblock prints of the Ukiyo-e era in Japan. Ukiyo-e artworks, known as Pictures of the Floating World, have deeply influenced Japanese art and culture. Colorful, with flattened perspectives and illustrative linework, Ukiyo-e has not only impacted European painters like Monet and Van Gogh but also influenced movements like Art Nouveau and Japanese tattooing.",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "img",
+   "src": "/wp-content/uploads/2025/01/styles_Japanese2.png",
+   "w": 750,
+   "h": 750,
+   "alt": "",
+   "dw": 750,
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "Classic Ukiyo-e motifs seen in Japanese tattoos today include figures from Japanese folklore, masks, Buddhist deities, samurai, tigers, snakes, koi fish, and mythical creatures such as dragons, kirin, kitsune, baku, foo dogs, and phoenix. These motifs can stand alone or be paired with flora or other elements, with meanings depending on colors, placement, and accompanying images.",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "<strong>Tools Used:</strong> In the early days of Japanese tattooing, bodywork was manually done using a long bamboo or metal tool with a needle grouping. While modern artists often use machines, some continue the tradition of non-electric hand application, known as Tebori. Those seeking an authentic Japanese tebori tattoo can explore options here and here.",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "img",
+   "src": "/wp-content/uploads/2025/01/styles_Japanese3.png",
+   "w": 750,
+   "h": 750,
+   "alt": "",
+   "dw": 750,
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "Today, Japanese-style tattoos are embraced not only by the Japanese but by diverse tattoo collectors for their beauty, flowing composition, and rich symbolism. If you’re searching for a tattoo artist specializing in this style, we’re here to assist you in finding the right match for the job.",
+   "m": [
+    16,
+    0
+   ]
+  }
+ ],
+ "unknown": []
+}

@@ -1,0 +1,222 @@
+{
+ "path": "/about-us",
+ "title": "About Us",
+ "docTitle": "About Us – Find Your Inspiration",
+ "hero": {
+  "title": "About Us",
+  "s": {
+   "backgroundColor": "rgb(103, 83, 233)",
+   "backgroundImage": "/wp-content/uploads/2025/02/Dark-Art-Photography.jpg",
+   "backgroundSize": "cover",
+   "backgroundPosition": "67% 31%",
+   "paddingTop": "100px",
+   "paddingLeft": "20px",
+   "paddingRight": "20px",
+   "color": "rgb(255, 255, 255)",
+   "overlay": "rgb(0, 0, 0)/0.6"
+  },
+  "ts": {
+   "color": "rgb(255, 255, 255)",
+   "fontFamily": "Yeseva One",
+   "fontSize": "60.8px",
+   "fontWeight": "400",
+   "lineHeight": "76.608px"
+  },
+  "h": 327
+ },
+ "blocks": [
+  {
+   "t": "p",
+   "html": "Out team is dedicated to revolutionize the Tattoo world by education, advice, and exploration to a thriving community of like minded individuals in their quest to make a visual statement for the world to see  ",
+   "s": {
+    "color": "rgb(0, 0, 0)",
+    "fontFamily": "sans-serif",
+    "fontWeight": "400",
+    "lineHeight": "normal"
+   },
+   "m": [
+    0,
+    16
+   ]
+  },
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 50,
+       "v": "center",
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "right",
+       "c": [
+        {
+         "t": "h",
+         "l": 5,
+         "html": "<strong>Mission Statement</strong>",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontFamily": "Yeseva One",
+          "fontSize": "18px",
+          "fontWeight": "400",
+          "lineHeight": "25.2px"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "Our goal is to assist customers to find the best Artist for your next Tattoo.",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontWeight": "400",
+          "lineHeight": "24px",
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br>After years of development, we have integrated business tools for New and Experienced Tattoo Artists to grow and maintain their business like never before.",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontWeight": "400",
+          "lineHeight": "24px",
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br>We believe that the process of getting a tattoo should be safe and straightforward. That’s why we are dedicated to ensuring that finding a high-quality artist, scheduling an appointment, and getting your tattoo is a fantastic experience, whether it’s your first tattoo or your fiftieth.",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontWeight": "400",
+          "lineHeight": "24px",
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br>Tattooing is a celebration of life, expression, and identity. It’s about exploring and defining who you are and making it a lasting part of yourself.",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontWeight": "400",
+          "lineHeight": "24px",
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "At TattooMe, we are committed to supporting you at every step of your journey.",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontWeight": "400",
+          "lineHeight": "24px",
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br>Established by a seasoned entrepreneur and his Tattoo Artist son Caymus and supported by some of the most respected names in the industry.",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontWeight": "400",
+          "lineHeight": "24px",
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "TattooMe strives to be the world’s largest tattoo marketplace and resource for everything tattoo related.",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontWeight": "400",
+          "lineHeight": "24px",
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "t": "col",
+       "w": 50,
+       "v": "center",
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/02/C4-1.png",
+         "w": 441,
+         "h": 702,
+         "alt": "",
+         "dw": 441,
+         "radius": "6px",
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "unknown": []
+}

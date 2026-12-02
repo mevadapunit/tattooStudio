@@ -1,0 +1,3171 @@
+{
+ "path": "/faq",
+ "title": "Tattoo Journey",
+ "docTitle": "Tattoo Journey – Find Your Inspiration",
+ "hero": {
+  "title": "Tattoo Journey",
+  "s": {
+   "backgroundColor": "rgb(103, 83, 233)",
+   "backgroundImage": "/wp-content/uploads/2025/02/Dark-Art-Photography.jpg",
+   "backgroundSize": "cover",
+   "backgroundPosition": "67% 31%",
+   "paddingTop": "100px",
+   "paddingLeft": "20px",
+   "paddingRight": "20px",
+   "color": "rgb(255, 255, 255)",
+   "overlay": "rgb(0, 0, 0)/0.6"
+  },
+  "ts": {
+   "color": "rgb(255, 255, 255)",
+   "fontFamily": "Yeseva One",
+   "fontSize": "60.8px",
+   "fontWeight": "400",
+   "lineHeight": "76.608px"
+  },
+  "h": 327
+ },
+ "blocks": [
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 100,
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "p",
+         "html": "<strong>Answers to the Most Common Questions For Tattoo Customers</strong>",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "faq",
+   "width": 840,
+   "items": [
+    {
+     "img": {
+      "src": "/wp-content/uploads/2025/03/faq1_ArtHouseTattooHomepageCollage.jpg",
+      "w": 1024,
+      "h": 600,
+      "alt": "Trends"
+     },
+     "q": "Tattoo Trends",
+     "qSize": 25,
+     "bg": "poodle",
+     "c": [
+      {
+       "t": "p",
+       "html": "<strong>Tattoo Trends: What’s In for 2025</strong>",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "There’s a classic argument from tattoo skeptics: “Will you still want that design when you’re in a nursing home?” The answer? A resounding yes. When Gen Z and millennials grow old, we’ll proudly sport tattoos of tiny tacos, minimalist jewelry designs, and hyper-realistic pet portraits. “People are more in-the-moment and less worried about how something will age,” says Portland-based tattoo artist Ian Haight.",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "img",
+       "src": "/wp-content/uploads/2025/02/Tattoo-Trends.jpg",
+       "w": 300,
+       "h": 300,
+       "alt": "Trends",
+       "dw": 300,
+       "m": [
+        0,
+        0
+       ]
+      },
+      {
+       "t": "p",
+       "html": "As tattoos continue to shed their stigma, rules about placement and style are disappearing. “There’s no longer a divide between ‘good tattoos’ and ‘bad tattoos,’” says Krizo Valkov, another Portland tattooist. “The industry has evolved beyond gatekeepers. Thanks to the internet, artists now have niche audiences who connect with their unique styles.”",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>Trending Tattoo Styles</strong>",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "img",
+       "src": "/wp-content/uploads/2025/03/faq1_MemphisTattooTrend.jpg",
+       "w": 300,
+       "h": 300,
+       "alt": "Memphis",
+       "dw": 300,
+       "m": [
+        0,
+        0
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>Memphis Pattern</strong>",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "Think ‘80s graphic design: bold, colorful shapes floating in space, like something off a <strong>Trapper Keeper</strong> or the opening credits of <em>Saved by the Bell.</em> “People are embracing late ‘80s and ‘90s nostalgia,” says Haight. These tattoos often feature pastel triangles, neon green squiggles, or lightning bolts—breaking the traditional rule that tattoos need black outlines for longevity. “Sure, black lasts longer,” Haight admits, “but people just don’t care about that as much anymore.”",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "img",
+       "src": "/wp-content/uploads/2025/03/faq1_HyperRealsimTwoDimensionalTattoo.jpg",
+       "w": 300,
+       "h": 300,
+       "alt": "Realism",
+       "dw": 300,
+       "m": [
+        0,
+        0
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>Realism Meets Two-Dimensional Design</strong>",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "Tattoo trends are all about mixing styles, and one of the most requested combos is hyper-realism with two-dimensional art. Ana Guzman, a tattoo artist in NYC, says clients are drawn to the playful contrast: realistic objects paired with intentionally flat, cartoonish elements. Think Bad Bunny’s tattoo of a realistic vase holding two-dimensional flowers.",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "img",
+       "src": "/wp-content/uploads/2025/03/faq1_stickerSleeve.jpg",
+       "w": 300,
+       "h": 300,
+       "alt": "Sticker Sleeve",
+       "dw": 300,
+       "m": [
+        0,
+        0
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>Sticker Sleeves</strong>",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "Instead of a full-arm piece, many tattoo lovers are opting for <strong>sticker sleeves</strong>—a collection of small, scattered tattoos. “It’s cute, delicate, and budget-friendly,” says NYC-based tattooist Rosa Bluestone Perr. Rather than saving up for a large piece, clients build their sleeve over time with tiny, meaningful (or totally random) designs. Haight describes this as the rise of <strong>lo-fi tattoos</strong>—simple, often impulsive designs. “People are embracing meaningless, silly tattoos. The idea that every tattoo has to have deep meaning is overrated,” he says.",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "img",
+       "src": "/wp-content/uploads/2025/03/faq1_JewleryTattoo.jpg",
+       "w": 300,
+       "h": 300,
+       "alt": "Permanent Jewelry",
+       "dw": 300,
+       "m": [
+        0,
+        0
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>Permanent Jewelry Tattoos</strong>",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "Just as welded bracelets and anklets have become popular, tattooed jewelry is making waves. Bluestone Perr specializes in delicate inked rings and bracelets, often designed to mimic real jewelry. “They’re a beautiful adornment,” she says. “And unlike traditional jewelry, you can’t lose them.”",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "img",
+       "src": "/wp-content/uploads/2025/03/faq1_PetPortraitTattoo.jpg",
+       "w": 300,
+       "h": 300,
+       "alt": "Pets",
+       "dw": 300,
+       "m": [
+        0,
+        0
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>Pet Portraits</strong>",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "Micro-realism remains a favorite, but one particular subject is stealing the spotlight: <strong>pet portraits.</strong> Guzman notes a growing demand for hyper-realistic tattoos of furry companions. “People are obsessed with their pets and want to keep them with them forever,” she says.",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "img",
+       "src": "/wp-content/uploads/2025/03/faq1_NostaglicTattoos.jpg",
+       "w": 300,
+       "h": 300,
+       "alt": "Notstalgic",
+       "dw": 300,
+       "m": [
+        0,
+        0
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>Nostalgic Fan Tattoos</strong>",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "From <em>SpongeBob SquarePants</em> to <em>Rugrats</em>, nostalgic cartoons are making a comeback in tattoo form. Guzman has seen an uptick in clients requesting tattoos of childhood icons like Hello Kitty and Disney characters. The trend extends beyond animation—many are choosing tattoos inspired by books, movies, or childhood drawings that hold sentimental value.",
+       "m": [
+        16,
+        16
+       ]
+      }
+     ]
+    },
+    {
+     "img": {
+      "src": "/wp-content/uploads/2025/02/RibCageTattoo.png",
+      "w": 1080,
+      "h": 1080,
+      "alt": "Cat"
+     },
+     "q": "Most Painful Area to Get A Tattoo",
+     "qSize": 25,
+     "bg": "cat",
+     "c": [
+      {
+       "t": "p",
+       "html": "<strong>The Ten Most Painful Places to Get a Tattoo</strong>",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "Getting a tattoo can be an intense experience, but some parts of the body are undeniably more painful than others. Here’s a look at the ten most painful spots to get inked:",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "img",
+       "src": "/wp-content/uploads/2025/03/faq2_HeadTattoo.jpg",
+       "w": 300,
+       "h": 300,
+       "alt": "Head",
+       "dw": 300,
+       "m": [
+        0,
+        0
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>1. Head Tattoos</strong>: The head is one of the most painful spots due to its lack of fat, muscle, and skin protection, which leaves the needle closer to the skull. Additionally, its proximity to the trigeminal nerve makes this area highly sensitive.",
+       "m": [
+        4,
+        0
+       ]
+      },
+      {
+       "t": "img",
+       "src": "/wp-content/uploads/2025/03/faq2_WhyDoPeopleGetFaceTattoos.jpg",
+       "w": 300,
+       "h": 300,
+       "alt": "Face",
+       "dw": 300,
+       "m": [
+        16,
+        0
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>2. Face Tattoos</strong>: Like the head, face tattoos are notorious for being excruciating, thanks to the thin skin and proximity to the bones. Areas like the forehead and nose bridge are especially painful, with the vibration from the tattoo machine amplifying the discomfort.",
+       "m": [
+        4,
+        0
+       ]
+      },
+      {
+       "t": "img",
+       "src": "/wp-content/uploads/2025/03/faq2_FootTattoo.jpg",
+       "w": 300,
+       "h": 300,
+       "alt": "Foot",
+       "dw": 300,
+       "m": [
+        16,
+        0
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>3. Foot Tattoos</strong>: With minimal fat and muscle, the foot is one of the most sensitive areas. The skin is thin, and the bones are close to the surface, making it a challenging spot for tattoo artists and leading to potential touch-ups.",
+       "m": [
+        4,
+        0
+       ]
+      },
+      {
+       "t": "img",
+       "src": "/wp-content/uploads/2025/03/faq2_AnkleTattoo.jpg",
+       "w": 300,
+       "h": 300,
+       "alt": "Ankle",
+       "dw": 300,
+       "m": [
+        16,
+        0
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>4. Ankle Tattoos</strong>: The ankle is another bony area where the skin is thin, making tattooing difficult and painful. The lack of cushioning between the needle and bone adds to the discomfort.",
+       "m": [
+        4,
+        0
+       ]
+      },
+      {
+       "t": "img",
+       "src": "/wp-content/uploads/2025/03/faq2_HandTattoo.jpg",
+       "w": 300,
+       "h": 300,
+       "alt": "Hand",
+       "dw": 300,
+       "m": [
+        16,
+        0
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>5. Hand Tattoos</strong>: Like the feet, the hands have very little fat, muscle, or skin to provide protection, making them quite painful to tattoo. The numerous nerve endings, especially in the fingers and palms, can make the process especially uncomfortable.",
+       "m": [
+        4,
+        0
+       ]
+      },
+      {
+       "t": "img",
+       "src": "/wp-content/uploads/2025/03/faq2_rib-tiger-tattoo.jpg",
+       "w": 300,
+       "h": 300,
+       "alt": "Ribcage",
+       "dw": 300,
+       "m": [
+        16,
+        0
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>6. Rib Cage Tattoos</strong>: The rib cage is a popular tattoo location, but it’s also one of the most painful. With little fat or muscle and a high concentration of nerves, combined with the movement from breathing, this area can be tough to endure.",
+       "m": [
+        4,
+        0
+       ]
+      },
+      {
+       "t": "img",
+       "src": "/wp-content/uploads/2025/03/faq2_SternumTattoo.jpg",
+       "w": 300,
+       "h": 300,
+       "alt": "Sternum",
+       "dw": 300,
+       "m": [
+        16,
+        0
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>7. Sternum Tattoos</strong>: Much like the rib cage, the sternum is painful due to the protruding bone, thin skin, and the dense network of nerves. The constant movement while breathing only adds to the discomfort during the process.",
+       "m": [
+        4,
+        0
+       ]
+      },
+      {
+       "t": "img",
+       "src": "/wp-content/uploads/2025/03/faq2_ElbowTattoo.jpg",
+       "w": 300,
+       "h": 300,
+       "alt": "Elbow",
+       "dw": 300,
+       "m": [
+        16,
+        0
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>8. Elbow Tattoos</strong>: The elbow is a tricky spot, with some people finding it intensely painful. The proximity to the bone, the joint’s movement, and the lack of cushioning make this area tough to endure.",
+       "m": [
+        4,
+        0
+       ]
+      },
+      {
+       "t": "img",
+       "src": "/wp-content/uploads/2025/03/faq2_ButtCheekTattoo.jpg",
+       "w": 300,
+       "h": 300,
+       "alt": "Butt Cheeks",
+       "dw": 300,
+       "m": [
+        16,
+        0
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>9. Butt Cheek Tattoos</strong>: Although the butt has more fat and muscle than other areas, the abundance of nerve endings makes tattooing here uncomfortable. The healing process can also be more difficult due to the area’s frequent use.",
+       "m": [
+        4,
+        0
+       ]
+      },
+      {
+       "t": "img",
+       "src": "/wp-content/uploads/2025/03/faq2_ThighTattoo.jpg",
+       "w": 300,
+       "h": 300,
+       "alt": "Inner Thigh",
+       "dw": 300,
+       "m": [
+        16,
+        0
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>10. Inner Thigh Tattoos</strong>: While the inner thigh might seem less painful, it can still be quite sensitive due to the skin’s sensitivity and the potential for friction with clothing, making the healing process slower and more painful.",
+       "m": [
+        4,
+        0
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>💡Bonus: Genital Tattoos</strong>: The genital area is the most painful place to get a tattoo. This region’s extreme sensitivity and abundance of nerve endings make it a tough spot for many, and the recovery process can be especially challenging.",
+       "m": [
+        32,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "While these spots may be more painful, it’s important to remember that tattoos are a powerful form of self-expression, and the temporary pain is worth the lasting joy and meaning they can bring.",
+       "m": [
+        16,
+        16
+       ]
+      }
+     ]
+    },
+    {
+     "img": {
+      "src": "/wp-content/uploads/2025/02/ForearmTattoo.png",
+      "w": 1080,
+      "h": 1080,
+      "alt": "Cat"
+     },
+     "q": "Least painful areas for a tattoo",
+     "qSize": 25,
+     "bg": "cat",
+     "c": [
+      {
+       "t": "p",
+       "html": "<strong>Least painful areas for a tattoo</strong>",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>The Truth About Tattoo Pain: Where It Hurts Less</strong>",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "Let’s be real—getting a tattoo hurts. But the good news? Some areas are far less painful than others.",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "If you’re planning your first tattoo or adding to your collection, you’re probably wondering: <em>How painful is it? And does the placement make a difference?</em>",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "The short answer: yes, it does. While everyone experiences pain differently, certain spots on the body tend to be more bearable. So, if you’re nervous about the pain, choosing the right placement can make a big difference.",
+       "s": {
+        "fontStyle": "italic"
+       },
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "img",
+       "src": "/wp-content/uploads/2025/03/faq3_ForearmTattoo2.jpg",
+       "w": 300,
+       "h": 300,
+       "alt": "Forearm",
+       "dw": 300,
+       "m": [
+        0,
+        0
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>Where Does a Tattoo Hurt the Least?</strong>",
+       "s": {
+        "fontStyle": "italic"
+       },
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "In general, areas with thicker skin, fewer nerve endings, and a bit of fat cushion the pain better. On the flip side, bony areas or spots with lots of nerve endings—like the ribs, feet, or spine—tend to be more painful.",
+       "s": {
+        "fontStyle": "italic"
+       },
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "We asked our tattooed friends and the Stories &amp; Ink team where they found tattoos the least painful. Here’s the top list:",
+       "s": {
+        "fontStyle": "italic"
+       },
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "\n<strong>1️⃣ Forearms</strong> (voted the least painful spot)\n<br>\n<strong>2️⃣Outer upper arms</strong>\n<br>\n<strong>3️⃣Outer shoulders</strong>\n<br>\n<strong>4️⃣Outer upper thighs</strong>\n<br>\n<strong>5️⃣Calves</strong>\n<br>\n<strong>6️⃣Lower back</strong>\n<br>\n",
+       "s": {
+        "fontStyle": "italic"
+       },
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "img",
+       "src": "/wp-content/uploads/2025/03/faq3_CalfTattoo.jpg",
+       "w": 300,
+       "h": 300,
+       "alt": "Calf",
+       "dw": 300,
+       "m": [
+        0,
+        0
+       ]
+      },
+      {
+       "t": "p",
+       "html": "If you’re getting your first tattoo, these areas might be a good starting point. That said, pain is subjective—some people find shins, scalps, fingers, and even chests to be surprisingly manageable!",
+       "s": {
+        "fontStyle": "italic"
+       },
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>Forearm Tattoos: The Most Bearable Spot</strong>",
+       "s": {
+        "fontStyle": "italic"
+       },
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "Forearms ranked #1 among our team as the least painful place to get inked.",
+       "s": {
+        "fontStyle": "italic"
+       },
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "Not sure if your chosen spot will hurt? Creative Director Mikkel Elkjaer has a simple trick:",
+       "s": {
+        "fontStyle": "italic"
+       },
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<em>“I always pinch myself where I’m getting tattooed to get an idea of how painful it might be.”</em>",
+       "s": {
+        "fontStyle": "italic"
+       },
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>What Affects Tattoo Pain?</strong>",
+       "s": {
+        "fontStyle": "italic"
+       },
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "Pain tolerance varies from person to person, but several factors influence how much a tattoo might hurt:",
+       "s": {
+        "fontStyle": "italic"
+       },
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "img",
+       "src": "/wp-content/uploads/2025/03/faq3_LowerBackTattoo.jpg",
+       "w": 300,
+       "h": 300,
+       "alt": "Lower Back",
+       "dw": 300,
+       "m": [
+        0,
+        0
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong> ✔ Your Age</strong>\nSome studies suggest that pain sensitivity decreases with age. However, many tattooed folks feel that sitting through long sessions gets harder over time. If you have a tattooed grandparent, ask them what they think!",
+       "s": {
+        "fontStyle": "italic"
+       },
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong> ✔ Biological Sex &amp; Hormones</strong>\n\n",
+       "s": {
+        "fontStyle": "italic"
+       },
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "Research indicates that biologically female individuals may have a lower pain tolerance, though studies are limited. Additionally, hormonal changes—like menstruation—can make pain feel more intense.",
+       "s": {
+        "fontStyle": "italic"
+       },
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong> ✔ Tattoo Technique</strong>\nYour chosen tattoo style affects the pain level. Bold, heavy lines and color work can feel more intense than fine-line tattoos. Hand-poked tattoos are often gentler, but some people actually find them more painful than machine work.",
+       "s": {
+        "fontStyle": "italic"
+       },
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong> ✔ Session Length</strong>\nShorter sessions tend to be less painful simply because they don’t last as long. The longer you sit, the more irritated your skin becomes—and staying in an uncomfortable position can make the pain feel worse.",
+       "s": {
+        "fontStyle": "italic"
+       },
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong> ✔ Your Tattoo Artist</strong>\nSome artists have a heavier hand, while others are more gentle. If possible, ask someone who’s been tattooed by your artist before to get an idea of their technique.",
+       "s": {
+        "fontStyle": "italic"
+       },
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong> ✔ Your Mindset &amp; Expectations</strong>\nPain perception is partly mental. If you go into your session expecting extreme pain, you might experience it more intensely. On the other hand, if you’re prepared for discomfort but not dreading it, you may find it easier to handle.",
+       "s": {
+        "fontStyle": "italic"
+       },
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong> ✔ How You’re Feeling That Day</strong>\nBeing well-rested and properly fed can help. If you’re stressed, exhausted, or haven’t eaten, the pain may feel more intense.",
+       "s": {
+        "fontStyle": "italic"
+       },
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "img",
+       "src": "/wp-content/uploads/2025/03/faq3_OuterUpperArmTattoo.jpg",
+       "w": 300,
+       "h": 300,
+       "alt": "Outer Upper Arm",
+       "dw": 300,
+       "m": [
+        0,
+        0
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<em>“If I haven’t had enough sleep or a good breakfast before a tattoo, I definitely feel a difference in my pain tolerance,”</em> one of our tattooed friends shared. “I always keep a snack on hand just in case.”",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>Special Cases: Scars, Stretch Marks &amp; Cover-Ups</strong>",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "\n<strong>Tattooing Over Scars</strong>: The pain level depends on the depth and size of the scar. Your artist can guide you on what to expect.",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "\n<strong>Tattooing Over Stretch Marks</strong>: These areas can be more sensitive, so expect slightly more discomfort.",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>Cover-Up Tattoos</strong>: Since you’re tattooing over old ink (and possibly scar tissue), the pain may be more intense—but experiences vary.",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>Least Painful Spots by Gender</strong>",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "\n<strong>🔴 For Women:</strong> Areas with thicker skin and fewer nerve endings—like the outer shoulders or upper thighs—tend to hurt less.",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>🔴 For Men:</strong> The forearm and outer upper arm are the least painful, making them great choices for sleeve tattoos.\n",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "\n<strong>💡Final Thoughts</strong>",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "Yes, tattoos hurt—but choosing the right spot can make a big difference. If you’re new to tattoos or just want a more comfortable experience, consider starting with the forearm, upper arm, or thigh. And remember: pain is temporary, but your tattoo is forever!",
+       "m": [
+        16,
+        16
+       ]
+      }
+     ]
+    },
+    {
+     "img": {
+      "src": "/wp-content/uploads/2025/03/faq4_FindingThePerfectTattooArtist.jpg",
+      "w": 432,
+      "h": 432,
+      "alt": "Cat"
+     },
+     "q": "What to Look for In a tattoo artist",
+     "qSize": 25,
+     "bg": "cat",
+     "c": [
+      {
+       "t": "p",
+       "html": "<strong>Finding the Perfect Tattoo Artist</strong>",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "So, you’ve decided to get a new tattoo—exciting! Now comes the crucial step: finding the right tattoo artist to bring your vision to life.",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "Much like job hunting, this process requires time, research, and clear communication. At TattooMe, we simplify the journey by guiding you to artists who match your style, budget, and expectations. This guide will walk you through everything you need to consider, from selecting a tattoo style to budgeting and choosing the ideal artist.",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "img",
+       "src": "/wp-content/uploads/2025/03/faq4_DefineYourStyle.jpg",
+       "w": 300,
+       "h": 300,
+       "alt": "Define your style",
+       "dw": 300,
+       "m": [
+        0,
+        0
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>Define Your Style</strong>",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "Whether you have a clear design in mind or just a rough idea, you likely prefer a specific tattoo style. Tattoo styles vary widely—Black &amp; Grey, Stick and Poke, Neo-Traditional, Blackwork, Tribal, Realism, and more. Most artists specialize in a particular style, so choosing one who regularly works within your desired aesthetic is key to achieving the best results.",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "img",
+       "src": "/wp-content/uploads/2025/03/faq4_SetYourBudget.jpg",
+       "w": 300,
+       "h": 300,
+       "alt": "Budget",
+       "dw": 300,
+       "m": [
+        0,
+        0
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>Set Your Budget</strong>",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "Quality tattoos are an investment, and it’s worth saving up for the piece you truly want rather than settling for something less. Highly skilled and experienced artists may charge more, and some may have long waitlists. If your dream artist is booked or outside your budget, consider waiting and planning accordingly. Also, factor in travel expenses if the perfect artist isn’t local.",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "img",
+       "src": "/wp-content/uploads/2025/03/faq4_DoYourResearch.jpg",
+       "w": 300,
+       "h": 300,
+       "alt": "Do Your Research",
+       "dw": 300,
+       "m": [
+        0,
+        0
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>Do Your Research</strong>",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "With thousands of tattoo artists available, narrowing down your options can feel overwhelming. Platforms like TattooMe help streamline the process by offering artist directories and verified portfolios. Search for artists based on style and location to make the selection easier and ensure you’re looking at reputable professionals.",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "img",
+       "src": "/wp-content/uploads/2025/03/faq4_CommunincateClearly.jpg",
+       "w": 300,
+       "h": 300,
+       "alt": "Communicate",
+       "dw": 300,
+       "m": [
+        0,
+        0
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>Communicate Clearly</strong>",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "A professional tattoo artist should be open to discussing your ideas, offering insights, and answering your questions. Don’t hesitate to reach out for clarity. For intricate or custom designs, many artists will create multiple drafts to refine the concept. If possible, visit the studio beforehand to observe the artist at work—just be sure to ask permission first.",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "img",
+       "src": "/wp-content/uploads/2025/03/faq4_TakeYourTime.jpg",
+       "w": 300,
+       "h": 300,
+       "alt": "Take Your Time",
+       "dw": 300,
+       "m": [
+        0,
+        0
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>Take Your Time</strong>",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "Unlike a job, a tattoo is permanent—so there’s no need to rush. Take the time to explore styles, get to know potential artists, and ensure your budget aligns before booking. A little patience now will lead to a tattoo you’ll love for a lifetime.",
+       "m": [
+        16,
+        16
+       ]
+      }
+     ]
+    },
+    {
+     "img": {
+      "src": "/wp-content/uploads/2025/03/faq5_FaceTattoos.jpg",
+      "w": 432,
+      "h": 432,
+      "alt": "Face"
+     },
+     "q": "Face Tattoos what to consider before you commit",
+     "qSize": 25,
+     "bg": "cat",
+     "c": [
+      {
+       "t": "p",
+       "html": "<strong>Face Tattoos: What You Should Know Before Getting One</strong>",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>Why Do People Get Face Tattoos?</strong>",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "People choose face tattoos for various reasons—self-expression, spirituality, life changes, or simply for fun. In recent years, celebrities like Chris Brown, Amber Rose, Lil Wayne, Justin Bieber, and Kat Von D have helped make face tattoos more socially accepted. However, they remain a controversial choice.",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>Important Considerations Before Getting a Face Tattoo</strong>",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "If you’re thinking about getting a face tattoo but are unsure whether it’s the right decision, here are some key factors to consider:",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "\n<strong> 💰Cost and Maintenance</strong>\n\nFace tattoos often come at a higher price than tattoos on other body parts. Costs vary based on location, tattoo size, color, and ink type. Expect to spend a significant amount, as reputable artists may charge thousands for the procedure. Additionally, not all tattoo artists are willing to tattoo faces, which may require traveling to find the right artist.\nSince face tattoos require regular upkeep, be prepared for ongoing costs. If you ever want a cover-up or removal, those procedures are expensive as well.\n<strong> \n<br>\n📆Longevity and Maintenance</strong>\nLike any other tattoo, face tattoos require care and touch-ups over time. If you’re not prepared for maintenance costs, this may not be the best choice for you.\n<br>\n\n<strong> Visibility and Covering Options</strong>\n\nFace tattoos are highly visible, making them difficult to conceal. If you end up regretting your decision, covering them with makeup or bandages is possible but inconvenient. Removal options like laser treatments are costly and may not fully erase larger tattoos.",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "\n<strong> Cultural and Social Acceptance</strong>\n\nFace tattoos remain controversial in many cultures. Some traditional societies have deep-rooted tattoo practices, but cultural appropriation is a concern. Be mindful of how your tattoo choice may be perceived in different settings.",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "\n<strong> Personal Motivation</strong>\n\nBefore committing, ask yourself why you want a face tattoo. If your goal is to mark a new life direction, consider other ways to achieve this change without permanently altering your appearance.",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>👉FAQ About Face Tattoos</strong>",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>Can You Get a Job With a Face Tattoo?</strong>",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "Finding a job with a face tattoo can be more challenging. While not impossible, some employers may have strict policies against visible tattoos.",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>Do Face Tattoos Hurt?</strong>",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "Yes, face tattoos tend to be more painful due to the lack of fat and muscle in the area.",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>Can You Cover Up a Face Tattoo?</strong>",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "Yes, but it can be difficult. Makeup and waterproof bandages can help, but finding the right product may take some trial and error.",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>Is Laser Removal an Option?</strong>",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "Laser removal is possible, but it’s more effective on smaller tattoos. Larger designs may require multiple sessions and still might not be completely removed.",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>How Much Does a Face Tattoo Cost?</strong>",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "Prices vary based on the artist, design, and size. Generally, face tattoos cost more due to the delicate nature of the area.",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>Do Face Tattoos Fade Over Time?</strong>",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "Yes, they can fade depending on factors like ink quality, sun exposure, and skin care. Proper aftercare can help maintain the tattoo’s longevity.",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>Popular Face Tattoo Ideas</strong>",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "If you’re committed to getting a face tattoo, here are some meaningful designs to consider:",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "img",
+       "src": "/wp-content/uploads/2025/03/faq5_StarFaceTattoo.jpg",
+       "w": 300,
+       "h": 300,
+       "alt": "Stars",
+       "dw": 300,
+       "m": [
+        16,
+        0
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>Stars</strong> – A simple yet artistic choice",
+       "m": [
+        6,
+        0
+       ]
+      },
+      {
+       "t": "img",
+       "src": "/wp-content/uploads/2025/03/faq5_SpiderWebFaceTattoo.jpg",
+       "w": 300,
+       "h": 300,
+       "alt": "Spider Webs",
+       "dw": 300,
+       "m": [
+        16,
+        0
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>Spider Webs</strong> – Symbolizing life, death, or personal struggles",
+       "m": [
+        6,
+        0
+       ]
+      },
+      {
+       "t": "img",
+       "src": "/wp-content/uploads/2025/03/faq5_SkullsFaceTattoo.jpg",
+       "w": 300,
+       "h": 300,
+       "alt": "Skulls",
+       "dw": 300,
+       "m": [
+        16,
+        0
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>Skulls</strong> – Representing mortality and resilience",
+       "m": [
+        6,
+        0
+       ]
+      },
+      {
+       "t": "img",
+       "src": "/wp-content/uploads/2025/03/faq5_AngelWingsFaceTattoo.jpg",
+       "w": 300,
+       "h": 300,
+       "alt": "Angel Wings",
+       "dw": 300,
+       "m": [
+        16,
+        0
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>Angel Wings &amp; Flames</strong> – Expressing spirituality or transformation",
+       "m": [
+        6,
+        0
+       ]
+      },
+      {
+       "t": "img",
+       "src": "/wp-content/uploads/2025/03/faq5_AnchorFaceTattoo.jpg",
+       "w": 300,
+       "h": 300,
+       "alt": "Anchor",
+       "dw": 300,
+       "m": [
+        16,
+        0
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>Anchors</strong> – A symbol of stability and hope",
+       "m": [
+        6,
+        0
+       ]
+      },
+      {
+       "t": "img",
+       "src": "/wp-content/uploads/2025/03/faq5_TreeFaceTattoo.jpg",
+       "w": 300,
+       "h": 300,
+       "alt": "Trees",
+       "dw": 300,
+       "m": [
+        16,
+        0
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>Trees</strong> – Signifying growth and family connections",
+       "m": [
+        6,
+        0
+       ]
+      },
+      {
+       "t": "img",
+       "src": "/wp-content/uploads/2025/03/faq5_FeatherFaceTattoo.jpg",
+       "w": 300,
+       "h": 300,
+       "alt": "Feathers",
+       "dw": 300,
+       "m": [
+        16,
+        0
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>Feathers</strong> – Representing peace and serenity",
+       "m": [
+        6,
+        0
+       ]
+      },
+      {
+       "t": "img",
+       "src": "/wp-content/uploads/2025/03/faq5_MoonFaceTattoo.jpg",
+       "w": 300,
+       "h": 300,
+       "alt": "Moons",
+       "dw": 300,
+       "m": [
+        16,
+        0
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>Moons</strong> – Symbolizing mystery, renewal, or transformation",
+       "m": [
+        6,
+        0
+       ]
+      },
+      {
+       "t": "img",
+       "src": "/wp-content/uploads/2025/03/faq5_RosesFaceTattoo.jpg",
+       "w": 300,
+       "h": 300,
+       "alt": "Roses",
+       "dw": 300,
+       "m": [
+        16,
+        0
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>Roses</strong> – Representing love and beauty",
+       "m": [
+        6,
+        0
+       ]
+      },
+      {
+       "t": "img",
+       "src": "/wp-content/uploads/2025/03/faq5_DiagonalLinesFaceTattoo.jpg",
+       "w": 300,
+       "h": 300,
+       "alt": "Diagonal Lines",
+       "dw": 300,
+       "m": [
+        16,
+        0
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>Diagonal Lines</strong> – A minimalist but striking choice",
+       "m": [
+        6,
+        0
+       ]
+      },
+      {
+       "t": "img",
+       "src": "/wp-content/uploads/2025/03/faq5_HeartFaceTattoo.jpg",
+       "w": 300,
+       "h": 300,
+       "alt": "Hearts",
+       "dw": 300,
+       "m": [
+        16,
+        0
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>Hearts</strong> – Symbolizing love, strength, and courage",
+       "m": [
+        6,
+        0
+       ]
+      },
+      {
+       "t": "img",
+       "src": "/wp-content/uploads/2025/03/faq5_DragonFlyFaceTattoo.jpg",
+       "w": 300,
+       "h": 300,
+       "alt": "Dragonflies",
+       "dw": 300,
+       "m": [
+        16,
+        0
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>Dragonflies</strong> – Signifying transcendence and change",
+       "m": [
+        6,
+        0
+       ]
+      },
+      {
+       "t": "img",
+       "src": "/wp-content/uploads/2025/03/faq5_SunFaceTattoo.jpg",
+       "w": 300,
+       "h": 300,
+       "alt": "Sun",
+       "dw": 300,
+       "m": [
+        16,
+        0
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>Sun Rays</strong> – Representing growth and energy",
+       "m": [
+        6,
+        0
+       ]
+      },
+      {
+       "t": "img",
+       "src": "/wp-content/uploads/2025/03/faq5_TearDropFaceTattoo.jpg",
+       "w": 300,
+       "h": 300,
+       "alt": "Teardrop",
+       "dw": 300,
+       "m": [
+        16,
+        0
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>Teardrop Tattoos</strong> – Often associated with mourning, but also redemption",
+       "m": [
+        6,
+        0
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>Final Thoughts</strong>",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "Getting a face tattoo is a significant decision. It can be a bold and artistic way to express yourself, but it’s essential to do thorough research and choose a reputable tattoo artist. Additionally, proper aftercare will help maintain the tattoo’s quality and longevity. Make sure this choice aligns with your long-term goals before committing.",
+       "m": [
+        16,
+        16
+       ]
+      }
+     ]
+    },
+    {
+     "img": {
+      "src": "/wp-content/uploads/2025/03/Aftercare.jpg",
+      "w": 768,
+      "h": 768,
+      "alt": "AfterCare"
+     },
+     "q": "Tattoo After Care",
+     "qSize": 25,
+     "bg": "cat",
+     "c": [
+      {
+       "t": "p",
+       "html": "<strong>Tattoo Aftercare: A Guide to Caring for Your New Ink</strong>",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "Taking proper care of your new tattoo is crucial for a smooth and quick healing process. This guide will walk you through essential aftercare steps, key products to use, and important precautions to ensure your tattoo heals beautifully.",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>Key Aftercare Steps:</strong>",
+       "m": [
+        16,
+        0
+       ]
+      },
+      {
+       "t": "img",
+       "src": "/wp-content/uploads/2025/03/faq6_InitialBandage.jpg",
+       "w": 300,
+       "h": 300,
+       "alt": "Initial Bandage",
+       "dw": 300,
+       "m": [
+        16,
+        0
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>Initial Bandage</strong>: Keep the bandage on for at least two hours after getting your tattoo.",
+       "m": [
+        6,
+        0
+       ]
+      },
+      {
+       "t": "img",
+       "src": "/wp-content/uploads/2025/03/faq6_Cleansing.jpg",
+       "w": 300,
+       "h": 300,
+       "alt": "Regular Cleaning",
+       "dw": 300,
+       "m": [
+        16,
+        0
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>Cleansing</strong>: Once you remove the bandage, gently wash your tattoo with an antibacterial, fragrance-free soap and warm water.",
+       "m": [
+        6,
+        0
+       ]
+      },
+      {
+       "t": "img",
+       "src": "/wp-content/uploads/2025/03/faq6_AvoidSubmergingTattooWater.jpg",
+       "w": 300,
+       "h": 300,
+       "alt": "Avoid Submerging",
+       "dw": 300,
+       "m": [
+        16,
+        0
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>Avoid Submerging</strong>: Stick to showers for 2-3 weeks to avoid soaking the tattoo in water, which can expose it to bacteria.",
+       "m": [
+        6,
+        0
+       ]
+      },
+      {
+       "t": "img",
+       "src": "/wp-content/uploads/2025/03/faq6_RegularCleaning.jpg",
+       "w": 300,
+       "h": 300,
+       "alt": "Cleansing",
+       "dw": 300,
+       "m": [
+        16,
+        0
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>Regular Cleaning</strong>: Wash your tattoo 1-2 times a day, especially if it’s oozing.",
+       "m": [
+        6,
+        0
+       ]
+      },
+      {
+       "t": "img",
+       "src": "/wp-content/uploads/2025/03/faq6_NOPickingORPeeling.jpg",
+       "w": 300,
+       "h": 300,
+       "alt": "Do not Pick",
+       "dw": 300,
+       "m": [
+        16,
+        0
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>No Picking or Peeling</strong>: Don’t pick at or peel scabs; let them heal naturally.",
+       "m": [
+        6,
+        0
+       ]
+      },
+      {
+       "t": "img",
+       "src": "/wp-content/uploads/2025/03/faq6_MoisturizeCarefully.jpg",
+       "w": 300,
+       "h": 300,
+       "alt": "Moisturize ",
+       "dw": 300,
+       "m": [
+        16,
+        0
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>Moisturize Carefully</strong>: If your tattoo feels dry, apply a small amount of coconut oil or a fragrance-free lotion. Avoid over-moisturizing.",
+       "m": [
+        6,
+        0
+       ]
+      },
+      {
+       "t": "img",
+       "src": "/wp-content/uploads/2025/03/faq6_SunProtection.jpg",
+       "w": 300,
+       "h": 300,
+       "alt": "Sun Protection",
+       "dw": 300,
+       "m": [
+        16,
+        0
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>Sun Protection</strong>: Do not apply sunscreen to a healing tattoo. Instead, cover it with clothing to protect it from direct sunlight.",
+       "m": [
+        6,
+        0
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>Recommended Products:</strong>\n<br>\n\n🔹Use lotions, butters, or oils that are free from synthetic chemicals.\n<br>\n🔹Coconut oil, especially unrefined Virgin coconut oil, is highly recommended for aftercare.",
+       "m": [
+        16,
+        0
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>Important Precautions:</strong>\n<br>\n<strong>1️⃣ Sun Exposure</strong>: Sunscreens are not suitable for fresh tattoos. Always cover the tattoo when going out in the sun.\n<br>\n<strong>2️⃣ Tight Clothing</strong>: Avoid tight clothing that may rub against the tattoo. Choose loose-fitting clothes to prevent irritation.\n<br>\n<strong>3️⃣ Sleeping</strong>: Sleep with your tattoo exposed to air if possible. If necessary, place a clean, thin towel over it to prevent it from sticking to sheets.\n<br>\n<strong>4️⃣Avoid Picking</strong>: Do not pick, scrub, or scratch scabs. Allow your tattoo to heal naturally.\n<br>\n<strong>5️⃣Avoid Baths</strong>: Stick to showers instead of baths for 2-3 weeks to prevent bacterial exposure.",
+       "m": [
+        16,
+        0
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>Symptoms to Watch For:</strong>",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "\n<strong>🔥 Pimples</strong>: If you notice pimples around your tattoo, it could be a sign of over-moisturizing. Cut back on lotion or oil.\n<br>\n<strong>⚠ Seek Medical Help</strong>: If you experience severe pain, prolonged plasma oozing, or thick scabs with bleeding, contact a healthcare professional.\n<br>\n<br>\n\nBy following these aftercare steps, you’ll help ensure that your tattoo heals properly and stays vibrant for years to come. While the effort may seem demanding at first, it pays off with a beautifully preserved tattoo that will continue to impress. Good luck with your healing journey!",
+       "m": [
+        16,
+        16
+       ]
+      }
+     ]
+    },
+    {
+     "img": {
+      "src": "/wp-content/uploads/2025/03/faq7_Etiquette.jpg",
+      "w": 540,
+      "h": 405,
+      "alt": "Etiquette"
+     },
+     "q": "Tattoo Shop Etiquette: How to Be a Great Client",
+     "qSize": 25,
+     "bg": "cat",
+     "c": [
+      {
+       "t": "img",
+       "src": "/wp-content/uploads/2025/03/faq7_HaveAClearIdea.jpg",
+       "w": 300,
+       "h": 300,
+       "alt": "Clear Idea",
+       "dw": 300,
+       "m": [
+        16,
+        0
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>Have a Clear Idea</strong>: Before your appointment, know what design you want. Bringing reference images is super helpful, giving your artist a solid base to work with and perfect for the final design.",
+       "m": [
+        6,
+        0
+       ]
+      },
+      {
+       "t": "img",
+       "src": "/wp-content/uploads/2025/03/faq7_StayFresh.jpg",
+       "w": 300,
+       "h": 300,
+       "alt": "Stay Fresh",
+       "dw": 300,
+       "m": [
+        16,
+        0
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>Stay Fresh</strong>: Tattooing involves close contact, so come showered and, if possible, shave the area you’re getting tattooed. It’s a small gesture that your artist will appreciate.",
+       "m": [
+        6,
+        0
+       ]
+      },
+      {
+       "t": "img",
+       "src": "/wp-content/uploads/2025/03/faq7_DressForTheAppointment.jpg",
+       "w": 300,
+       "h": 300,
+       "alt": "Dress Appropriately",
+       "dw": 300,
+       "m": [
+        16,
+        0
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>Dress Appropriately</strong>: Wear clothes that make it easy to access the area being tattooed. Dark-colored clothing is ideal since it will help avoid ink stains. Also, wear something comfortable—you’ll be in it for a while!",
+       "m": [
+        6,
+        0
+       ]
+      },
+      {
+       "t": "img",
+       "src": "/wp-content/uploads/2025/03/faq7_TakeCareOfYourBody.jpg",
+       "w": 300,
+       "h": 300,
+       "alt": "Take Care of Your Body",
+       "dw": 300,
+       "m": [
+        16,
+        0
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>Take Care of Your Body</strong>: Get plenty of rest before your appointment and stay hydrated. Having a snack or high-energy food will help, too. Avoid coming in intoxicated, as most artists won’t work under those conditions.",
+       "m": [
+        6,
+        0
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>Go Solo (or Bring One Friend)</strong>: It’s best to show up alone or bring just one guest. If you do bring a friend, check with the shop beforehand to see if they can accommodate it. Large groups can be tough in smaller spaces.",
+       "m": [
+        16,
+        0
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>Don’t Rush It</strong>: Tattoos take time, and while artists can give estimates, it’s not always possible to predict exact times. If you have time constraints, it’s better to reschedule so the artist can focus on getting the best result for you.",
+       "m": [
+        16,
+        0
+       ]
+      },
+      {
+       "t": "img",
+       "src": "/wp-content/uploads/2025/03/faq7_LeaveKidsAtHome.jpg",
+       "w": 300,
+       "h": 300,
+       "alt": "No Kids",
+       "dw": 300,
+       "m": [
+        16,
+        0
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>Leave Kids at Home</strong>: Most tattoo shops don’t allow children, especially babies and toddlers. The environment may not be safe or suitable for young ones due to hazardous materials and adult conversations.",
+       "m": [
+        6,
+        0
+       ]
+      },
+      {
+       "t": "img",
+       "src": "/wp-content/uploads/2025/03/faq7_StayStill.jpg",
+       "w": 300,
+       "h": 300,
+       "alt": "Stay Still",
+       "dw": 300,
+       "m": [
+        16,
+        0
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>Stay Still</strong>: A still body ensures clean, precise lines during the tattooing process. If you need to adjust, communicate with your artist so they can work with you.",
+       "m": [
+        6,
+        0
+       ]
+      },
+      {
+       "t": "img",
+       "src": "/wp-content/uploads/2025/03/faq7_tipping.jpg",
+       "w": 300,
+       "h": 300,
+       "alt": "Tip",
+       "dw": 300,
+       "m": [
+        16,
+        0
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>Tipping is Appreciated</strong>: Gratuity is customary, and it’s a great way to show appreciation for your artist’s skill. Not sure how much? Ask at the front desk for guidance.",
+       "m": [
+        6,
+        0
+       ]
+      },
+      {
+       "t": "img",
+       "src": "/wp-content/uploads/2025/03/faq7_FollowYourArtistAftercareInstructions.jpg",
+       "w": 300,
+       "h": 300,
+       "alt": "AfterCare",
+       "dw": 300,
+       "m": [
+        16,
+        0
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>Follow Aftercare Instructions</strong>: Proper aftercare is key to the healing of your new tattoo. Follow the artist’s instructions closely to help your tattoo heal well and look its best.",
+       "m": [
+        6,
+        0
+       ]
+      },
+      {
+       "t": "p",
+       "html": "Whether you’re walking in or booking in advance, following these tips will help ensure a smooth, enjoyable tattoo experience and help you build a strong relationship with your artist for future ink!",
+       "m": [
+        16,
+        16
+       ]
+      }
+     ]
+    },
+    {
+     "img": {
+      "src": "/wp-content/uploads/2025/03/faq8_Heal.jpg",
+      "w": 686,
+      "h": 386,
+      "alt": "Heal"
+     },
+     "q": "How long does it take for a tattoo to heal",
+     "qSize": 25,
+     "bg": "cat",
+     "c": [
+      {
+       "t": "p",
+       "html": "<strong>How Long Does It Take for a Tattoo to Heal?</strong><br>\nThe full healing process for a tattoo usually takes 2-3 weeks, but complete healing, including deeper layers of skin, can take up to 4 months. Here’s what to expect at each stage:",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "img",
+       "src": "/wp-content/uploads/2025/03/faq8_Day1Tattoo.jpg",
+       "w": 300,
+       "h": 300,
+       "alt": "Day1",
+       "dw": 300,
+       "m": [
+        0,
+        0
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>Day 1: Bright, Fresh, and Tight</strong><br>\n• Your tattoo will appear vibrant and bold, resembling the initial design seen at the tattoo shop.<br>\n• Since it’s essentially an open wound, keep it clean using antibacterial soap. Don’t rub or scratch it, and apply a thin layer of A&amp;D ointment.",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "img",
+       "src": "/wp-content/uploads/2025/03/faq8_Day2Oozing.jpg",
+       "w": 300,
+       "h": 300,
+       "alt": "Day2",
+       "dw": 300,
+       "m": [
+        0,
+        0
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>Days 2-6: Oozing</strong><br>\n• Plasma will ooze from the tattoo, mixing with ink and blood cells.<br>\n• Your skin may feel warm as inflammation occurs, a sign that white blood cells and plasma are working to close the outer layer.<br>\n• Avoid soaking in baths or hot tubs during this phase, and continue applying A&amp;D ointment.",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "img",
+       "src": "/wp-content/uploads/2025/03/faq8_Day7Scabbing.jpg",
+       "w": 300,
+       "h": 300,
+       "alt": "Day7",
+       "dw": 300,
+       "m": [
+        0,
+        0
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>Days 7-14: Scabbing and Flaking</strong><br>\n• The outer layer of skin starts to form scabs, providing a protective layer.<br>\n• Don’t pick or peel the scabs off. Use a gentle, fragrance-free lotion to keep your skin moisturized.",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "img",
+       "src": "/wp-content/uploads/2025/03/faq8_Day15Fading.jpg",
+       "w": 300,
+       "h": 300,
+       "alt": "Day15",
+       "dw": 300,
+       "m": [
+        0,
+        0
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>Days 15-30: Fading but Clean</strong><br>\n• Scabbing and flaking will subside, and the tattoo may look slightly duller, but it’s healing well.<br>\n• The outer skin layer will settle in, and moisturizing regularly helps maintain the tattoo’s vibrancy.",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>Throughout the Healing Process:</strong><br>\n• Keep an eye out for signs of infection, such as fever, redness, swelling, pus, raised tissue, or rashes. If these persist, see a doctor.",
+       "m": [
+        16,
+        0
+       ]
+      },
+      {
+       "t": "img",
+       "src": "/wp-content/uploads/2025/03/faq8_TattooHealingProcess.jpg",
+       "w": 300,
+       "h": 300,
+       "alt": "Aftercare",
+       "m": [
+        16,
+        0
+       ]
+      },
+      {
+       "t": "p",
+       "html": "• Follow your tattoo artist’s aftercare instructions, including cleaning with antibacterial soap, avoiding pools or tubs, and protecting the tattoo from the sun.<br>\n• If anything seems off, contact your primary care physician instead of your tattoo artist for medical advice.",
+       "m": [
+        6,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "Healing times may vary for each person, but with proper care, your tattoo will remain beautiful and well-maintained.",
+       "m": [
+        16,
+        16
+       ]
+      }
+     ]
+    },
+    {
+     "img": {
+      "src": "/wp-content/uploads/2025/03/faq9_cost2.jpg",
+      "w": 450,
+      "h": 477,
+      "alt": "Cost"
+     },
+     "q": "How much does a tattoo cost",
+     "qSize": 25,
+     "bg": "cat",
+     "c": [
+      {
+       "t": "p",
+       "html": "<strong>How Much Does a Tattoo Cost?</strong><br>\n<strong>Title: Key Factors Affecting Tattoo Prices: A Complete Guide</strong>",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>Introduction:</strong><br>\nUnderstanding the various elements that influence tattoo prices is essential for anyone thinking about getting a tattoo. This detailed guide breaks down factors such as the artist’s skill and reputation, location, design complexity, and tattoo size and placement, all of which contribute to the overall cost.",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>Summary:</strong><br>\nTattoo pricing is determined by a variety of factors, including the studio’s location, the artist’s expertise, and the tattoo’s size and placement. Artists also factor in costs for studio space and materials, highlighting the value of their craftsmanship. High-quality tattoos tend to be more expensive, affirming the saying, “Good tattoos aren’t cheap, and cheap tattoos aren’t good.” Additionally, tipping the artist is a customary way to show appreciation for their work.",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>Researching Tattoo Prices:</strong><br>\nWhen researching tattoo costs, it’s important to consider several aspects, such as the parlor’s location, the artist’s fees, the tattoo’s size and placement, and any extra costs that may arise. Opting for a registered, professional tattoo studio is key to ensuring a safe and high-quality experience.",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "img",
+       "src": "/wp-content/uploads/2025/03/faq9_Location.jpg",
+       "w": 300,
+       "h": 300,
+       "alt": "Location",
+       "dw": 300,
+       "m": [
+        0,
+        0
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>Location of the Parlor:</strong><br>\nTattoo prices can vary greatly depending on location, with each shop typically setting its minimum charge. Costs may also be influenced by the time required to complete the design. Regional pricing differences are significant, with areas like Chicago, the UK, and Europe offering varying pricing structures based on local demand and cost of living.",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>Artist Costs:</strong><br>\nChoosing a skilled and well-established artist is crucial. The phrase, “Good tattoos aren’t cheap, and cheap tattoos aren’t good,” underscores the value of investing in an artist with a proven track record of excellence.",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "img",
+       "src": "/wp-content/uploads/2025/03/faq9_SizeOfTattoo.jpg",
+       "w": 300,
+       "h": 300,
+       "alt": "Size",
+       "dw": 300,
+       "m": [
+        0,
+        0
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>Size of the Tattoo:</strong><br>\nLarger tattoos, especially those with intricate details, usually take more time and require multiple sessions, thus driving up the cost. Artists typically charge by the hour, with pricing reflecting the complexity and duration of the work.",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>Tattoo Placement:</strong><br>\nThe body area where the tattoo is placed can also affect pricing. Certain areas may require more precision, additional time, or special techniques, all of which can influence the overall cost.",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>Extra Costs:</strong><br>\nIn addition to the tattoo itself, there are additional costs to keep in mind, such as tipping (typically 15-20% of the total cost) and aftercare products, which should be factored into the total budget.",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>Considerations Before Getting a Tattoo:</strong><br>\nBefore committing to a tattoo, it’s important to be confident in your design choice. Displaying the chosen artwork for a few months can help ensure that you are fully committed to the design before making it permanent.",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>Overview:</strong><br>\nIn summary, tattoo prices are influenced by factors including the artist, the parlor location, design complexity, tattoo size, and placement. Additional costs such as tips and aftercare should also be considered. This guide provides the insights you need to navigate tattoo pricing with confidence.",
+       "m": [
+        16,
+        16
+       ]
+      }
+     ]
+    },
+    {
+     "img": {
+      "src": "/wp-content/uploads/2025/03/faq10_first.png",
+      "w": 1200,
+      "h": 900,
+      "alt": "First Tattoo"
+     },
+     "q": "Ready For Your First Ink",
+     "qSize": 25,
+     "bg": "cat",
+     "c": [
+      {
+       "t": "p",
+       "html": "<strong>Ready for Your First Tattoo? Here’s What to Consider</strong>",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "Before committing to your first ink, take a moment to think through these six important factors:",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>🕒How Long Have You Wanted It?</strong><br>\nWhile spontaneous tattoos can be thrilling, patience is key—especially for your first one. If the design is based on a passing trend or a spur-of-the-moment idea, give yourself at least six months to ensure it’s something you truly want long-term.",
+       "m": [
+        16,
+        0
+       ]
+      },
+      {
+       "t": "img",
+       "src": "/wp-content/uploads/2025/03/faq10_Meaning_ImpactTattoo.jpg",
+       "w": 300,
+       "h": 300,
+       "alt": "Meaing",
+       "dw": 300,
+       "m": [
+        16,
+        0
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>Meaning and Impact</strong><br>\nNot every tattoo needs a deep backstory, but it’s worth considering what will be permanently on your skin. Avoid designs that could be offensive or controversial, and be mindful of tattoos featuring cultural symbols or public figures who might later fall out of favor.",
+       "m": [
+        6,
+        0
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>👉 Find the Right Artist and Style</strong><br>\nTake your time researching the tattoo style you love and finding an artist who specializes in it. Every artist has a unique approach, so explore portfolios on platforms like TattooMe to ensure your vision aligns with their expertise.",
+       "m": [
+        16,
+        0
+       ]
+      },
+      {
+       "t": "img",
+       "src": "/wp-content/uploads/2025/03/faq10_ConversationWithYourTattooArtist.jpg",
+       "w": 300,
+       "h": 300,
+       "alt": "Talk",
+       "dw": 300,
+       "m": [
+        16,
+        0
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>📢 Talk to Your Artist</strong><br> If you’re nervous or unsure, don’t hesitate to consult with your tattoo artist before booking your session. Discuss design ideas, placement, pain levels, and any concerns you might have. Clear communication helps set expectations and leads to a tattoo you’ll love.",
+       "m": [
+        6,
+        0
+       ]
+      },
+      {
+       "t": "img",
+       "src": "/wp-content/uploads/2025/03/faq4_BudgetWisely.jpg",
+       "w": 300,
+       "h": 300,
+       "alt": "budget",
+       "dw": 300,
+       "m": [
+        16,
+        0
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>💰 Budget Wisely</strong><br> A high-quality tattoo is an investment. While it may be tempting to go for a cheaper option, saving up for a skilled artist ensures your tattoo stays sharp, vibrant, and well-executed for years to come.",
+       "m": [
+        6,
+        0
+       ]
+      },
+      {
+       "t": "img",
+       "src": "/wp-content/uploads/2025/03/faq10_ThinkAboutit.jpg",
+       "w": 300,
+       "h": 300,
+       "alt": "think about it",
+       "dw": 300,
+       "m": [
+        16,
+        0
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>Think About Placement</strong><br> Consider where you want your tattoo and how it might be affected by factors like sun exposure or workplace policies. Pain levels also vary depending on the location, so if you’re unsure, seek advice from your tattoo artist.",
+       "m": [
+        6,
+        0
+       ]
+      },
+      {
+       "t": "p",
+       "html": "Taking the time to reflect on these points will help ensure your first tattoo is a decision you’re happy with for a lifetime!",
+       "m": [
+        16,
+        16
+       ]
+      }
+     ]
+    },
+    {
+     "img": {
+      "src": "/wp-content/uploads/2025/03/faq11_TattooSleeve3.jpg",
+      "w": 432,
+      "h": 432,
+      "alt": "Sleeve"
+     },
+     "q": "Considering A Sleeve Tattoo?",
+     "qSize": 25,
+     "bg": "cat",
+     "c": [
+      {
+       "t": "p",
+       "html": "<strong>Thinking About a Sleeve Tattoo? Here’s What Experts Want You to Know</strong>",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "Sleeve tattoos—big, bold, and attention-grabbing—might not be for everyone, but don’t dismiss them just yet. If your only perception of a sleeve is a full-arm design or a cluster of tattoos that blend together, you’re missing out on a wide range of artistic possibilities. Thanks to social media platforms like Instagram, discovering unique tattoo styles and techniques is easier than ever, making it possible for even the most hesitant individuals to find a design they love.",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "Since tattoos are a lifelong commitment—especially those on the arms, which are harder to conceal—it’s crucial to be certain about the design, placement, style, size, and color. To guide you through the process of getting a quarter, half, or full sleeve, we consulted tattoo artists Amanda Wachob and Bryan Gutierrez. Here’s their expert advice on what to consider before committing to a sleeve tattoo.",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>👉 Finding the Right Artist</strong>",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "For a small, discreet tattoo, almost any artist will do. But for large, intricate designs like a sleeve, choosing the right artist is essential. “Tattoo artists specialize in different styles,” Wachob explains. “It wouldn’t make sense to ask an artist known for traditional Americana tattoos to create something delicate and fine-lined.” The key is to find an artist whose work aligns with your vision.",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "📌 Social media is a valuable tool for discovering artists, but Wachob advises against sending direct messages. Instead, visit their website to check their preferred booking process or sign up for their mailing list for updates.",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "img",
+       "src": "/wp-content/uploads/2025/03/faq11_TattooSleeveOutline.jpg",
+       "w": 300,
+       "h": 300,
+       "alt": "Sleeve",
+       "dw": 300,
+       "m": [
+        0,
+        0
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>📆 Schedule a Consultation</strong>",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "Once you’ve found an artist, book a consultation to get a feel for their studio and artistic approach. If your chosen artist isn’t local, Wachob suggests making the trip. “Not everyone has the same skill set, and this tattoo is permanent,” she notes.",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "Consultations also provide an opportunity to refine your design ideas with professional input, ensuring that you’re happy with the final concept before getting inked.",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "img",
+       "src": "/wp-content/uploads/2025/03/faq11_TattooSleeve2.jpg",
+       "w": 300,
+       "h": 300,
+       "alt": "Sleeve",
+       "dw": 300,
+       "m": [
+        0,
+        0
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>🎨 Choosing a Design: Find the Right Balance</strong>",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "With a large canvas like your arm, the design possibilities are nearly endless. However, it’s important to select a timeless piece rather than something overly trendy. “Think about yourself 10 years from now,” Wachob advises. “If the design still resonates, it’s a good choice.”",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "Gutierrez points out that trusting your artist is key. “If you love their aesthetic, you’ll likely be happy with whatever they create, even if it’s different from your original idea.”",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "📢 While it’s important to communicate your vision, allow room for artistic collaboration. Wachob cautions against micromanaging the process, as it can stifle creativity and enthusiasm.",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>Placement and Size Considerations</strong>",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "img",
+       "src": "/wp-content/uploads/2025/03/faq11_TattooSleeve.jpg",
+       "w": 300,
+       "h": 300,
+       "alt": "Sleeve",
+       "dw": 300,
+       "m": [
+        0,
+        0
+       ]
+      },
+      {
+       "t": "p",
+       "html": "Sleeve tattoos come in three main sizes: quarter, half, and full sleeves. Your artist will help determine the best placement and flow for your chosen design. Wachob suggests positioning standout elements in more visible areas, like the outer arm, while considering the body’s natural contours to ensure the tattoo looks organic rather than “stuck on.”",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>Planning Your Sleeve Tattoo</strong>",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "Some people start with scattered tattoos and later tie them together, while others plan an entire sleeve from the beginning. Wachob prefers a structured approach: “For large designs, I consult with clients first, then schedule sessions every two weeks until completion.”",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "The timeline for completing a sleeve varies greatly. “Some people finish in two days, while others take a year or more,” Gutierrez says. “Planning in advance eliminates guesswork.”",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>Seamlessly Incorporating New Tattoos</strong>",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "If pre-planning feels restrictive, you can gradually build your sleeve over time. To ensure cohesion, your artist might use a continuous background design or maintain a consistent theme. Wachob recommends gathering references that inspire you and sharing them with your artist.",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "For those who prefer an airy, less overpowering look, Gutierrez suggests keeping more skin visible and working with artists who have similar styles.",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>Embracing Color in Your Sleeve Tattoo</strong>",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "Adding color can make a sleeve pop, but some worry about overwhelming the design. Gutierrez reassures that color doesn’t automatically mean bold or harsh—technique plays a bigger role. “Some artists work with softer, more delicate shading techniques,” he explains.",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "However, color tattoos require more maintenance, especially with sun exposure. “They tend to fade faster than black and gray tattoos,” Gutierrez notes, so extra care is needed to maintain their vibrancy.",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>Budgeting for a Sleeve Tattoo</strong>",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "Tattoo pricing varies based on the artist’s rate, design complexity, and time required. Full sleeves typically start at $2,000 and can go much higher.",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "“Some artists charge per piece, others hourly, and some have a day rate,” Wachob explains. “But a tattoo is a lifelong investment, not something to bargain hunt for. If an artist’s work speaks to you, save up for it—it’s worth the investment.”",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>FAQ</strong>",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>💰 How much does a sleeve tattoo cost?</strong> The cost depends on the artist’s rate and design complexity. A full sleeve typically starts at $2,000 and can increase significantly.",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>🕒 How long does a sleeve tattoo take?</strong> A full sleeve can take anywhere from 12 to 80 hours, depending on intricacy and color.",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>📑 How do you plan a sleeve tattoo?</strong> Decide whether you want one cohesive design or a collection of smaller tattoos. Consult with an artist to determine the best approach, as multiple sessions will be needed for outlining, shading, and color application.",
+       "m": [
+        16,
+        16
+       ]
+      }
+     ]
+    },
+    {
+     "img": {
+      "src": "/wp-content/uploads/2025/03/faq12_CommunicateWithYourArtist.jpg",
+      "w": 432,
+      "h": 432,
+      "alt": "Cat"
+     },
+     "q": "Talking with Your Tattoo Artist",
+     "qSize": 25,
+     "bg": "cat",
+     "c": [
+      {
+       "t": "p",
+       "html": "<strong>Tips for a Smooth and Collaborative Tattoo Experience: What to Do and What to Avoid</strong>",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>Do:</strong>\n<br>\n        1️⃣ Spend ample time thinking about your tattoo idea before booking your appointment.         \n<br>\n2️⃣ Bring visual references or examples that reflect the design or theme you have in mind.         \n<br>\n3️⃣ Trust your artist’s expertise and allow them to add their creative touch.      \n<br>\n    ",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>Don’t:</strong>   \n<br>\n     1️⃣ Ask for an exact replica of someone else’s tattoo or image.         \n<br>\n2️⃣ Push for multiple small alterations during the design process. \n<br>\n 3️⃣ Over-manage your artist by constantly asking for changes.     \n<br>\n",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "img",
+       "src": "/wp-content/uploads/2025/03/faq12_ConversationWithYourTattooArtist2.jpg",
+       "w": 300,
+       "h": 300,
+       "alt": "convo",
+       "dw": 300,
+       "m": [
+        0,
+        0
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>Additional Tips:</strong>\n<br>\n        1️⃣ Be prepared for your consultation by deciding on key details like size, color, and placement.         \n<br>\n2️⃣ Share images from other artists to express the style you want, but let your artist have creative freedom.        \n<br>\n 3️⃣ Understand the distinction between pop culture portraits and simple reproductions\n<br>\n4️⃣ Communicate your preferences clearly but remain open to collaboration.        \n<br>\n 5️⃣ Avoid asking for excessive revisions during the design phase.         \n<br>\n6️⃣ Respect your artist’s suggestions and ask about any modifications to your original concept.         \n<br>\n7️⃣ Choose an artist whose style matches your vision.         \n<br>\n8️⃣ Trust that your artist will bring your idea to life.        \n<br>\n 9️⃣ Keep in mind that the creative process takes time, and be prepared for additional charges if needed.          \n<br>\n<br>\nRemember, a tattoo is a unique, permanent piece of art. Building a respectful and collaborative relationship with your artist ensures the best possible result.",
+       "m": [
+        16,
+        16
+       ]
+      }
+     ]
+    },
+    {
+     "img": {
+      "src": "/wp-content/uploads/2025/03/sddefault.jpg",
+      "w": 640,
+      "h": 480,
+      "alt": "Cat"
+     },
+     "q": "Mistakes to Avoid When Getting a Tattoo",
+     "qSize": 25,
+     "bg": "cat",
+     "c": [
+      {
+       "t": "p",
+       "html": "<strong>Mistakes to Avoid When Getting a Tattoo</strong>",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "Tattoo mishaps always grab attention—whether it’s a misspelled word or a poorly executed design, there’s something captivating about a permanent mistake. The idea that any of us could end up with a “Rest in Piece” or a tattoo that looks like a digital sketch adds an element of morbid curiosity. But don’t worry! We’ve put together a foolproof guide to help you avoid becoming the subject of a “tattoos gone wrong” list. With a little planning, research, and common sense, you can walk away with a tattoo you’ll love for a lifetime!    \n<br>\n<strong>1️⃣ Do Your Research on the Artist</strong><br> The most important step when getting a tattoo is to thoroughly research your chosen artist and check their portfolio. Look at healed tattoos to get an idea of their work’s quality. Platforms like TattooMe are great for this. For bigger or more complex designs, make sure to have a consultation with your artist to discuss the details and expectations. If the artist skips this step or doesn’t seem invested in your vision, it’s a red flag.",
+       "m": [
+        16,
+        0
+       ]
+      },
+      {
+       "t": "img",
+       "src": "/wp-content/uploads/2025/03/faq13_DontGoForTheCheapestOption.jpg",
+       "w": 300,
+       "h": 300,
+       "alt": "cheap",
+       "dw": 300,
+       "m": [
+        16,
+        0
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>2️⃣ Don’t Go for the Cheapest Option</strong><br> As the saying goes, “You get what you pay for.” This is especially true for tattoos. Even smaller tattoos are an investment, and quality work will cost you. Think about the lifelong commitment to your skin, and ask yourself if it’s worth saving a few bucks for a potentially regrettable outcome. If you’re unsure, it’s worth waiting until you can afford a tattoo you’ll truly love.",
+       "m": [
+        6,
+        0
+       ]
+      },
+      {
+       "t": "img",
+       "src": "/wp-content/uploads/2025/03/faq13_DoubleCheckYourDesign.jpg",
+       "w": 300,
+       "h": 300,
+       "alt": "check",
+       "dw": 300,
+       "m": [
+        16,
+        0
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>3️⃣ Double-Check Your Design</strong><br> A good tattoo artist should catch any spelling errors, but it’s still smart to double-check your design before you get inked. Beyond spelling, look over every detail—especially for quotes or landmarks. It’s a good idea to ask a friend or use Google to verify things before you finalize your design.",
+       "m": [
+        6,
+        0
+       ]
+      },
+      {
+       "t": "img",
+       "src": "/wp-content/uploads/2025/03/faq13_AvoidControversialTattoos.jpg",
+       "w": 300,
+       "h": 300,
+       "alt": "avoid",
+       "dw": 300,
+       "m": [
+        16,
+        0
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>4️⃣ Avoid Controversial or Offensive Designs</strong><br> While humor and perspectives change over time, tattoos are forever. Avoid choosing designs that could be considered offensive or controversial. This will help ensure your tattoo remains something you’re proud of, without causing discomfort to others down the road.",
+       "m": [
+        6,
+        0
+       ]
+      },
+      {
+       "t": "img",
+       "src": "/wp-content/uploads/2025/03/faq13_DressComfy.jpg",
+       "w": 300,
+       "h": 300,
+       "alt": "dress",
+       "dw": 300,
+       "m": [
+        16,
+        0
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>5️⃣Dress for the Appointment</strong><br> Think ahead when selecting your outfit for your tattoo session. Consider the area you’re getting inked—wear loose-fitting clothing to avoid discomfort or complications. If you’re getting a thigh tattoo, skip the tight jeans, and if you’re getting a sleeve, don’t wear snug long sleeves. Comfort matters, both for the session and the healing process.       \n<br>\n<strong>6️⃣ Follow Aftercare Instructions</strong><br> The work doesn’t end when you leave the studio. Proper aftercare is key to ensuring your tattoo heals well and looks great. Follow your artist’s instructions carefully to give your new tattoo the best chance to heal beautifully.        \n<br>",
+       "m": [
+        6,
+        0
+       ]
+      },
+      {
+       "t": "p",
+       "html": "By keeping these tips in mind, you can embark on your tattoo journey with confidence, avoiding regret and ensuring you love your ink for years to come!",
+       "m": [
+        16,
+        16
+       ]
+      }
+     ]
+    },
+    {
+     "img": {
+      "src": "/wp-content/uploads/2025/03/faq14_NeckTattoos1.jpg",
+      "w": 432,
+      "h": 432,
+      "alt": "Neck"
+     },
+     "q": "Pros and Cons of Neck Tattoos",
+     "qSize": 25,
+     "bg": "cat",
+     "c": [
+      {
+       "t": "p",
+       "html": "<strong>Pros and Cons of Neck Tattoos: What You Should Know</strong>",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "Neck tattoos have gained significant popularity in recent years as a bold and expressive form of body art. However, before getting inked on this highly visible area, it’s important to consider both the benefits and challenges associated with neck tattoos.",
+       "m": [
+        16,
+        0
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>Pros:</strong>",
+       "m": [
+        16,
+        0
+       ]
+      },
+      {
+       "t": "img",
+       "src": "/wp-content/uploads/2025/03/faq14_NeckTattoos5.jpg",
+       "w": 300,
+       "h": 300,
+       "alt": "Neck",
+       "dw": 300,
+       "m": [
+        16,
+        0
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>Visibility &amp; Self-Expression</strong>: One of the most appealing aspects of a neck tattoo is its visibility. It’s an easy way to make a statement and express individuality. Whether it’s a meaningful design or a personal symbol, a neck tattoo can reflect your unique style.",
+       "m": [
+        6,
+        0
+       ]
+      },
+      {
+       "t": "img",
+       "src": "/wp-content/uploads/2025/03/faq14_NeckTattoos4.jpg",
+       "w": 300,
+       "h": 300,
+       "alt": "Neck",
+       "dw": 300,
+       "m": [
+        16,
+        0
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>Conversation Starter</strong>: Due to their visibility, neck tattoos often spark curiosity and can lead to interesting conversations. They can be a way to connect with others who appreciate body art or share similar interests.",
+       "m": [
+        6,
+        0
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>Creative Potential</strong>: The neck offers a relatively small yet dynamic canvas for creative and intricate designs. Popular styles include script, geometric patterns, animal portraits, and more. These tattoos can serve as a powerful form of personal creativity.",
+       "m": [
+        16,
+        0
+       ]
+      },
+      {
+       "t": "img",
+       "src": "/wp-content/uploads/2025/03/faq14_NeckTattoos3.jpg",
+       "w": 300,
+       "h": 300,
+       "alt": "Neck",
+       "dw": 300,
+       "m": [
+        6,
+        0
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>Cons:</strong>         <strong>Professional Impact</strong>: One of the most significant downsides is how a neck tattoo may affect career opportunities. Many employers, particularly in industries like law or finance, still maintain strict policies against visible tattoos. While some companies are becoming more tolerant, it’s wise to consider how a neck tattoo might impact your professional life.",
+       "m": [
+        16,
+        0
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>Pain &amp; Healing</strong>: The skin on the neck is thinner and more sensitive than other areas of the body, making the tattoo process potentially more painful. Additionally, due to the high mobility of the neck, healing can be more challenging. Following aftercare instructions closely is essential to ensure proper healing.",
+       "m": [
+        16,
+        0
+       ]
+      },
+      {
+       "t": "img",
+       "src": "/wp-content/uploads/2025/03/faq14_NeckTattoos2.jpg",
+       "w": 300,
+       "h": 300,
+       "alt": "Neck",
+       "m": [
+        16,
+        0
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>Sun Exposure &amp; Fading</strong>: Neck tattoos are constantly exposed to sunlight, which can lead to faster fading. The neck’s skin is also more fragile, which can affect the longevity of the tattoo. You’ll need to be mindful of sun protection to maintain the tattoo’s appearance over time.",
+       "m": [
+        16,
+        0
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>Pain Tolerance &amp; Commitment</strong>: The level of discomfort during the tattooing process varies depending on your pain tolerance, and the neck area is particularly sensitive. Moreover, tattoos require ongoing care to ensure they heal properly and stay vibrant.",
+       "m": [
+        16,
+        0
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<strong>Final Thoughts:</strong>",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "Getting a neck tattoo is a highly personal decision that involves more than just picking a design. It’s important to weigh the pros and cons carefully, considering how it might impact your career, lifestyle, and appearance. Choosing an experienced artist who understands your vision is key, and making sure you’re prepared for the healing process and long-term maintenance is essential. If you decide to go for it, a neck tattoo can be a powerful form of self-expression, but it’s important to approach it with careful thought and preparation.",
+       "m": [
+        16,
+        16
+       ]
+      }
+     ]
+    },
+    {
+     "img": {
+      "src": "/wp-content/uploads/2025/03/faq15_RisksOfTattoos3.jpg",
+      "w": 432,
+      "h": 432,
+      "alt": "Risks"
+     },
+     "q": "Risks When Getting a Tattoo",
+     "qSize": 25,
+     "bg": "cat",
+     "c": [
+      {
+       "t": "p",
+       "html": "Yes, getting a tattoo does come with some risks. These include the possibility of infection, allergic reactions to the ink, scarring, and the transmission of blood-borne diseases.",
+       "m": [
+        16,
+        0
+       ],
+       "s": {
+        "letterSpacing": "0px"
+       }
+      },
+      {
+       "t": "img",
+       "src": "/wp-content/uploads/2025/03/faq15_RisksOfTattoos2.jpg",
+       "w": 300,
+       "h": 300,
+       "alt": "Risk",
+       "dw": 300,
+       "m": [
+        0,
+        0
+       ]
+      },
+      {
+       "t": "p",
+       "html": "To reduce these risks, it’s essential to select a skilled and reputable tattoo artist and shop, ensure that hygiene and sterilization practices are strictly followed, and adhere to aftercare instructions.",
+       "m": [
+        0,
+        0
+       ],
+       "s": {
+        "letterSpacing": "0px"
+       }
+      },
+      {
+       "t": "img",
+       "src": "/wp-content/uploads/2025/03/faq15_RisksOfTattoos1.jpg",
+       "w": 300,
+       "h": 300,
+       "alt": "Risk",
+       "dw": 300,
+       "m": [
+        0,
+        0
+       ]
+      },
+      {
+       "t": "p",
+       "html": "Additionally, it’s important to keep in mind the potential long-term effects of tattoos, such as fading, distortion, or changes in the skin over time.",
+       "m": [
+        0,
+        16
+       ],
+       "s": {
+        "letterSpacing": "0px"
+       }
+      }
+     ]
+    },
+    {
+     "img": {
+      "src": "/wp-content/uploads/2025/03/MaudWagner.jpg",
+      "w": 1280,
+      "h": 720,
+      "alt": "MaudWagner"
+     },
+     "q": "America’s First Female Tattoo Artist",
+     "qSize": 25,
+     "bg": "cat",
+     "c": [
+      {
+       "t": "h",
+       "l": 3,
+       "html": "\nThe Colorful Story Of Maud Wagner, American History’s First Female Tattoo Artist\n",
+       "s": {
+        "color": "rgb(13, 13, 13)",
+        "fontFamily": "Yeseva One",
+        "fontSize": "28.8px",
+        "fontWeight": "400",
+        "lineHeight": "36px"
+       },
+       "m": [
+        29,
+        29
+       ]
+      },
+      {
+       "t": "p",
+       "html": "<br>\nBy Kaleena Fraga | Edited By John Kuroski\nPublished May 13, 2021\nUpdated April 29, 2024\n<br>\n<br>\n\nAn aerialist in the circus at the turn of the 20th century, Maud Wagner broke barriers by both giving and receiving hundreds of tattoos.\n<br>\n<br>\nAt the St. Louis World’s Fair in 1904, an aerialist named Maud Wagner struck a deal with a tattoo artist. She would go on a date with him — if he taught her how to tattoo. Thus began the two most important love affairs of Wagner’s life: the tattoo artist and tattoos themselves.\n<br>\n<br>\nNot only did Wagner marry the tattoo artist, but she also covered her body in ink — just like him. Her pale skin suddenly blossomed with colorful depictions of lions and butterflies and trees. Magnificent illustrations stretched across her chest, up to her collarbone, and all over her arms.\n<br>\n<br>\nBut Wagner was more than just a canvas for other people’s art. She learned the arduous “hokey-pokey” tattooing method from her husband and began to create artistic designs of her own.\n<br>\n<br>\nHer skill made her the first female tattoo artist in the United States — as well as an emblem of self-determination when women had few rights.\n<br>\n<br>\nThis is her story.\nMaud Wagner\nHistory Uncovered Podcast\nEpisode 19: Maud Wagner, The Taboo-Defying Tattoo Pioneer\n<br>\n<br>\nThe first-known female tattoo artist in U.S. history, Maud Wagner rewrote the rulebook for what women could do in turn-of-the-century America.\nMaud Wagner And The Needle\nTattoo Article From 1902\n<br>\n<br>\nTattoo MuseumA 1902 article describes how Victorian women sought “little fanciful designs” to “adorn themselves.”\n<br>\n<br>\nMaud Wagner, neé Stevens, was born on February 12, 1877, in Emporia, Kansas to David Van Buran Stevens and Sarah Jane McGee. Little is known about Wagner’s early life. But for some reason, she drifted toward the world of traveling circuses, where she would become an aerialist and contortionist.\n<br>\n<br>\nWagner would have encountered few openly displayed tattoos in her youth. But tattoos were a popular — if hidden — fad among the upper classes at the end of the 19th century. Even Winston Churchill’s mother had a tattoo (of a snake eating its tail). And in 1897, The New York World guessed that some 75 percent of American society women had tattoos.\n<br>\n<br>\nVictorian-era women who could afford it would have gotten small tattoos, easily hidden beneath the long sleeves and high collars of their day. But the trend was waning. Tattoos, snipped one socialite in 1920, were suitable “for an illiterate seaman but hardly for an aristocrat.”\n<br>\n<br>\nIt was a different story in the circus.\n1904 World’s Fair In St. Louis\n<br>\n<br>\nMissouri State Archives/FlickrCrowds gather at the 1904 World’s Fair in St. Louis, where Maud Wagner met her future husband.\n<br>\n<br>\nIn 1904, at the Louisiana Purchase Exposition (also called the St. Louis World’s Fair), Wagner met her future husband, August “Gus” Wagner.\n<br>\n<br>\nGus stood out even among other circus folks. Known as “The Tattooed Globetrotter,” Gus had nearly 300 tattoos. He claimed to be the “most artistically marked-up man in America.” Over the course of his life, Gus Wagner would collect some 800 tattoos across his entire body.\n<br>\n<br>\n“I’ve got a history of my life on my breast, a history of America on my back, a romance with the sea on each arm, the history of Japan on one leg, and the history of China on the other,” he was known to boast to onlookers.\nGus Wagner\n<br>\n<br>\nThe Alan Govenar and Kaleta Doolin Tattoo Collection/Courtesy of The Seaport MuseumGus Wagner’s impressive collection of tattoos, as depicted in a self portrait.\n<br>\n<br>\nHe regaled Maud with stories of his adventures on the high seas. Gus described how he had seen his first tattooed man at the age of 12 — “Captain Costentenus the Greek Albanian” at a traveling show — and how he had learned hand-tattooing techniques from tribes in Java and Borneo.\n<br>\n<br>\nAlthough a man named Samuel O’Reilly had invented and patented the first electric tattoo machine in 1891, Gus apparently chose to continue with the simpler and more arduous stick-and-poke method.\n<br>\n<br>\nMaud was intrigued. As the story goes, she agreed to go on a date with Gus if he would teach her how to give tattoos.\nGus Wagner Tattooing Maud Wagner\n<br>\n<br>\nYouTubeGus Wagner tattooing Maud Wagner."
+      },
+      {
+       "t": "img",
+       "src": "/wp-content/uploads/2025/03/the-wagner-family.jpg",
+       "w": 300,
+       "h": 300,
+       "alt": "MaudFamily",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "A deal was struck — and Maud fell in love with both the man and the needle. They married some months later on October 3, 1904, and they soon welcomed a daughter named Lotteva.\n<br>\n<br>\nBefore long, Maud began to grow a collection of tattoos all her own.\nThe First Female Tattoo Artist In The United States\nGus And Maud Wagner\n<br>\n<br>\nGus and Maud WagnerGus and Maud Wagner were some of the last tattoo artists to give tattoos by hand.\n<br>\n<br>\nMaud Wagner’s tattoos were typical of the period. She had patriotic tattoos and designs of animals like monkeys, snakes, and horses. And she also had her own name inked on her left arm.\n<br>\n<br>\nBut there was nothing typical about Wagner.\n<br>\n<br>\nShe and her husband were covered in tattoos and became popular circus attractions because of it. They might have earned as much as $200 a week (about $2,000 today) just for displaying their inked skin to the public.\n<br>\n<br>\nHowever, the flare of tattoo popularity at the end of the 19th century had faded. Newspapers had begun to drum the warning that tattoos could spread venereal diseases. And tattoo artists could be hard to find — people couldn’t just waltz into a tattoo parlor like they do today. By 1936, LIFE Magazine estimated that only 6 percent of the American public had tattoos."
+      },
+      {
+       "t": "img",
+       "src": "/wp-content/uploads/2025/03/maud-gus-wagner-tattooing.jpg",
+       "w": 300,
+       "h": 300,
+       "alt": "Maud",
+       "m": [
+        16,
+        16
+       ]
+      },
+      {
+       "t": "p",
+       "html": "But if you wanted a tattoo, Gus and Maud Wagner could help. The couple gave tattoos — to both their circus colleagues and curious audience members — inking as many as 1,900 people over just a few months.\n<br>\n<br>\nIn an interview with the Dallas Morning News, their daughter Lotteva recalled that most of her parents’ customers wanted “tattoos of their pet dogs, cats, lovers’ hearts, butterflies, and birds. How they do love birds.”\nThe Wagner Family\n<br>\n<br>\nGus and Maud WagnerThe Wagner family looked perfectly “normal” when they covered up their tattoos.\n<br>\n<br>\nTheir tattoo work could be so lucrative, she added, that “my father probably earned as much as a bank president at the fair.”\n<br>\n<br>\nOver time, Gus and Maud Wagner would work in vaudeville houses, penny arcades, county fairs, and Wild West shows. They found work as tattooists, tattooed attractions, and circus performers. Working alongside her husband, Maud Wagner became the first female tattoo artist in the United States.\n<br>\n<br>\nBut she and Gus could blend in when they wanted to — the conservative clothing popular in the early 20th century effectively masked their colorful skin. Even so, their neighbors in Kansas still told stories about the “circus freaks” next door to scare their children straight.\n<br>\n<br>\nGus, who had lived an unconventional life, died in an unconventional way. He was struck by lightning in 1941. Maud died two decades later, in 1961.\n<br>\n<br>\nTheir daughter carried on their tradition. Although she never got tattoos herself — apparently, Maud forbade Gus from tattooing their daughter — Lotteva started tattooing others when she was just nine years old.\n<br>\n<br>\n“Mama wouldn’t let Papa tattoo me,” Lotteva said. “I never understood why. She relented after he died and said I could get tattoos then, but I said that if Papa couldn’t do them like he had done hers, then nobody would.”\nMaud Wagner’s Legacy Today\nTattoo Artist At Work\n<br>\n<br>\nMaud Wagner would have stood out in her time. Today, she wouldn’t attract much attention walking down the streets of Los Angeles or Brooklyn.\n<br>\n<br>\nBut Maud Wagner broke some important barriers in the early 20th century. Not only did she become the first female tattoo artist in the United States, but she also covered her own skin with tattoos — taking ownership of her body in a time when American women couldn’t even vote.\n<br>\n<br>\nIn this way, Maud Wagner is also part of a larger trend involving women and tattoos. American women in modern times are actually more likely than men to have ink (23 percent versus 19 percent, according to a 2012 poll). And there may be a reason for that.\n<br>\n<br>\nIn the book Bodies of Subversion: A Secret History of Women and Tattoos, Margot Mifflin argues that feminism and tattoos are linked.\n<br>\n<br>\n“Tattoos appeal to contemporary women both as emblems of empowerment [and] self-determination,” Mifflin wrote. Especially at a time “when controversies about abortion rights, date rape, and sexual harassment have made [women] think hard about who controls their bodies — and why.”\n<br>\n<br>\nWomen today have also used tattoos as a way to regain control over their bodies after mastectomies. And in some cases, they can actually bill such tattoos to their insurance companies.\n<br>\n<br>\nSince Wagner was such a trailblazer in the world of tattoos, there’s no doubt that she helped pave the way for modern women to take these leaps.\n<br>\n<br>\nBy taking ownership of her body, Maud Wagner was a woman before her time — a circus performer and an artist whose greatest creation was displayed on her own skin."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "unknown": []
+}

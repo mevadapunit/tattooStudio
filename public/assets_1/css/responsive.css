@@ -1,0 +1,112 @@
+@media screen and (max-width:1399px) {
+    .logo a {
+        font-size: 18px;
+    }
+
+    header .navbar .nav-link {
+        font-size: 14px;
+        padding: 5px 15px !important;
+    }
+
+    .navbar-nav .dropdown-toggle::after {
+        width: 16px;
+        height: 16px;
+        top: 9px;
+    }
+
+    .banner-title {
+        font-size: 48px;
+    }
+
+    .artist-price strong {
+        font-size: 18px;
+    }
+
+}
+
+@media screen and (max-width:767px) {
+    .top-bar .container {
+        justify-content: center;
+        text-align: center;
+    }
+
+    .top-left span {
+        margin-right: 12px;
+    }
+
+    .form-control,
+    .form-select {
+        padding: 10px 15px;
+        font-size: 14px;
+    }
+
+    .primary-btn {
+        padding: 10px 30px;
+    }
+
+    .search-box .search-icon {
+        top: 8px;
+    }
+
+    .search-bar,
+    .filter-bar {
+        gap: 15px;
+    }
+
+    .search-bar,
+    .filter-bar {
+        flex-wrap: wrap;
+    }
+
+    .search-box,
+    .filter-bar select,
+    .box-filter .input-group.small {
+        flex: unset;
+        width: 100%;
+    }
+}
+
+@media screen and (max-width:575px) {
+    .filter-title {
+        font-size: 22px;
+        margin-bottom: 25px;
+    }
+
+    .banner-title {
+        font-size: 35px;
+    }
+
+    .top-bar .container {
+        justify-content: space-between;
+        text-align: start;
+    }
+
+    .top-left span {
+        display: flex;
+        gap: 5px;
+    }
+
+    .top-left span svg {
+        min-width: 17px;
+    }
+
+    .top-right a:first-child {
+        margin-left: 0;
+    }
+
+    .top-bar {
+        display: none;
+    }
+
+    .hero-banner {
+        height: 500px;
+    }
+
+    .box-filter {
+        padding: 15px;
+    }
+
+    .nav-link-custom {
+        font-size: 14px;
+    }
+}

@@ -1,0 +1,72 @@
+{
+ "path": "/the-science-behind-tattoo-ink",
+ "title": "The science behind tattoo ink",
+ "docTitle": "The science behind tattoo ink – Find Your Inspiration",
+ "hero": {
+  "title": "The science behind tattoo ink",
+  "s": {
+   "backgroundColor": "rgb(103, 83, 233)",
+   "backgroundImage": "/wp-content/uploads/2025/02/Dark-Art-Photography.jpg",
+   "backgroundSize": "cover",
+   "backgroundPosition": "67% 31%",
+   "paddingTop": "100px",
+   "paddingLeft": "20px",
+   "paddingRight": "20px",
+   "color": "rgb(255, 255, 255)",
+   "overlay": "rgb(0, 0, 0)/0.6"
+  },
+  "ts": {
+   "color": "rgb(255, 255, 255)",
+   "fontFamily": "Yeseva One",
+   "fontSize": "60.8px",
+   "fontWeight": "400",
+   "lineHeight": "76.608px"
+  },
+  "h": 327
+ },
+ "blocks": [
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 100,
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "p",
+         "html": "<strong>How It Affects the Skin</strong><br>Tattooing is more than just art, it’s a fascinating process that involves biology, chemistry, and precision. When ink is injected into the skin, it goes deeper than the surface, creating a permanent mark that your immune system responds to.<br><strong>🔬 Ink Placement in the Dermis<br></strong> Tattoo needles deposit ink into the dermis, the second layer of skin. This layer is more stable than the outer epidermis, which constantly sheds, allowing the ink to stay in place for life.<br><strong>🩸 The Body’s Immune Response<br></strong> Your immune system sees tattoo ink as a foreign substance. White blood cells called macrophages rush to the area to “eat” the ink particles, but they’re too large to remove completely. This is why the ink stays visible under your skin.<br><strong>🎨 What Tattoo Ink is Made Of<br></strong> Tattoo inks are made of pigments (coloring agents) mixed with a carrier solution that keeps the ink sterile and evenly distributed. Pigments can be organic, mineral-based, or synthetic, and each color reacts differently over time depending on its composition.<br><strong>⚠️ Allergic Reactions &amp; Skin Sensitivity<br></strong> Some people may react to certain ink ingredients, especially reds and yellows, which tend to use more reactive pigments. Always consult your artist and ask about ink ingredients if you have sensitive skin or allergies.<br><strong>🛡️ Long-Term Skin Impact<br></strong> Most tattoos heal well and sit comfortably in the skin for years. However, poor technique, low-quality ink, or improper aftercare can lead to scarring, raised ink, or fading. Choosing a professional artist using high-grade ink is crucial for both health and longevity.<br>Understanding how tattoo ink interacts with your body helps you make safer, smarter choices and ensures your artwork stays crisp and vibrant.",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "unknown": []
+}

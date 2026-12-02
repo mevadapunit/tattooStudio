@@ -1,0 +1,72 @@
+{
+ "path": "/privacy-policy-3",
+ "title": "Privacy Policy",
+ "docTitle": "Privacy Policy – Find Your Inspiration",
+ "hero": {
+  "title": "Privacy Policy",
+  "s": {
+   "backgroundColor": "rgb(103, 83, 233)",
+   "backgroundImage": "/wp-content/uploads/2025/02/Dark-Art-Photography.jpg",
+   "backgroundSize": "cover",
+   "backgroundPosition": "67% 31%",
+   "paddingTop": "100px",
+   "paddingLeft": "20px",
+   "paddingRight": "20px",
+   "color": "rgb(255, 255, 255)",
+   "overlay": "rgb(0, 0, 0)/0.6"
+  },
+  "ts": {
+   "color": "rgb(255, 255, 255)",
+   "fontFamily": "Yeseva One",
+   "fontSize": "60.8px",
+   "fontWeight": "400",
+   "lineHeight": "76.608px"
+  },
+  "h": 327
+ },
+ "blocks": [
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 100,
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "p",
+         "html": "<strong>TattooMe Terms of Service &amp; Privacy Policy</strong><br><strong>Effective Date:</strong> 1/1/2025 <br>Welcome to TattooMe (“TattooMe,” “we,” “our,” or “us”). TattooMe is a platform that connects tattoo artists and clients. By accessing or using our website, mobile applications, or services (collectively, the “Platform”), you agree to the following Terms of Service and Privacy Policy.<br><br><strong>1. Platform Role (Important Disclaimer)</strong><br>TattooMe is a <strong>technology platform only</strong>. We do not:<br>Perform tattoo services<br>Employ tattoo artists<br>Guarantee the quality, safety, or legality of services<br>All tattoo services are provided <strong>independently</strong> by artists and studios. Any agreements made are solely between the client and the artist.<br><br><strong>2. User Accounts</strong><br>To use certain features, you may be required to create an account. You agree to:<br>Provide accurate and complete information<br>Maintain the confidentiality of your login credentials<br>Be responsible for all activity under your account<br>TattooMe reserves the right to suspend or terminate accounts at our discretion.<br><br><strong>3. Bookings, Deposits &amp; Payments</strong><br>TattooMe may facilitate appointment bookings and deposits between clients and artists.<br>Deposits and pricing are set by the <strong>individual artist or studio</strong><br>Payment processing is handled by <strong>third-party providers</strong> (e.g., Stripe, Square)<br>TattooMe does not control refund policies, which are determined by the artist<br>By making a booking, you agree to the artist’s specific policies regarding:<br>Deposits<br>Cancellations<br>Rescheduling<br><br><strong>4. Cancellations &amp; Disputes</strong><br>Any disputes regarding services, deposits, or outcomes must be resolved <strong>directly between the client and the artist</strong>.<br>TattooMe is not responsible for:<br>Missed appointments<br>Dissatisfaction with tattoo results<br>Refund decisions<br>However, we reserve the right to review disputes and take action on accounts that violate platform policies.<br><br><strong>5. User Content</strong><br>Users may upload content including:<br>Tattoo images<br>Portfolio work<br>Messages<br>Profile information<br>By submitting content, you grant TattooMe a <strong>non-exclusive, royalty-free license</strong> to use, display, and promote such content on the Platform.<br>You agree not to upload content that:<br>Is illegal, infringing, or harmful<br>Violates intellectual property rights<br>Contains offensive or inappropriate material<br><br><strong>6. Prohibited Conduct</strong><br>You agree not to:<br>Use the Platform for unlawful purposes<br>Impersonate another person or business<br>Attempt to disrupt or hack the Platform<br>Circumvent payment systems<br><br><strong>7. Limitation of Liability</strong><br>To the fullest extent permitted by law, TattooMe is not liable for:<br>Any injuries, damages, or losses resulting from tattoo services<br>Interactions between users<br>Errors, interruptions, or downtime of the Platform<br>Use of the Platform is at your own risk.<br><br><strong>8. Indemnification</strong><br>You agree to indemnify and hold TattooMe harmless from any claims, damages, or disputes arising from:<br>Your use of the Platform<br>Services provided by artists<br>Violations of these Terms<br><br><strong>9. Termination</strong><br>TattooMe may suspend or terminate access to the Platform at any time for violations of these Terms or for any other reason deemed necessary.<br><br><strong>10. Modifications</strong><br>We may update these Terms at any time. Continued use of the Platform after changes are posted constitutes acceptance of the updated Terms.<br><br><strong>11. Privacy Policy</strong><br><strong>Information We Collect</strong><br>We may collect:<br>Name, email, phone number<br>Account and profile information<br>Booking and transaction details<br>Uploaded content (images, forms, messages)<br>Device and usage data (IP address, browser type)<br><br><strong>How We Use Information</strong><br>We use your information to:<br>Operate and improve the Platform<br>Facilitate bookings and communication<br>Process payments through third-party providers<br>Provide customer support<br>Enforce our Terms and policies<br><br><strong>Sharing of Information</strong><br>We may share information with:<br>Artists and clients to complete bookings<br>Service providers (hosting, analytics, payments)<br>Legal authorities if required<br>We do <strong>not sell personal information</strong>.<br><br><strong>Data Security</strong><br>We implement reasonable safeguards to protect your information. However, no system is completely secure.<br><br><strong>Data Retention</strong><br>We retain data as long as necessary to:<br>Provide services<br>Comply with legal obligations<br>Resolve disputes<br><br><strong>User Rights</strong><br>You may request to:<br>Access your data<br>Correct inaccurate information<br>Delete your account<br>Contact: <strong>info@tattoome.net</strong><br><br><strong>Cookies</strong><br>We use cookies and similar technologies to enhance functionality and analyze usage.<br><br><strong>12. Age Requirements</strong><br>Users must be at least <strong>18 years old</strong> to create an account or book services unless otherwise permitted by applicable law and with proper parental or guardian consent handled directly with the artist or studio.<br><br><strong>13. Governing Law</strong><br>These Terms shall be governed by and interpreted under the laws of the United States, without regard to conflict of law principles.<br><br><strong>14. Contact Information</strong><br><strong>TattooMe</strong><br>Email: <strong>info@tattoome.net</strong><br>Website: <a href=\"/\" style=\"color:rgb(47, 124, 255);text-decoration:none;font-weight:600\">https://tattoome.net</a><br><br>By using TattooMe, you acknowledge that you have read, understood, and agreed to these Terms of Service and Privacy Policy.<br> ",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "unknown": []
+}

@@ -1,0 +1,308 @@
+{
+ "path": "/classic",
+ "title": "Classic",
+ "docTitle": "Classic – Find Your Inspiration",
+ "hero": {
+  "title": "Classic",
+  "s": {
+   "backgroundColor": "rgb(103, 83, 233)",
+   "backgroundImage": "/wp-content/uploads/2025/02/Dark-Art-Photography.jpg",
+   "backgroundSize": "cover",
+   "backgroundPosition": "67% 31%",
+   "paddingTop": "100px",
+   "paddingLeft": "20px",
+   "paddingRight": "20px",
+   "color": "rgb(255, 255, 255)",
+   "overlay": "rgb(0, 0, 0)/0.6"
+  },
+  "ts": {
+   "color": "rgb(255, 255, 255)",
+   "fontFamily": "Yeseva One",
+   "fontSize": "60.8px",
+   "fontWeight": "400",
+   "lineHeight": "76.608px"
+  },
+  "h": 327
+ },
+ "blocks": [
+  {
+   "t": "h",
+   "l": 3,
+   "html": "Background and History of Classic Color Tattoo Style",
+   "s": {
+    "color": "rgb(13, 13, 13)",
+    "fontFamily": "Yeseva One",
+    "fontSize": "28.8px",
+    "fontWeight": "400",
+    "lineHeight": "36px"
+   },
+   "m": [
+    0,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "The <em>classic color tattoo style</em>, often associated with traditional or old-school tattooing, is one of the most iconic and enduring forms of body art. Emerging in the early 20th century, this style is characterized by bold black outlines, a limited but vibrant color palette, and simple yet impactful designs that have become synonymous with the tattooing world.",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "hr",
+   "color": "rgb(128, 128, 128)",
+   "thick": 2,
+   "widthPct": 100,
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "h",
+   "l": 3,
+   "html": "<strong>Origins</strong>",
+   "s": {
+    "color": "rgb(13, 13, 13)",
+    "fontFamily": "Yeseva One",
+    "fontSize": "28.8px",
+    "fontWeight": "400",
+    "lineHeight": "36px"
+   },
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "img",
+   "src": "/wp-content/uploads/2025/01/styles_ClassicColor1.png",
+   "w": 750,
+   "h": 750,
+   "alt": "",
+   "dw": 750,
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "The roots of classic color tattoos trace back to the early sailors and maritime communities of the 19th century. These tattoos were heavily influenced by Polynesian tattoo traditions encountered by Western sailors during their travels. European sailors adapted these designs, creating simplified and symbolic tattoos that represented their journeys, superstitions, and experiences at sea.",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "By the early 20th century, the classic tattoo style was solidified by tattoo artists such as <strong>Sailor Jerry (Norman Collins)</strong> and other pioneers who began using electric tattoo machines. Sailor Jerry, in particular, refined the art form by integrating traditional motifs with bold colors and fine lines, drawing inspiration from Japanese art while staying true to Western traditions.",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "hr",
+   "color": "rgb(128, 128, 128)",
+   "thick": 2,
+   "widthPct": 100,
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "h",
+   "l": 3,
+   "html": "<strong>Key Characteristics</strong>",
+   "s": {
+    "color": "rgb(13, 13, 13)",
+    "fontFamily": "Yeseva One",
+    "fontSize": "28.8px",
+    "fontWeight": "400",
+    "lineHeight": "36px"
+   },
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "The hallmarks of the classic color tattoo style include:",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "list",
+   "html": "<ol><li><strong>Bold Black Outlines</strong>: Strong outlines are used to give designs definition and durability, ensuring they remain visually striking over time.</li><li><strong>Simplified Designs</strong>: The style leans toward minimalistic and straightforward designs, often featuring iconic imagery like anchors, roses, swallows, daggers, hearts, and pin-up girls.</li><li><strong>Vibrant Color Palette</strong>: A limited but bold palette of reds, blues, greens, yellows, and blacks is central to the aesthetic, ensuring visibility and contrast even as tattoos age.</li><li><strong>Symbolism</strong>: Each design carries deep cultural or personal meaning. For example:</li></ol>",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "list",
+   "html": "<ul><li><strong>Swallows</strong>: Represent safe return and loyalty.</li><li><strong>Anchors</strong>: Symbolize stability and hope.</li><li><strong>Roses</strong>: Indicate love and passion.</li><li><strong>Pin-Up Girls</strong>: Celebrate beauty, strength, and femininity.</li></ul>",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "hr",
+   "color": "rgb(128, 128, 128)",
+   "thick": 2,
+   "widthPct": 100,
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "h",
+   "l": 3,
+   "html": "<strong>Cultural Significance</strong>",
+   "s": {
+    "color": "rgb(13, 13, 13)",
+    "fontFamily": "Yeseva One",
+    "fontSize": "28.8px",
+    "fontWeight": "400",
+    "lineHeight": "36px"
+   },
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "img",
+   "src": "/wp-content/uploads/2025/01/styles_ClassicColor2.png",
+   "w": 750,
+   "h": 750,
+   "alt": "",
+   "dw": 750,
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "In the early 1900s, tattoos were predominantly associated with sailors, soldiers, and marginalized communities. Classic color tattoos often served as markers of identity, affiliation, or personal beliefs. They became more mainstream during the mid-20th century, especially during World War II, when servicemen used tattoos to commemorate their service, display patriotism, or carry talismans of good luck.",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "The rebellious and countercultural nature of tattoos also resonated with subcultures such as bikers and punk rockers in the 1960s and 1970s. The bold and unapologetic aesthetic of classic color tattoos fit perfectly with these groups’ ethos.",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "hr",
+   "color": "rgb(128, 128, 128)",
+   "thick": 2,
+   "widthPct": 100,
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "h",
+   "l": 3,
+   "html": "<strong>Modern Revival</strong>",
+   "s": {
+    "color": "rgb(13, 13, 13)",
+    "fontFamily": "Yeseva One",
+    "fontSize": "28.8px",
+    "fontWeight": "400",
+    "lineHeight": "36px"
+   },
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "img",
+   "src": "/wp-content/uploads/2025/01/styles_ClassicColor3.png",
+   "w": 750,
+   "h": 750,
+   "alt": "",
+   "dw": 750,
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "In the 21st century, the classic color tattoo style remains a staple in the tattoo world. Modern artists have revitalized and expanded upon traditional designs while respecting their roots. Many tattoo enthusiasts appreciate the timeless appeal and durability of the style, which looks sharp even after decades.",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "Contemporary tattooers often blend classic motifs with other styles or reinterpret them with modern techniques, such as smoother shading and expanded color palettes. However, the essence of bold outlines, vibrant colors, and symbolic imagery persists.",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "hr",
+   "color": "rgb(128, 128, 128)",
+   "thick": 2,
+   "widthPct": 100,
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "h",
+   "l": 3,
+   "html": "<strong>Legacy and Influence</strong>",
+   "s": {
+    "color": "rgb(13, 13, 13)",
+    "fontFamily": "Yeseva One",
+    "fontSize": "28.8px",
+    "fontWeight": "400",
+    "lineHeight": "36px"
+   },
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "Classic color tattooing laid the foundation for many other tattoo styles. Its influence is seen in neo-traditional tattooing, which incorporates more detailed shading and complex compositions, and even in contemporary styles like minimalist or illustrative tattoos. As one of the most recognizable forms of body art, the classic color tattoo style represents both the history of tattooing and its continued evolution.",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "Whether seen on the arms of sailors from the early 1900s or adorning the bodies of tattoo enthusiasts today, the classic color tattoo remains a bold and enduring expression of art and identity.",
+   "m": [
+    16,
+    0
+   ]
+  }
+ ],
+ "unknown": []
+}

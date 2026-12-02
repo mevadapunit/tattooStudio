@@ -1,0 +1,114 @@
+{
+ "path": "/female-portrait-tattoo-style",
+ "title": "Female Portrait Tattoo Style",
+ "docTitle": "Female Portrait Tattoo Style – Find Your Inspiration",
+ "hero": {
+  "title": "Female Portrait Tattoo Style",
+  "s": {
+   "backgroundColor": "rgb(103, 83, 233)",
+   "backgroundImage": "/wp-content/uploads/2025/02/Dark-Art-Photography.jpg",
+   "backgroundSize": "cover",
+   "backgroundPosition": "67% 31%",
+   "paddingTop": "100px",
+   "paddingLeft": "20px",
+   "paddingRight": "20px",
+   "color": "rgb(255, 255, 255)",
+   "overlay": "rgb(0, 0, 0)/0.6"
+  },
+  "ts": {
+   "color": "rgb(255, 255, 255)",
+   "fontFamily": "Yeseva One",
+   "fontSize": "60.8px",
+   "fontWeight": "400",
+   "lineHeight": "76.608px"
+  },
+  "h": 327
+ },
+ "blocks": [
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 100,
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "p",
+         "html": "Female portrait tattoos are a timeless expression of beauty, strength, emotion, and storytelling. This style focuses on capturing the essence of a woman’s face or figure with precision, elegance, and emotional depth. Whether inspired by a loved one, a muse, a goddess, or a cultural icon, female portrait tattoos are as powerful as they are personal.<br>These tattoos go beyond surface likeness. A great portrait tattoo captures emotion — a gaze, a subtle smile, a moment frozen in time. It may reflect love, memory, admiration, grief, or inspiration. Some are realistic depictions of real people, while others are symbolic figures that carry meaning for the wearer.",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/06/FemalePortrait-1.png",
+         "w": 432,
+         "h": 432,
+         "alt": "",
+         "dw": 432,
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br><br>Artists who specialize in female portraits must have a strong command of anatomy, proportion, and shading. The human face, especially the female face, requires balance, softness, and subtle contrast. Every detail matters — from the curve of the cheekbone to the light in the eyes. Even slight errors can shift the emotion or expression of the piece.<br>Most female portrait tattoos are done in black and gray to focus on depth, mood, and contrast. However, color can be used to add life, warmth, or a surreal quality. Some designs incorporate vibrant lips, glowing eyes, or decorative elements like flowers, halos, headpieces, or ornamental patterns to frame the portrait and elevate the overall composition.<br><br>Portraits can also blend with other tattoo styles, such as realism, neo-traditional, surrealism, or illustrative work. This allows artists to bring creativity and symbolism into the piece while still maintaining a recognizable figure. A woman’s face might be half-floral, half-human, or framed by celestial motifs, animals, or abstract shapes.<br>The placement of female portrait tattoos often follows the flow of the body, adding grace and movement to the design. Popular placements include the upper arm, forearm, thigh, back, or chest — areas that offer enough space to showcase the facial features and surrounding details.",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "img",
+         "src": "/wp-content/plugins/kubio/static/default-assets/default-image.png",
+         "w": 1200,
+         "h": 800,
+         "alt": "",
+         "dw": 1172,
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br><br>Clients often choose this style to honor someone close to their heart — a mother, daughter, partner, or friend. Others are drawn to the divine feminine or archetypal energy that female portraits carry. These tattoos can represent beauty, resilience, nurturing, mystery, or the sacred feminine force that flows through all life.<br><br>A female portrait tattoo is more than a picture. It is a tribute, a memory, a mirror, or a message. It tells a story through expression, detail, and emotion — and it stays with you forever.",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "unknown": []
+}

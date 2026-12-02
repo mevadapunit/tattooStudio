@@ -1,0 +1,702 @@
+[
+    {
+        "id": 1,
+        "description": "Google / Facebook / Instagram",
+        "expense_type": "Advertising",
+        "created_at": "2026-05-22 11:00:56",
+        "updated_at": "2026-05-22 11:00:56"
+    },
+    {
+        "id": 2,
+        "description": "Website / SEO / Directory Listings",
+        "expense_type": "Advertising",
+        "created_at": "2026-05-22 11:00:56",
+        "updated_at": "2026-05-22 11:00:56"
+    },
+    {
+        "id": 3,
+        "description": "Business Cards / Flyers / Printed Materials",
+        "expense_type": "Advertising",
+        "created_at": "2026-05-22 11:00:56",
+        "updated_at": "2026-05-22 11:00:56"
+    },
+    {
+        "id": 4,
+        "description": "Photography / Video / Content Creation",
+        "expense_type": "Advertising",
+        "created_at": "2026-05-22 11:00:56",
+        "updated_at": "2026-05-22 11:00:56"
+    },
+    {
+        "id": 5,
+        "description": "Promotional Giveaways",
+        "expense_type": "Advertising",
+        "created_at": "2026-05-22 11:00:56",
+        "updated_at": "2026-05-22 11:00:56"
+    },
+    {
+        "id": 6,
+        "description": "Bank Fees",
+        "expense_type": "Banking",
+        "created_at": "2026-05-22 11:00:56",
+        "updated_at": "2026-05-22 11:00:56"
+    },
+    {
+        "id": 7,
+        "description": "Card Processing Fees",
+        "expense_type": "Banking",
+        "created_at": "2026-05-22 11:00:56",
+        "updated_at": "2026-05-22 11:00:56"
+    },
+    {
+        "id": 8,
+        "description": "Merchant Disputes Chargebacks",
+        "expense_type": "Banking",
+        "created_at": "2026-05-22 11:00:56",
+        "updated_at": "2026-05-22 11:00:56"
+    },
+    {
+        "id": 9,
+        "description": "ACH / Payment Platform Fees",
+        "expense_type": "Banking",
+        "created_at": "2026-05-22 11:00:56",
+        "updated_at": "2026-05-22 11:00:56"
+    },
+    {
+        "id": 10,
+        "description": "Client Refunds",
+        "expense_type": "Banking",
+        "created_at": "2026-05-22 11:00:56",
+        "updated_at": "2026-05-22 11:00:56"
+    },
+    {
+        "id": 11,
+        "description": "Licenses & Permits",
+        "expense_type": "Business",
+        "created_at": "2026-05-22 11:00:56",
+        "updated_at": "2026-05-22 11:00:56"
+    },
+    {
+        "id": 12,
+        "description": "Health Department / Tattoo License Fees",
+        "expense_type": "Business",
+        "created_at": "2026-05-22 11:00:56",
+        "updated_at": "2026-05-22 11:00:56"
+    },
+    {
+        "id": 13,
+        "description": "Bloodborne Pathogen Certification",
+        "expense_type": "Business",
+        "created_at": "2026-05-22 11:00:56",
+        "updated_at": "2026-05-22 11:00:56"
+    },
+    {
+        "id": 14,
+        "description": "CPR / First Aid Certification",
+        "expense_type": "Business",
+        "created_at": "2026-05-22 11:00:56",
+        "updated_at": "2026-05-22 11:00:56"
+    },
+    {
+        "id": 15,
+        "description": "Compliance Training",
+        "expense_type": "Business",
+        "created_at": "2026-05-22 11:00:56",
+        "updated_at": "2026-05-22 11:00:56"
+    },
+    {
+        "id": 16,
+        "description": "Property Taxes",
+        "expense_type": "Business",
+        "created_at": "2026-05-22 11:00:56",
+        "updated_at": "2026-05-22 11:00:56"
+    },
+    {
+        "id": 17,
+        "description": "Guest Artist / Contractor Payments",
+        "expense_type": "Business",
+        "created_at": "2026-05-22 11:00:56",
+        "updated_at": "2026-05-22 11:00:56"
+    },
+    {
+        "id": 18,
+        "description": "Membership Dues / Professional Associations",
+        "expense_type": "Business",
+        "created_at": "2026-05-22 11:00:56",
+        "updated_at": "2026-05-22 11:00:56"
+    },
+    {
+        "id": 19,
+        "description": "Sales Tax Paid / Business Taxes",
+        "expense_type": "Business",
+        "created_at": "2026-05-22 11:00:56",
+        "updated_at": "2026-05-22 11:00:56"
+    },
+    {
+        "id": 20,
+        "description": "Interest - Business Loan / Credit Card",
+        "expense_type": "Business",
+        "created_at": "2026-05-22 11:00:56",
+        "updated_at": "2026-05-22 11:00:56"
+    },
+    {
+        "id": 21,
+        "description": "Repairs & Maintenance - General",
+        "expense_type": "Business",
+        "created_at": "2026-05-22 11:00:56",
+        "updated_at": "2026-05-22 11:00:56"
+    },
+    {
+        "id": 22,
+        "description": "Office Supplies",
+        "expense_type": "Business",
+        "created_at": "2026-05-22 11:00:56",
+        "updated_at": "2026-05-22 11:00:56"
+    },
+    {
+        "id": 23,
+        "description": "Shipping / Postage",
+        "expense_type": "Business",
+        "created_at": "2026-05-22 11:00:56",
+        "updated_at": "2026-05-22 11:00:56"
+    },
+    {
+        "id": 24,
+        "description": "Depreciation Tangible Business Assets",
+        "expense_type": "Business",
+        "created_at": "2026-05-22 11:00:56",
+        "updated_at": "2026-05-22 11:00:56"
+    },
+    {
+        "id": 25,
+        "description": "Tattoo Training / Skill Development",
+        "expense_type": "Education",
+        "created_at": "2026-05-22 11:00:56",
+        "updated_at": "2026-05-22 11:00:56"
+    },
+    {
+        "id": 26,
+        "description": "Certifications",
+        "expense_type": "Education",
+        "created_at": "2026-05-22 11:00:56",
+        "updated_at": "2026-05-22 11:00:56"
+    },
+    {
+        "id": 27,
+        "description": "Conferences / Conventions",
+        "expense_type": "Education",
+        "created_at": "2026-05-22 11:00:56",
+        "updated_at": "2026-05-22 11:00:56"
+    },
+    {
+        "id": 28,
+        "description": "Trade Publications / Books",
+        "expense_type": "Education",
+        "created_at": "2026-05-22 11:00:56",
+        "updated_at": "2026-05-22 11:00:56"
+    },
+    {
+        "id": 29,
+        "description": "Online Courses",
+        "expense_type": "Education",
+        "created_at": "2026-05-22 11:00:56",
+        "updated_at": "2026-05-22 11:00:56"
+    },
+    {
+        "id": 30,
+        "description": "License Renewal",
+        "expense_type": "Education",
+        "created_at": "2026-05-22 11:00:56",
+        "updated_at": "2026-05-22 11:00:56"
+    },
+    {
+        "id": 31,
+        "description": "Computer",
+        "expense_type": "Electronics",
+        "created_at": "2026-05-22 11:00:56",
+        "updated_at": "2026-05-22 11:00:56"
+    },
+    {
+        "id": 32,
+        "description": "Tablet",
+        "expense_type": "Electronics",
+        "created_at": "2026-05-22 11:00:56",
+        "updated_at": "2026-05-22 11:00:56"
+    },
+    {
+        "id": 33,
+        "description": "Phone",
+        "expense_type": "Electronics",
+        "created_at": "2026-05-22 11:00:56",
+        "updated_at": "2026-05-22 11:00:56"
+    },
+    {
+        "id": 34,
+        "description": "Printer / Scanner",
+        "expense_type": "Electronics",
+        "created_at": "2026-05-22 11:00:56",
+        "updated_at": "2026-05-22 11:00:56"
+    },
+    {
+        "id": 35,
+        "description": "Phone Service Plan",
+        "expense_type": "Electronics",
+        "created_at": "2026-05-22 11:00:56",
+        "updated_at": "2026-05-22 11:00:56"
+    },
+    {
+        "id": 36,
+        "description": "Internet / WiFi Service Plan",
+        "expense_type": "Electronics",
+        "created_at": "2026-05-22 11:00:56",
+        "updated_at": "2026-05-22 11:00:56"
+    },
+    {
+        "id": 37,
+        "description": "Repairs & Accessories",
+        "expense_type": "Electronics",
+        "created_at": "2026-05-22 11:00:56",
+        "updated_at": "2026-05-22 11:00:56"
+    },
+    {
+        "id": 38,
+        "description": "Software Subscription - TattooMe",
+        "expense_type": "Electronics",
+        "created_at": "2026-05-22 11:00:56",
+        "updated_at": "2026-05-22 11:00:56"
+    },
+    {
+        "id": 39,
+        "description": "Tattoo Machines",
+        "expense_type": "Equipment",
+        "created_at": "2026-05-22 11:00:56",
+        "updated_at": "2026-05-22 11:00:56"
+    },
+    {
+        "id": 40,
+        "description": "Power Supplies",
+        "expense_type": "Equipment",
+        "created_at": "2026-05-22 11:00:56",
+        "updated_at": "2026-05-22 11:00:56"
+    },
+    {
+        "id": 41,
+        "description": "Lights",
+        "expense_type": "Equipment",
+        "created_at": "2026-05-22 11:00:56",
+        "updated_at": "2026-05-22 11:00:56"
+    },
+    {
+        "id": 42,
+        "description": "Armrests / Client Chairs / Workstations",
+        "expense_type": "Equipment",
+        "created_at": "2026-05-22 11:00:56",
+        "updated_at": "2026-05-22 11:00:56"
+    },
+    {
+        "id": 43,
+        "description": "Furniture",
+        "expense_type": "Equipment",
+        "created_at": "2026-05-22 11:00:56",
+        "updated_at": "2026-05-22 11:00:56"
+    },
+    {
+        "id": 44,
+        "description": "Tools",
+        "expense_type": "Equipment",
+        "created_at": "2026-05-22 11:00:56",
+        "updated_at": "2026-05-22 11:00:56"
+    },
+    {
+        "id": 45,
+        "description": "Repairs & Maintenance",
+        "expense_type": "Equipment",
+        "created_at": "2026-05-22 11:00:56",
+        "updated_at": "2026-05-22 11:00:56"
+    },
+    {
+        "id": 46,
+        "description": "Small Tools & Accessories",
+        "expense_type": "Equipment",
+        "created_at": "2026-05-22 11:00:56",
+        "updated_at": "2026-05-22 11:00:56"
+    },
+    {
+        "id": 47,
+        "description": "Rent / Mortgage Interest Allocation",
+        "expense_type": "Home Office",
+        "created_at": "2026-05-22 11:00:56",
+        "updated_at": "2026-05-22 11:00:56"
+    },
+    {
+        "id": 48,
+        "description": "Utilities Allocation",
+        "expense_type": "Home Office",
+        "created_at": "2026-05-22 11:00:56",
+        "updated_at": "2026-05-22 11:00:56"
+    },
+    {
+        "id": 49,
+        "description": "Internet / WiFi Allocation",
+        "expense_type": "Home Office",
+        "created_at": "2026-05-22 11:00:56",
+        "updated_at": "2026-05-22 11:00:56"
+    },
+    {
+        "id": 50,
+        "description": "Insurance Allocation",
+        "expense_type": "Home Office",
+        "created_at": "2026-05-22 11:00:56",
+        "updated_at": "2026-05-22 11:00:56"
+    },
+    {
+        "id": 51,
+        "description": "Repairs & Maintenance",
+        "expense_type": "Home Office",
+        "created_at": "2026-05-22 11:00:56",
+        "updated_at": "2026-05-22 11:00:56"
+    },
+    {
+        "id": 52,
+        "description": "Depreciation",
+        "expense_type": "Home Office",
+        "created_at": "2026-05-22 11:00:56",
+        "updated_at": "2026-05-22 11:00:56"
+    },
+    {
+        "id": 53,
+        "description": "Office Supplies",
+        "expense_type": "Home Office",
+        "created_at": "2026-05-22 11:00:56",
+        "updated_at": "2026-05-22 11:00:56"
+    },
+    {
+        "id": 54,
+        "description": "General Liability",
+        "expense_type": "Insurance",
+        "created_at": "2026-05-22 11:00:56",
+        "updated_at": "2026-05-22 11:00:56"
+    },
+    {
+        "id": 55,
+        "description": "Professional Liability",
+        "expense_type": "Insurance",
+        "created_at": "2026-05-22 11:00:56",
+        "updated_at": "2026-05-22 11:00:56"
+    },
+    {
+        "id": 56,
+        "description": "Business Property",
+        "expense_type": "Insurance",
+        "created_at": "2026-05-22 11:00:56",
+        "updated_at": "2026-05-22 11:00:56"
+    },
+    {
+        "id": 57,
+        "description": "Shop / Studio Insurance",
+        "expense_type": "Insurance",
+        "created_at": "2026-05-22 11:00:56",
+        "updated_at": "2026-05-22 11:00:56"
+    },
+    {
+        "id": 58,
+        "description": "Business Meeting",
+        "expense_type": "Meals",
+        "created_at": "2026-05-22 11:00:56",
+        "updated_at": "2026-05-22 11:00:56"
+    },
+    {
+        "id": 59,
+        "description": "Travel Meals",
+        "expense_type": "Meals",
+        "created_at": "2026-05-22 11:00:56",
+        "updated_at": "2026-05-22 11:00:56"
+    },
+    {
+        "id": 60,
+        "description": "Convention / Conference Meals",
+        "expense_type": "Meals",
+        "created_at": "2026-05-22 11:00:56",
+        "updated_at": "2026-05-22 11:00:56"
+    },
+    {
+        "id": 61,
+        "description": "Accountant / Bookkeeper",
+        "expense_type": "Professional Fees",
+        "created_at": "2026-05-22 11:00:56",
+        "updated_at": "2026-05-22 11:00:56"
+    },
+    {
+        "id": 62,
+        "description": "Legal",
+        "expense_type": "Professional Fees",
+        "created_at": "2026-05-22 11:00:56",
+        "updated_at": "2026-05-22 11:00:56"
+    },
+    {
+        "id": 63,
+        "description": "Business Consultant",
+        "expense_type": "Professional Fees",
+        "created_at": "2026-05-22 11:00:56",
+        "updated_at": "2026-05-22 11:00:56"
+    },
+    {
+        "id": 64,
+        "description": "Payroll Service",
+        "expense_type": "Professional Fees",
+        "created_at": "2026-05-22 11:00:56",
+        "updated_at": "2026-05-22 11:00:56"
+    },
+    {
+        "id": 65,
+        "description": "Tax Preparation",
+        "expense_type": "Professional Fees",
+        "created_at": "2026-05-22 11:00:56",
+        "updated_at": "2026-05-22 11:00:56"
+    },
+    {
+        "id": 66,
+        "description": "Rent",
+        "expense_type": "Shop",
+        "created_at": "2026-05-22 11:00:56",
+        "updated_at": "2026-05-22 11:00:56"
+    },
+    {
+        "id": 67,
+        "description": "Booth Rent",
+        "expense_type": "Shop",
+        "created_at": "2026-05-22 11:00:56",
+        "updated_at": "2026-05-22 11:00:56"
+    },
+    {
+        "id": 68,
+        "description": "Commission Paid to Studio",
+        "expense_type": "Shop",
+        "created_at": "2026-05-22 11:00:56",
+        "updated_at": "2026-05-22 11:00:56"
+    },
+    {
+        "id": 69,
+        "description": "Utilities",
+        "expense_type": "Shop",
+        "created_at": "2026-05-22 11:00:56",
+        "updated_at": "2026-05-22 11:00:56"
+    },
+    {
+        "id": 70,
+        "description": "Cleaning Fees",
+        "expense_type": "Shop",
+        "created_at": "2026-05-22 11:00:56",
+        "updated_at": "2026-05-22 11:00:56"
+    },
+    {
+        "id": 71,
+        "description": "Repairs / Maintenance",
+        "expense_type": "Shop",
+        "created_at": "2026-05-22 11:00:56",
+        "updated_at": "2026-05-22 11:00:56"
+    },
+    {
+        "id": 72,
+        "description": "Security / Alarm / Cameras",
+        "expense_type": "Shop",
+        "created_at": "2026-05-22 11:00:56",
+        "updated_at": "2026-05-22 11:00:56"
+    },
+    {
+        "id": 73,
+        "description": "Laundry Service",
+        "expense_type": "Shop",
+        "created_at": "2026-05-22 11:00:56",
+        "updated_at": "2026-05-22 11:00:56"
+    },
+    {
+        "id": 74,
+        "description": "TattooMe",
+        "expense_type": "Software & Subscriptions",
+        "created_at": "2026-05-22 11:00:56",
+        "updated_at": "2026-05-22 11:00:56"
+    },
+    {
+        "id": 75,
+        "description": "Design Apps",
+        "expense_type": "Software & Subscriptions",
+        "created_at": "2026-05-22 11:00:56",
+        "updated_at": "2026-05-22 11:00:56"
+    },
+    {
+        "id": 76,
+        "description": "Cloud Storage",
+        "expense_type": "Software & Subscriptions",
+        "created_at": "2026-05-22 11:00:56",
+        "updated_at": "2026-05-22 11:00:56"
+    },
+    {
+        "id": 77,
+        "description": "Accounting / Payroll / CRM",
+        "expense_type": "Software & Subscriptions",
+        "created_at": "2026-05-22 11:00:56",
+        "updated_at": "2026-05-22 11:00:56"
+    },
+    {
+        "id": 78,
+        "description": "Website Hosting / Domain Name",
+        "expense_type": "Software & Subscriptions",
+        "created_at": "2026-05-22 11:00:56",
+        "updated_at": "2026-05-22 11:00:56"
+    },
+    {
+        "id": 79,
+        "description": "Needles / Cartridges",
+        "expense_type": "Supplies",
+        "created_at": "2026-05-22 11:00:56",
+        "updated_at": "2026-05-22 11:00:56"
+    },
+    {
+        "id": 80,
+        "description": "Ink",
+        "expense_type": "Supplies",
+        "created_at": "2026-05-22 11:00:56",
+        "updated_at": "2026-05-22 11:00:56"
+    },
+    {
+        "id": 81,
+        "description": "Gloves",
+        "expense_type": "Supplies",
+        "created_at": "2026-05-22 11:00:56",
+        "updated_at": "2026-05-22 11:00:56"
+    },
+    {
+        "id": 82,
+        "description": "Paper Towels / Barriers / Wraps",
+        "expense_type": "Supplies",
+        "created_at": "2026-05-22 11:00:56",
+        "updated_at": "2026-05-22 11:00:56"
+    },
+    {
+        "id": 83,
+        "description": "Stencil Products",
+        "expense_type": "Supplies",
+        "created_at": "2026-05-22 11:00:56",
+        "updated_at": "2026-05-22 11:00:56"
+    },
+    {
+        "id": 84,
+        "description": "Cleaning / Disinfecting Products",
+        "expense_type": "Supplies",
+        "created_at": "2026-05-22 11:00:56",
+        "updated_at": "2026-05-22 11:00:56"
+    },
+    {
+        "id": 85,
+        "description": "Aftercare Products",
+        "expense_type": "Supplies",
+        "created_at": "2026-05-22 11:00:56",
+        "updated_at": "2026-05-22 11:00:56"
+    },
+    {
+        "id": 86,
+        "description": "Office Supplies",
+        "expense_type": "Supplies",
+        "created_at": "2026-05-22 11:00:56",
+        "updated_at": "2026-05-22 11:00:56"
+    },
+    {
+        "id": 87,
+        "description": "Shipping / Postage",
+        "expense_type": "Supplies",
+        "created_at": "2026-05-22 11:00:56",
+        "updated_at": "2026-05-22 11:00:56"
+    },
+    {
+        "id": 88,
+        "description": "Airfare",
+        "expense_type": "Travel",
+        "created_at": "2026-05-22 11:00:56",
+        "updated_at": "2026-05-22 11:00:56"
+    },
+    {
+        "id": 89,
+        "description": "Lodging",
+        "expense_type": "Travel",
+        "created_at": "2026-05-22 11:00:56",
+        "updated_at": "2026-05-22 11:00:56"
+    },
+    {
+        "id": 90,
+        "description": "Rental Car / Rideshare / Taxi",
+        "expense_type": "Travel",
+        "created_at": "2026-05-22 11:00:56",
+        "updated_at": "2026-05-22 11:00:56"
+    },
+    {
+        "id": 91,
+        "description": "Parking & Tolls",
+        "expense_type": "Travel",
+        "created_at": "2026-05-22 11:00:56",
+        "updated_at": "2026-05-22 11:00:56"
+    },
+    {
+        "id": 92,
+        "description": "Convention Travel",
+        "expense_type": "Travel",
+        "created_at": "2026-05-22 11:00:56",
+        "updated_at": "2026-05-22 11:00:56"
+    },
+    {
+        "id": 93,
+        "description": "Meals While Traveling",
+        "expense_type": "Travel",
+        "created_at": "2026-05-22 11:00:56",
+        "updated_at": "2026-05-22 11:00:56"
+    },
+    {
+        "id": 94,
+        "description": "Mileage Method",
+        "expense_type": "Vehicle",
+        "created_at": "2026-05-22 11:00:56",
+        "updated_at": "2026-05-22 11:00:56"
+    },
+    {
+        "id": 95,
+        "description": "Actual Expenses - Fuel",
+        "expense_type": "Vehicle",
+        "created_at": "2026-05-22 11:00:56",
+        "updated_at": "2026-05-22 11:00:56"
+    },
+    {
+        "id": 96,
+        "description": "Actual Expenses - Repairs & Maintenance",
+        "expense_type": "Vehicle",
+        "created_at": "2026-05-22 11:00:56",
+        "updated_at": "2026-05-22 11:00:56"
+    },
+    {
+        "id": 97,
+        "description": "Actual Expenses - Insurance",
+        "expense_type": "Vehicle",
+        "created_at": "2026-05-22 11:00:56",
+        "updated_at": "2026-05-22 11:00:56"
+    },
+    {
+        "id": 98,
+        "description": "Actual Expenses - Registration / DMV Fees",
+        "expense_type": "Vehicle",
+        "created_at": "2026-05-22 11:00:56",
+        "updated_at": "2026-05-22 11:00:56"
+    },
+    {
+        "id": 99,
+        "description": "Actual Expenses - Lease / Loan Interest / Depreciation",
+        "expense_type": "Vehicle",
+        "created_at": "2026-05-22 11:00:56",
+        "updated_at": "2026-05-22 11:00:56"
+    },
+    {
+        "id": 100,
+        "description": "Parking & Tolls",
+        "expense_type": "Vehicle",
+        "created_at": "2026-05-22 11:00:56",
+        "updated_at": "2026-05-22 11:00:56"
+    }
+]

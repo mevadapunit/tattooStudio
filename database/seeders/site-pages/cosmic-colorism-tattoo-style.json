@@ -1,0 +1,114 @@
+{
+ "path": "/cosmic-colorism-tattoo-style",
+ "title": "Cosmic Colorism Tattoo Style",
+ "docTitle": "Cosmic Colorism Tattoo Style – Find Your Inspiration",
+ "hero": {
+  "title": "Cosmic Colorism Tattoo Style",
+  "s": {
+   "backgroundColor": "rgb(103, 83, 233)",
+   "backgroundImage": "/wp-content/uploads/2025/02/Dark-Art-Photography.jpg",
+   "backgroundSize": "cover",
+   "backgroundPosition": "67% 31%",
+   "paddingTop": "100px",
+   "paddingLeft": "20px",
+   "paddingRight": "20px",
+   "color": "rgb(255, 255, 255)",
+   "overlay": "rgb(0, 0, 0)/0.6"
+  },
+  "ts": {
+   "color": "rgb(255, 255, 255)",
+   "fontFamily": "Yeseva One",
+   "fontSize": "60.8px",
+   "fontWeight": "400",
+   "lineHeight": "76.608px"
+  },
+  "h": 327
+ },
+ "blocks": [
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 100,
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "p",
+         "html": "Cosmic Colorism is a tattoo style that transcends surface-level art. It reaches into the realms of energy, emotion, and universal connection, using radiant color and fluid design to express what words often cannot. This style is spiritual, abstract, and vibrantly alive — a meeting point between celestial imagery and soulful color exploration.",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/06/CosmicColorism-1.png",
+         "w": 432,
+         "h": 432,
+         "alt": "",
+         "dw": 432,
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br>At its heart, Cosmic Colorism is about vibration and frequency. Artists working in this style often think beyond shape or symbol. Instead, they focus on what a color feels like, how energy moves through space, and how patterns can represent inner transformation. The tattoos appear to breathe with color, as if the ink itself is made of stardust and soul.<br><br>Rather than hard outlines or traditional forms, Cosmic Colorism uses flowing gradients, blended hues, and organic shapes to represent spiritual concepts and energetic themes. These tattoos may depict nebulas, sacred geometry, planetary auras, or abstract fields of energy. Others use intuitive color mapping to express emotion, healing, or inner awakening.<br>This style is heavily inspired by the cosmos — not just visually, but philosophically. Each color holds meaning. Blue may represent peace, red may channel vitality, gold might symbolize divine light. Artists often choose colors based on chakra energy, planetary correspondences, or the metaphysical resonance they hold for the client.<br><br>Technique is key in bringing Cosmic Colorism to life. It takes a delicate hand to blend hues seamlessly into one another, especially on skin. Shading must be soft, transitions must feel natural, and every movement of the machine is intentional. Some artists use brushstroke effects, while others apply ink in waves or pulses, mimicking the rhythm of nature and the cosmos.<br>Placement is deeply personal in this style. Many designs follow the flow of energy across the body — the spine, the chakras, the heart center, or the hands. Some clients choose to place their tattoos where they feel blocked or wounded, allowing the artwork to act as a form of visual healing or energetic activation.",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/06/CosmicColorism-2.png",
+         "w": 432,
+         "h": 432,
+         "alt": "",
+         "dw": 432,
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br><br>Cosmic Colorism tattoos are perfect for those who view their body as a sacred vessel and their ink as a reflection of the soul. They are often chosen by people on a spiritual journey, artists, mystics, healers, and anyone who feels connected to the stars. These tattoos are less about what you see and more about what you feel when you see it.<br><br>This style is not just about art. It is about alignment, light, and intention. A Cosmic Colorism tattoo is like a portal — a visual frequency etched into the skin that speaks directly to the spirit.",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "unknown": []
+}

@@ -1,0 +1,632 @@
+[
+    {
+        "id": 1,
+        "title": "3D",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 2,
+        "title": "3rlonly",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 3,
+        "title": "Abstract ",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 4,
+        "title": "AfroAmerican",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 5,
+        "title": "Ambigram ",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 6,
+        "title": "Animal",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 7,
+        "title": "Anime",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 8,
+        "title": "Armband ",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 9,
+        "title": "Art Nouveau",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 10,
+        "title": "AvantGarde",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 11,
+        "title": "Baroque ",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 12,
+        "title": "Bio-mechanical ",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 13,
+        "title": "Bio-organic ",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 14,
+        "title": "Black & Grey ",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 15,
+        "title": "BlackOut",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 16,
+        "title": "BlackWork",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 17,
+        "title": "Body Mods ",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 18,
+        "title": "Bold Lettering",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 19,
+        "title": "Botanical ",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 20,
+        "title": "Cartoons ",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 21,
+        "title": "Celtic ",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 22,
+        "title": "Chicano",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 23,
+        "title": "Chinese ",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 24,
+        "title": "Chrome",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 25,
+        "title": "Classic Color ",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 26,
+        "title": "Comic",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 27,
+        "title": "Contemporary",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 28,
+        "title": "Cosmetic",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 29,
+        "title": "Cosmic Colorism",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 30,
+        "title": "Cubism",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 31,
+        "title": "Cultural",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 32,
+        "title": "Cybersigilism",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 33,
+        "title": "Dark Art",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 34,
+        "title": "DotWork",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 35,
+        "title": "Engraving",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 36,
+        "title": "Expressionism ",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 37,
+        "title": "Fantasy ",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 38,
+        "title": "Female Portrait",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 39,
+        "title": "Fineline",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 40,
+        "title": "Flash ",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 41,
+        "title": "Floral",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 42,
+        "title": "Folk Art",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 43,
+        "title": "Geometric",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 44,
+        "title": "Glitter",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 45,
+        "title": "Graffiti ",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 46,
+        "title": "Hand-Poked",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 47,
+        "title": "Hoot Hoot",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 48,
+        "title": "Horror",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 49,
+        "title": "Hyper Realism",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 50,
+        "title": "Ignorant",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 51,
+        "title": "Illusion ",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 52,
+        "title": "Illustrative",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 53,
+        "title": "Japanese (Irezumi)",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 54,
+        "title": "Japanese Lettering ",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 55,
+        "title": "Jewelry",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 56,
+        "title": "Lettering",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 57,
+        "title": "Linework ",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 58,
+        "title": "Magic Realism",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 59,
+        "title": "Manga",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 60,
+        "title": "Maori ",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 61,
+        "title": "Marvel",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 62,
+        "title": "Mashup ",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 63,
+        "title": "Memorial ",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 64,
+        "title": "Micro Realism",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 65,
+        "title": "Midwest Gothic",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 66,
+        "title": "Minimalism ",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 67,
+        "title": "Neo Japanese",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 68,
+        "title": "Neo Romantic",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 69,
+        "title": "Neo Traditional",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 70,
+        "title": "New School ",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 71,
+        "title": "Nordic",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 72,
+        "title": "Old School (Traditional)",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 73,
+        "title": "Oriental",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 74,
+        "title": "Ornamental",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 75,
+        "title": "Paint",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 76,
+        "title": "People",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 77,
+        "title": "PhotoRealism",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 78,
+        "title": "Pixel Art",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 79,
+        "title": "Polka ",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 80,
+        "title": "Polynesian ",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 81,
+        "title": "Pop Art",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 82,
+        "title": "Portraits ",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 83,
+        "title": "Psychedelic",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 84,
+        "title": "Quote ",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 85,
+        "title": "Realism",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 86,
+        "title": "Realistic ",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 87,
+        "title": "Red Ink ",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 88,
+        "title": "Religious ",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 89,
+        "title": "Retro",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 90,
+        "title": "Samoan ",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 91,
+        "title": "Scarification ",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 92,
+        "title": "Script ",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 93,
+        "title": "Sketch",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 94,
+        "title": "Small Lettering",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 95,
+        "title": "Stippling",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 96,
+        "title": "Stonework ",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 97,
+        "title": "Surrealism",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 98,
+        "title": "Tebori",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 99,
+        "title": "Traditional ",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 100,
+        "title": "Trash Polka Style",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 101,
+        "title": "Tribal",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 102,
+        "title": "UV light ",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 103,
+        "title": "Water Paint",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 104,
+        "title": "Watercolor ",
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 105,
+        "title": "White ink",
+        "created_at": null,
+        "updated_at": null
+    }
+]

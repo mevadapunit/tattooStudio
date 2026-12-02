@@ -1,0 +1,292 @@
+{
+ "path": "/expressionism",
+ "title": "Expressionism",
+ "docTitle": "Expressionism – Find Your Inspiration",
+ "hero": {
+  "title": "Expressionism",
+  "s": {
+   "backgroundColor": "rgb(103, 83, 233)",
+   "backgroundImage": "/wp-content/uploads/2025/02/Dark-Art-Photography.jpg",
+   "backgroundSize": "cover",
+   "backgroundPosition": "67% 31%",
+   "paddingTop": "100px",
+   "paddingLeft": "20px",
+   "paddingRight": "20px",
+   "color": "rgb(255, 255, 255)",
+   "overlay": "rgb(0, 0, 0)/0.6"
+  },
+  "ts": {
+   "color": "rgb(255, 255, 255)",
+   "fontFamily": "Yeseva One",
+   "fontSize": "60.8px",
+   "fontWeight": "400",
+   "lineHeight": "76.608px"
+  },
+  "h": 327
+ },
+ "blocks": [
+  {
+   "t": "p",
+   "html": "Expressionism, as a tattoo style, is rooted in the broader art movement of the same name, which emerged in the early 20th century. Originally developed as a reaction against realism and naturalism, Expressionism sought to convey emotional experiences rather than physical reality. In tattoo art, this ethos translates into designs that prioritize emotional intensity, boldness, and personal expression over strict realism or technical perfection.",
+   "m": [
+    0,
+    16
+   ]
+  },
+  {
+   "t": "hr",
+   "color": "rgb(128, 128, 128)",
+   "thick": 2,
+   "widthPct": 100,
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "img",
+   "src": "/wp-content/uploads/2025/01/styles_Expressionalism1.png",
+   "w": 750,
+   "h": 750,
+   "alt": "",
+   "dw": 750,
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "h",
+   "l": 3,
+   "html": "<strong>Origins in Fine Art</strong>",
+   "s": {
+    "color": "rgb(13, 13, 13)",
+    "fontFamily": "Yeseva One",
+    "fontSize": "28.8px",
+    "fontWeight": "400",
+    "lineHeight": "36px"
+   },
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "Expressionism as an art movement began in Europe, particularly in Germany, around 1905 with groups such as <em>Die Brücke</em> (The Bridge) and <em>Der Blaue Reiter</em> (The Blue Rider). Artists like Edvard Munch, Wassily Kandinsky, and Egon Schiele explored themes of emotional turmoil, existential angst, and spiritual awakening. They used bold, exaggerated lines, distorted forms, and vibrant, often clashing colors to evoke intense emotions. The movement influenced literature, theater, and film, in addition to visual arts, leaving a legacy of bold innovation and a focus on subjective experience.",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "hr",
+   "color": "rgb(128, 128, 128)",
+   "thick": 2,
+   "widthPct": 100,
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "h",
+   "l": 3,
+   "html": "<strong>Transition to Tattoo Art</strong>",
+   "s": {
+    "color": "rgb(13, 13, 13)",
+    "fontFamily": "Yeseva One",
+    "fontSize": "28.8px",
+    "fontWeight": "400",
+    "lineHeight": "36px"
+   },
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "Expressionism began influencing tattooing in the late 20th and early 21st centuries as tattoo artists increasingly drew inspiration from fine art movements. The style became a way for individuals to channel intense personal narratives and emotions into their tattoos.",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "list",
+   "html": "<ol><li><strong>Visual Characteristics:</strong></li></ol>",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "list",
+   "html": "<ul><li><strong>Distortion and Exaggeration:</strong> Tattoos in this style often feature distorted anatomy, faces, or abstracted figures to convey a sense of raw emotion.</li><li><strong>Bold Lines and Brushstroke Effects:</strong> These tattoos mimic the dynamic, rough brushstrokes of Expressionist paintings, creating a hand-painted look.</li><li><strong>Vivid Colors and High Contrast:</strong> The use of bright, clashing colors, often layered in chaotic yet deliberate ways, creates visual drama.</li><li><strong>Emotional Focus:</strong> Themes often explore existential questions, inner turmoil, or abstract concepts like love, fear, and hope.</li></ul>",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "list",
+   "html": "<ol><li><strong>Key Influences:</strong></li></ol>",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "list",
+   "html": "<ul><li>The works of Expressionist painters like Munch’s <em>The Scream</em> or Schiele’s raw figurative sketches have been directly adapted into tattoo art.</li><li>German Expressionist cinema, with its dramatic lighting and angular designs (e.g., <em>The Cabinet of Dr. Caligari</em>), has also inspired tattoo compositions.</li></ul>",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "hr",
+   "color": "rgb(128, 128, 128)",
+   "thick": 2,
+   "widthPct": 100,
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "img",
+   "src": "/wp-content/uploads/2025/01/styles_Expressionalism2.png",
+   "w": 750,
+   "h": 750,
+   "alt": "",
+   "dw": 750,
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "h",
+   "l": 3,
+   "html": "<strong>Development as a Tattoo Style</strong>",
+   "s": {
+    "color": "rgb(13, 13, 13)",
+    "fontFamily": "Yeseva One",
+    "fontSize": "28.8px",
+    "fontWeight": "400",
+    "lineHeight": "36px"
+   },
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "Expressionism as a tattoo style gained momentum alongside other fine-art-inspired tattoo movements, such as neo-traditional and watercolor tattooing. It appealed to both tattoo artists and clients who sought to break free from the confines of hyper-realism or traditional styles and wanted tattoos that felt deeply personal and artistic.",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "list",
+   "html": "<ul><li><strong>Early Pioneers:</strong> Tattoo artists like Amanda Wachob, David Cote, and others were among the first to adapt painterly styles into tattooing, laying the groundwork for Expressionist-inspired tattoos.</li><li><strong>Technological Advances:</strong> The development of high-quality tattoo inks and machines allowed artists to experiment with dynamic color blending, gradients, and textures resembling brushstrokes and impasto techniques.</li></ul>",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "hr",
+   "color": "rgb(128, 128, 128)",
+   "thick": 2,
+   "widthPct": 100,
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "img",
+   "src": "/wp-content/uploads/2025/01/styles_Expressionalism3.png",
+   "w": 750,
+   "h": 750,
+   "alt": "",
+   "dw": 750,
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "h",
+   "l": 3,
+   "html": "<strong>Modern Expressionism Tattoos</strong>",
+   "s": {
+    "color": "rgb(13, 13, 13)",
+    "fontFamily": "Yeseva One",
+    "fontSize": "28.8px",
+    "fontWeight": "400",
+    "lineHeight": "36px"
+   },
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "Today, Expressionism in tattoo art continues to evolve, with some key features:",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "list",
+   "html": "<ol><li><strong>Abstract Portraiture:</strong> Faces and figures are rendered in fragmented or exaggerated ways, often expressing sadness, joy, or existential struggle.</li><li><strong>Painterly Techniques:</strong> Tattoos mimic oil or acrylic painting, incorporating textures that resemble smeared paint or chaotic lines.</li><li><strong>Symbolic Imagery:</strong> Artists may include symbolic motifs, such as distorted flowers, animals, or surrealist landscapes, to add layers of meaning.</li><li><strong>Personal Narratives:</strong> The emphasis is often on deeply personal stories or emotions, making each tattoo a unique reflection of the client’s psyche.</li></ol>",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "hr",
+   "color": "rgb(128, 128, 128)",
+   "thick": 2,
+   "widthPct": 100,
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "h",
+   "l": 3,
+   "html": "<strong>Cultural Impact</strong>",
+   "s": {
+    "color": "rgb(13, 13, 13)",
+    "fontFamily": "Yeseva One",
+    "fontSize": "28.8px",
+    "fontWeight": "400",
+    "lineHeight": "36px"
+   },
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "Expressionism tattoos have carved a niche in contemporary body art, appealing to those who see tattoos as more than decorative but as visceral, meaningful artworks. By drawing on the raw emotional power of the Expressionist art movement, these tattoos blur the line between fine art and skin art, offering a profoundly moving medium of self-expression.",
+   "m": [
+    16,
+    0
+   ]
+  }
+ ],
+ "unknown": []
+}

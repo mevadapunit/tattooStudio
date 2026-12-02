@@ -1,0 +1,114 @@
+{
+ "path": "/avant-garde-tattoo-style",
+ "title": "Avant-Garde Tattoo Style",
+ "docTitle": "Avant-Garde Tattoo Style – Find Your Inspiration",
+ "hero": {
+  "title": "Avant-Garde Tattoo Style",
+  "s": {
+   "backgroundColor": "rgb(103, 83, 233)",
+   "backgroundImage": "/wp-content/uploads/2025/02/Dark-Art-Photography.jpg",
+   "backgroundSize": "cover",
+   "backgroundPosition": "67% 31%",
+   "paddingTop": "100px",
+   "paddingLeft": "20px",
+   "paddingRight": "20px",
+   "color": "rgb(255, 255, 255)",
+   "overlay": "rgb(0, 0, 0)/0.6"
+  },
+  "ts": {
+   "color": "rgb(255, 255, 255)",
+   "fontFamily": "Yeseva One",
+   "fontSize": "60.8px",
+   "fontWeight": "400",
+   "lineHeight": "76.608px"
+  },
+  "h": 327
+ },
+ "blocks": [
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 100,
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "p",
+         "html": "Avant-garde tattoos are the frontier of modern tattoo art. They are experimental, unconventional, and unapologetically original. This style is not bound by tradition, rules, or trends. Instead, it thrives on innovation, abstract thinking, and the artist’s raw creative vision.<br>The term “avant-garde” comes from the French military phrase meaning “advance guard” — the soldiers who moved ahead of the main force. In art, it refers to creators who push boundaries, break norms, and challenge what is considered acceptable or beautiful. On skin, this manifests as bold, often surreal designs that defy categorization.",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/06/AvantGarde-2.png",
+         "w": 432,
+         "h": 432,
+         "alt": "",
+         "dw": 432,
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br><br>Avant-garde tattoos are not for everyone, and that is the point. They are for those who view their body as a living gallery, a space to showcase individuality and provoke thought. These pieces are often more about emotion, energy, and artistic expression than they are about readability or symmetry.<br>Designs can include elements of abstraction, minimalism, surrealism, cubism, glitch effects, brushstroke patterns, or chaotic layering. Some pieces may feel chaotic, while others are striking in their simplicity. What ties them together is the sense that the tattoo is not just a decoration, but a statement.<br><br>Color is often used in dramatic or unexpected ways. You might see vivid splashes of red, streaks of deep blue, neon outlines, or blurred gradients that feel like watercolor in motion. Other pieces are completely blackwork, relying on stark contrast, texture, or deconstructed linework to evoke intensity. Every design choice is deliberate — even if it looks spontaneous.<br>Placement also plays a role in avant-garde tattooing. Artists may intentionally disrupt the flow of the body or play with asymmetry. Tattoos might stretch across large areas or be placed in unusual spots that catch the eye and make people look twice. The tattoo is not trying to blend in — it is meant to be seen, questioned, and remembered.<br><br>Many avant-garde tattoos are born from collaboration between the artist and the client. Rather than picking a design from a book, the process often starts with a concept, an emotion, or a theme. The artist then interprets that through their own visual language, resulting in a one-of-a-kind piece that cannot be replicated.<br>This style attracts those who live on the edge of convention. It is perfect for people who are drawn to modern art, conceptual design, and abstract creativity. It’s for those who do not want a tattoo that fits in — they want one that stands out, disrupts, and redefines what ink on skin can be.",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/06/AvantGarde-3.png",
+         "w": 432,
+         "h": 432,
+         "alt": "",
+         "dw": 432,
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br><br>Avant-garde tattoos are not just art. They are rebellion, expression, and freedom — inked with purpose and made to challenge everything you thought a tattoo could be.<br> ",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "unknown": []
+}

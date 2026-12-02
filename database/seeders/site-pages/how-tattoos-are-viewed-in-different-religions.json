@@ -1,0 +1,72 @@
+{
+ "path": "/how-tattoos-are-viewed-in-different-religions",
+ "title": "How tattoos are viewed in different religions",
+ "docTitle": "How tattoos are viewed in different religions – Find Your Inspiration",
+ "hero": {
+  "title": "How tattoos are viewed in different religions",
+  "s": {
+   "backgroundColor": "rgb(103, 83, 233)",
+   "backgroundImage": "/wp-content/uploads/2025/02/Dark-Art-Photography.jpg",
+   "backgroundSize": "cover",
+   "backgroundPosition": "67% 31%",
+   "paddingTop": "100px",
+   "paddingLeft": "20px",
+   "paddingRight": "20px",
+   "color": "rgb(255, 255, 255)",
+   "overlay": "rgb(0, 0, 0)/0.6"
+  },
+  "ts": {
+   "color": "rgb(255, 255, 255)",
+   "fontFamily": "Yeseva One",
+   "fontSize": "60.8px",
+   "fontWeight": "400",
+   "lineHeight": "76.608px"
+  },
+  "h": 403
+ },
+ "blocks": [
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 100,
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "p",
+         "html": "<strong>Belief, Acceptance, and Cultural Context</strong><br>Tattoos carry different meanings across the world’s religions. In some traditions, they’re embraced as symbols of faith or protection. In others, they’re discouraged or even forbidden. Understanding how various religions approach tattoos helps navigate personal choices with awareness and respect.<br>✅ <strong>Christianity<br></strong> Views on tattoos vary widely. Some Christians see tattoos as a form of self-expression or a way to honor God through symbols like crosses, scripture, or saints. Others reference Leviticus 19:28 to argue that tattoos go against biblical teachings, though this interpretation depends heavily on denomination and personal belief.<br>✅ <strong>Buddhism<br></strong> In many Buddhist cultures, tattoos are deeply spiritual. Sak Yant tattoos, for example, are sacred blessings meant to protect and guide the wearer. However, certain images, especially depictions of the Buddha must be placed respectfully. In some countries, placing these images on lower body parts is considered offensive.<br>✅ <strong>Hinduism<br></strong> Tattoos are generally accepted and can even be spiritual. Symbols like Om, lotus flowers, or deities are common, especially among practitioners. As with Buddhism, placement and understanding matter. Sacred symbols should be treated with reverence and not placed in disrespectful areas.<br>❌ <strong>Islam<br></strong> Traditional Islamic teachings often prohibit tattoos. They’re viewed by many scholars as altering the creation of God, which is considered haram (forbidden). That said, interpretations vary across cultures and communities. Some Muslims may still get tattoos as a form of personal or cultural expression, though it remains a sensitive topic.<br>❌ <strong>Judaism<br></strong> Tattoos are traditionally discouraged in Judaism, especially based on interpretations of Leviticus. Some believe tattoos violate the body as a divine creation. There’s also a common myth that Jews with tattoos cannot be buried in a Jewish cemetery, but this has been widely debunked by modern Jewish scholars.<br>✅ <strong>Indigenous and Tribal Religions<br></strong> In many Indigenous and tribal belief systems, tattoos are sacred. They often represent identity, tribe, spiritual protection, or rites of passage. These traditions predate organized religion and are still practiced around the world with deep cultural significance.<br>Religious views on tattoos range from sacred to forbidden. Knowing the background helps ensure tattoos are chosen with meaning, respect, and an understanding of the beliefs behind the symbols.",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "unknown": []
+}

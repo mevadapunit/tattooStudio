@@ -1,0 +1,114 @@
+{
+ "path": "/neo-japanese-tattoo-style",
+ "title": "Neo-Japanese Tattoo Style",
+ "docTitle": "Neo-Japanese Tattoo Style – Find Your Inspiration",
+ "hero": {
+  "title": "Neo-Japanese Tattoo Style",
+  "s": {
+   "backgroundColor": "rgb(103, 83, 233)",
+   "backgroundImage": "/wp-content/uploads/2025/02/Dark-Art-Photography.jpg",
+   "backgroundSize": "cover",
+   "backgroundPosition": "67% 31%",
+   "paddingTop": "100px",
+   "paddingLeft": "20px",
+   "paddingRight": "20px",
+   "color": "rgb(255, 255, 255)",
+   "overlay": "rgb(0, 0, 0)/0.6"
+  },
+  "ts": {
+   "color": "rgb(255, 255, 255)",
+   "fontFamily": "Yeseva One",
+   "fontSize": "60.8px",
+   "fontWeight": "400",
+   "lineHeight": "76.608px"
+  },
+  "h": 327
+ },
+ "blocks": [
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 100,
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "p",
+         "html": "Neo-Japanese tattoos are a modern evolution of one of the most iconic and revered tattoo traditions in the world. This style blends the powerful visual language of traditional Japanese irezumi with contemporary techniques, colors, and artistic freedom. It pays deep respect to history while allowing for new expression, innovation, and cultural crossover.<br>At its core, Neo-Japanese tattooing retains the spirit of classic motifs — dragons, koi fish, tigers, samurai, geisha, masks, waves, and cherry blossoms. But these elements are reimagined with modern aesthetics. Artists may experiment with bolder compositions, surreal environments, brighter color palettes, or digital-style shading to create something that feels fresh while still rooted in legacy.",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/06/NeoJapanese-1.png",
+         "w": 432,
+         "h": 432,
+         "alt": "",
+         "dw": 432,
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br><br>One of the defining features of Neo-Japanese tattoos is the freedom of interpretation. While traditional Japanese tattooing follows strict visual structure and storytelling rules, the neo approach allows the artist to break form. A dragon might be abstracted. A koi might be rendered in high contrast or neon tones. A warrior might be surrounded by glitch patterns or layered over geometric shapes.<br>Linework in this style is often more dynamic and experimental. While bold outlines are still present, the composition may shift toward more fluid or chaotic arrangements. Shading may borrow from realism, illustrative tattooing, or even painterly brushstrokes. It is a playground for artists with deep skill and deep respect for Japanese tradition.<br><br>Color is a powerful tool in Neo-Japanese tattooing. Some artists use traditional earth tones and muted hues to evoke ancient scrolls and tapestries. Others take a bold leap into full-spectrum color, creating pieces that feel electric and modern. There is room for softness or intensity, depending on the mood and the message.<br>Despite the stylistic freedom, symbolism still plays a central role. Each subject carries meaning — perseverance, protection, honor, transformation, chaos, or inner strength. Even as the visual language evolves, the spiritual and mythological depth remains.<br><br>Neo-Japanese tattoos work beautifully as large-scale compositions, flowing across backs, arms, legs, and torsos. Like their traditional predecessors, these tattoos are often designed to move with the body, wrapping and expanding with grace and energy. Full sleeves, body suits, and extended panels are common in this style, giving room for layered storytelling and visual impact.",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/06/NeoJapanese-2.png",
+         "w": 432,
+         "h": 432,
+         "alt": "",
+         "dw": 432,
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br><br>This style is ideal for clients who admire the wisdom and legacy of Japanese tattooing but want a more personalized or experimental approach. It is a fusion of East and West, old and new, sacred and expressive — a testament to how tradition can evolve without losing its soul.<br><br>A Neo-Japanese tattoo is not just an update. It is a transformation — carrying centuries of symbolism into the present with power, beauty, and fearless creativity.",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "unknown": []
+}

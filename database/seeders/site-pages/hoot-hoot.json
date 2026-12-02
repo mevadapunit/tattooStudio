@@ -1,0 +1,90 @@
+{
+ "path": "/hoot-hoot",
+ "title": "Hoot Hoot",
+ "docTitle": "Hoot Hoot – Find Your Inspiration",
+ "hero": {
+  "title": "Hoot Hoot",
+  "s": {
+   "backgroundColor": "rgb(103, 83, 233)",
+   "backgroundImage": "/wp-content/uploads/2025/02/Dark-Art-Photography.jpg",
+   "backgroundSize": "cover",
+   "backgroundPosition": "67% 31%",
+   "paddingTop": "100px",
+   "paddingLeft": "20px",
+   "paddingRight": "20px",
+   "color": "rgb(255, 255, 255)",
+   "overlay": "rgb(0, 0, 0)/0.6"
+  },
+  "ts": {
+   "color": "rgb(255, 255, 255)",
+   "fontFamily": "Yeseva One",
+   "fontSize": "60.8px",
+   "fontWeight": "400",
+   "lineHeight": "76.608px"
+  },
+  "h": 327
+ },
+ "blocks": [
+  {
+   "t": "img",
+   "src": "/wp-content/uploads/2025/01/styles_Hoothoot1.png",
+   "w": 750,
+   "h": 750,
+   "alt": "",
+   "dw": 750,
+   "m": [
+    0,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "The “Hoot Hoot” tattoo style doesn’t appear to be an officially recognized or widely documented category in tattoo culture. However, based on available resources and associations with owl tattoos, it’s likely connected to the playful, whimsical interpretations of owls in tattoo art. Owls are frequently depicted in various styles such as traditional, neo-traditional, watercolor, minimalist, and even geometric forms.",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "img",
+   "src": "/wp-content/uploads/2025/01/styles_Hoothoot2.png",
+   "w": 750,
+   "h": 750,
+   "alt": "",
+   "dw": 750,
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "The “Hoot Hoot” reference seems to align with the fun and creative aspects of owl tattoos, which are often used to express wisdom, mystery, and sometimes a playful or cute aesthetic. Owls themselves have rich symbolism across many cultures, often representing mystery, protection, and wisdom. This is why they are such a popular subject in tattoo art, appearing in everything from small, minimal designs to large, elaborate full-sleeve or back tattoos.",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "img",
+   "src": "/wp-content/uploads/2025/01/styles_Hoothoot3.png",
+   "w": 750,
+   "h": 750,
+   "alt": "",
+   "dw": 750,
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "If “Hoot Hoot” refers to a specific modern tattoo movement or a slang term within a subculture, it might be a more recent or niche phenomenon not fully documented in mainstream tattoo style guides. Alternatively, it could also simply be a fun term some tattoo artists or enthusiasts use when describing owl-themed tattoos with a lighthearted twist.",
+   "m": [
+    16,
+    0
+   ]
+  }
+ ],
+ "unknown": []
+}

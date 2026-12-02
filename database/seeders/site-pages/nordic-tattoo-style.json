@@ -1,0 +1,114 @@
+{
+ "path": "/nordic-tattoo-style",
+ "title": "Nordic Tattoo Style",
+ "docTitle": "Nordic Tattoo Style – Find Your Inspiration",
+ "hero": {
+  "title": "Nordic Tattoo Style",
+  "s": {
+   "backgroundColor": "rgb(103, 83, 233)",
+   "backgroundImage": "/wp-content/uploads/2025/02/Dark-Art-Photography.jpg",
+   "backgroundSize": "cover",
+   "backgroundPosition": "67% 31%",
+   "paddingTop": "100px",
+   "paddingLeft": "20px",
+   "paddingRight": "20px",
+   "color": "rgb(255, 255, 255)",
+   "overlay": "rgb(0, 0, 0)/0.6"
+  },
+  "ts": {
+   "color": "rgb(255, 255, 255)",
+   "fontFamily": "Yeseva One",
+   "fontSize": "60.8px",
+   "fontWeight": "400",
+   "lineHeight": "76.608px"
+  },
+  "h": 327
+ },
+ "blocks": [
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 100,
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "p",
+         "html": "Nordic tattoos are steeped in ancient power, mythology, and ancestral pride. Inspired by the rich cultural heritage of the Norse and Viking peoples, this style brings to life the symbols, gods, runes, and legends of Scandinavia. It is a tattoo style that feels both primal and spiritual — a direct connection to the old ways, carved into the skin with purpose and strength.<br>This style draws heavily from Viking art, rune stones, longship carvings, ancient weapons, and mythological stories passed down through the sagas. It is defined by bold linework, interwoven patterns, and iconic symbolism that speaks of battle, nature, honor, and the divine.",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/06/Nordic-2.png",
+         "w": 432,
+         "h": 432,
+         "alt": "",
+         "dw": 432,
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br><br>Common imagery includes Odin, Thor, ravens, wolves, axes, runes, valknuts, Yggdrasil (the World Tree), and the Helm of Awe. Many designs include bind runes or personalized sigils created using the Elder Futhark alphabet — each rune holding power, meaning, and intention. Every piece tells a story, whether it’s protection in battle, connection to the gods, or a symbol of one’s lineage.<br>Visually, Nordic tattoos can range from minimal blackwork to highly detailed illustrative pieces. Some designs mimic the style of ancient wood carvings or stone reliefs, with sharp edges and angular forms. Others blend Norse motifs with modern shading and composition, creating powerful, large-scale designs that feel like living armor.<br><br>Color is rarely used in this style. Most Nordic tattoos are done in black and gray, reinforcing their connection to stone, metal, and earth. The contrast helps the runes and patterns stand out, creating an enduring and timeless effect. The use of negative space is often central to the design, allowing the tattoo to breathe while still appearing bold and structured.<br>This style lends itself well to symmetrical compositions and flowing forms that wrap naturally around the body. Sleeves, chest pieces, back panels, and shins are popular placements, allowing for intricate pattern work and layered storytelling across the body.",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/06/Nordic-3.png",
+         "w": 432,
+         "h": 432,
+         "alt": "",
+         "dw": 432,
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br><br>Nordic tattoos appeal to those who feel a connection to Norse heritage, spirituality, or mythology. They are chosen by people who value strength, wisdom, fate, and tradition — and who see their tattoos not just as art, but as a statement of values and identity.<br><br>A Nordic tattoo is more than a design. It is a symbol of ancestry, a mark of respect to the old gods, and a piece of sacred history etched into the skin.",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "unknown": []
+}

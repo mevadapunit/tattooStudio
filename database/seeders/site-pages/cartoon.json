@@ -1,0 +1,340 @@
+{
+ "path": "/cartoon",
+ "title": "Cartoon",
+ "docTitle": "Cartoon – Find Your Inspiration",
+ "hero": {
+  "title": "Cartoon",
+  "s": {
+   "backgroundColor": "rgb(103, 83, 233)",
+   "backgroundImage": "/wp-content/uploads/2025/02/Dark-Art-Photography.jpg",
+   "backgroundSize": "cover",
+   "backgroundPosition": "67% 31%",
+   "paddingTop": "100px",
+   "paddingLeft": "20px",
+   "paddingRight": "20px",
+   "color": "rgb(255, 255, 255)",
+   "overlay": "rgb(0, 0, 0)/0.6"
+  },
+  "ts": {
+   "color": "rgb(255, 255, 255)",
+   "fontFamily": "Yeseva One",
+   "fontSize": "60.8px",
+   "fontWeight": "400",
+   "lineHeight": "76.608px"
+  },
+  "h": 327
+ },
+ "blocks": [
+  {
+   "t": "p",
+   "html": "The “Cartoon” tattoo style is a vibrant and dynamic genre of body art that draws inspiration from animated characters, comic books, and the exaggerated, whimsical qualities of cartoons. It is a subcategory of illustrative tattooing, characterized by bold outlines, exaggerated proportions, bright colors, and playful imagery. The style has evolved to include a wide range of influences, from vintage comic strips to modern animated series, and has garnered a loyal following among tattoo enthusiasts and pop culture fans alike.",
+   "m": [
+    0,
+    16
+   ]
+  },
+  {
+   "t": "hr",
+   "color": "rgb(128, 128, 128)",
+   "thick": 2,
+   "widthPct": 100,
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "img",
+   "src": "/wp-content/uploads/2025/01/styles_Cartoons1-1024x1024.png",
+   "w": 1024,
+   "h": 1024,
+   "alt": "",
+   "dw": 840,
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "h",
+   "l": 3,
+   "html": "<strong>Origins of Cartoon Tattoos</strong>",
+   "s": {
+    "color": "rgb(13, 13, 13)",
+    "fontFamily": "Yeseva One",
+    "fontSize": "28.8px",
+    "fontWeight": "400",
+    "lineHeight": "36px"
+   },
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "The roots of cartoon tattoos can be traced back to the early 20th century, paralleling the rise of animation and comic books as cultural phenomena. As tattooing grew in popularity in Western culture, artists began incorporating familiar characters from comics and animation into their designs. The fascination with cartoon imagery provided a natural extension of tattoo art’s ability to express personality, humor, and nostalgia.",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "h",
+   "l": 4,
+   "html": "<strong>Early Influences</strong>",
+   "s": {
+    "color": "rgb(13, 13, 13)",
+    "fontFamily": "Yeseva One",
+    "fontSize": "22.4px",
+    "fontWeight": "400",
+    "lineHeight": "31.36px"
+   },
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "list",
+   "html": "<ul><li><strong>Golden Age of Animation (1920s-1940s):</strong> The era of Walt Disney, Warner Bros., and Fleischer Studios brought iconic characters like Mickey Mouse, Betty Boop, and Bugs Bunny into the public consciousness. These characters often made their way into tattoos, especially among sailors and soldiers who wanted lighthearted reminders of home.</li><li><strong>Comic Strips and Books:</strong> Characters from comic strips like <em>Popeye</em> or superhero comics like Superman and Batman were also popular choices, reflecting the broader influence of mass media.</li></ul>",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "h",
+   "l": 4,
+   "html": "<strong>Mid-20th Century: Pop Art and Tattooing</strong>",
+   "s": {
+    "color": "rgb(13, 13, 13)",
+    "fontFamily": "Yeseva One",
+    "fontSize": "22.4px",
+    "fontWeight": "400",
+    "lineHeight": "31.36px"
+   },
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "In the 1960s and 1970s, pop art movements led by figures like Roy Lichtenstein and Andy Warhol elevated cartoon-like imagery into the realm of fine art. This period saw a growing appreciation for the aesthetic value of bold outlines and flat, vivid colors, further solidifying cartoons as a legitimate subject for tattooing. Tattoo artists started to blend traditional tattoo techniques with pop art elements, paving the way for cartoon-style tattoos to become more intricate and varied.",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "hr",
+   "color": "rgb(128, 128, 128)",
+   "thick": 2,
+   "widthPct": 100,
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "img",
+   "src": "/wp-content/uploads/2025/01/styles_Cartoons2-1024x1024.png",
+   "w": 1024,
+   "h": 1024,
+   "alt": "",
+   "dw": 840,
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "h",
+   "l": 3,
+   "html": "<strong>Evolution and Defining Characteristics</strong>",
+   "s": {
+    "color": "rgb(13, 13, 13)",
+    "fontFamily": "Yeseva One",
+    "fontSize": "28.8px",
+    "fontWeight": "400",
+    "lineHeight": "36px"
+   },
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "As tattoo technology and artistic skill advanced, so did the sophistication of cartoon-style tattoos. While early designs were often simple due to technical limitations, modern cartoon tattoos showcase incredible detail, shading, and creative reinterpretations.",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "h",
+   "l": 4,
+   "html": "<strong>Key Characteristics:</strong>",
+   "s": {
+    "color": "rgb(13, 13, 13)",
+    "fontFamily": "Yeseva One",
+    "fontSize": "22.4px",
+    "fontWeight": "400",
+    "lineHeight": "31.36px"
+   },
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "list",
+   "html": "<ol><li><strong>Bold Lines:</strong> Inspired by comic and animation outlines, cartoon tattoos rely heavily on thick, clean lines for definition and emphasis.</li><li><strong>Bright Colors:</strong> Vibrant palettes are central to the style, often mimicking the high-saturation hues seen in animated media.</li><li><strong>Exaggeration:</strong> Proportions are often distorted for comedic or dramatic effect, such as oversized heads, expressive faces, or exaggerated gestures.</li><li><strong>Whimsy and Humor:</strong> These tattoos often convey humor, playfulness, or nostalgia, reflecting the carefree nature of cartoons.</li><li><strong>Adaptability:</strong> Artists frequently reinterpret classic characters, blending their personal style with the original designs or combining cartoon aesthetics with other tattoo genres, such as neo-traditional or realism.</li></ol>",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "hr",
+   "color": "rgb(128, 128, 128)",
+   "thick": 2,
+   "widthPct": 100,
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "h",
+   "l": 3,
+   "html": "<strong>Contemporary Trends</strong>",
+   "s": {
+    "color": "rgb(13, 13, 13)",
+    "fontFamily": "Yeseva One",
+    "fontSize": "28.8px",
+    "fontWeight": "400",
+    "lineHeight": "36px"
+   },
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "Modern cartoon tattoos have expanded far beyond replicating existing animated characters. Contemporary tattoo artists push the boundaries by incorporating:",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "list",
+   "html": "<ul><li><strong>Custom Characters:</strong> Many clients request original cartoon-style characters, blending personal stories with the exaggerated, whimsical aesthetic.</li><li><strong>Crossovers:</strong> Combining cartoon styles with other genres, such as horror, surrealism, or even biomechanical tattoos, to create unique and innovative designs.</li><li><strong>Homages to Pop Culture:</strong> The resurgence of retro cartoons and anime has led to a spike in tattoos inspired by 1980s and 1990s nostalgia, including shows like <em>The Simpsons</em>, <em>Looney Tunes</em>, and <em>Dragon Ball Z</em>.</li></ul>",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "hr",
+   "color": "rgb(128, 128, 128)",
+   "thick": 2,
+   "widthPct": 100,
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "img",
+   "src": "/wp-content/uploads/2025/01/styles_Cartoons3-1024x1024.png",
+   "w": 1024,
+   "h": 1024,
+   "alt": "",
+   "dw": 840,
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "h",
+   "l": 3,
+   "html": "<strong>Famous Artists and Influence</strong>",
+   "s": {
+    "color": "rgb(13, 13, 13)",
+    "fontFamily": "Yeseva One",
+    "fontSize": "28.8px",
+    "fontWeight": "400",
+    "lineHeight": "36px"
+   },
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "Several tattoo artists have gained recognition for their mastery of the cartoon tattoo style:",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "list",
+   "html": "<ul><li><strong>Tim Hendricks:</strong> Known for blending traditional tattoo techniques with cartoon-inspired imagery.</li><li><strong>Jesse Smith:</strong> Renowned for his surreal and whimsical cartoon tattoos that often include fantastical creatures.</li><li><strong>Kelly Doty:</strong> Celebrated for her unique take on pop culture characters and her fusion of spooky and cartoonish styles.</li></ul>",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "hr",
+   "color": "rgb(128, 128, 128)",
+   "thick": 2,
+   "widthPct": 100,
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "h",
+   "l": 3,
+   "html": "<strong>Cultural Impact</strong>",
+   "s": {
+    "color": "rgb(13, 13, 13)",
+    "fontFamily": "Yeseva One",
+    "fontSize": "28.8px",
+    "fontWeight": "400",
+    "lineHeight": "36px"
+   },
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "Cartoon tattoos are more than just decorative; they serve as a powerful form of self-expression, nostalgia, and fandom. Whether paying homage to beloved childhood characters or showcasing original creations, these tattoos embody the universal appeal of animated art. They also reflect the broader cultural trend of blending “low art” forms like cartoons with the traditionally “high art” medium of tattooing, demonstrating how tattoos continue to evolve as both a personal and cultural art form.",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "As animation and comics remain central to pop culture, the cartoon tattoo style is likely to remain a vibrant and evolving genre for years to come.",
+   "m": [
+    16,
+    16
+   ]
+  }
+ ],
+ "unknown": []
+}

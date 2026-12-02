@@ -1,0 +1,194 @@
+{
+ "path": "/old-school",
+ "title": "Old School",
+ "docTitle": "Old School – Find Your Inspiration",
+ "hero": {
+  "title": "Old School",
+  "s": {
+   "backgroundColor": "rgb(103, 83, 233)",
+   "backgroundImage": "/wp-content/uploads/2025/02/Dark-Art-Photography.jpg",
+   "backgroundSize": "cover",
+   "backgroundPosition": "67% 31%",
+   "paddingTop": "100px",
+   "paddingLeft": "20px",
+   "paddingRight": "20px",
+   "color": "rgb(255, 255, 255)",
+   "overlay": "rgb(0, 0, 0)/0.6"
+  },
+  "ts": {
+   "color": "rgb(255, 255, 255)",
+   "fontFamily": "Yeseva One",
+   "fontSize": "60.8px",
+   "fontWeight": "400",
+   "lineHeight": "76.608px"
+  },
+  "h": 327
+ },
+ "blocks": [
+  {
+   "t": "p",
+   "html": "Old School, also known as Traditional, is one of the most enduring and recognizable tattoo styles. Its roots trace back to the early 20th century, particularly in the United States, and it has remained a dominant force in the tattoo industry.",
+   "m": [
+    0,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "Origins: Early Roots of Tattooing",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "Tattooing has a long history, with evidence of body art dating back to ancient cultures around the world, such as the Egyptians, Greeks, and Polynesians. However, the Old School style, as it is understood today, developed in the West, particularly among sailors, soldiers, and other working-class communities. These tattoos were often simple, bold, and symbolic, used as a form of personal expression, luck charms, or rites of passage.",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "img",
+   "src": "/wp-content/uploads/2025/01/styles_OldSchool1.png",
+   "w": 750,
+   "h": 750,
+   "alt": "",
+   "dw": 750,
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "The <strong>late 19th century</strong> saw the emergence of Western-style tattooing. This was when tattoos first began to transition from cultural practices to popular adornments among American sailors. It was also during this time that <strong>Samuel O’Reilly</strong>, a tattoo artist in New York, patented the first electric tattoo machine in <strong>1891</strong>, which revolutionized the tattooing process, making tattoos more accessible and faster to create.",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "Key Elements of the Old School Style<br>The <strong>Old School tattoo</strong> style is characterized by its bold, black outlines, a limited but vivid color palette (often primary colors), and a focus on iconic, easily recognizable imagery. Traditional tattoos typically feature stylized images of anchors, swallows, roses, skulls, eagles, daggers, and hearts, often imbued with meaning connected to love, loss, and loyalty.",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "list",
+   "html": "<ul><li><strong>Bold Outlines</strong>: One of the defining features of Old School tattoos is their use of thick, black lines. This technique ensures that tattoos remain clear and legible over time, even as the ink fades.</li><li><strong>Limited Color Palette</strong>: The color palette is typically simple, with an emphasis on primary colors like red, green, yellow, and blue. Shading is often minimal, with colors used to highlight important elements and add depth without complicating the design.</li><li><strong>Iconic Imagery</strong>: Old School tattoos often feature designs that carry personal or symbolic meaning. Common themes include nautical imagery (such as anchors, ships, and swallows), Americana, and symbolic representations of life and death (such as skulls and hearts).</li></ul>",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "img",
+   "src": "/wp-content/uploads/2025/01/styles_OldSchool2.png",
+   "w": 750,
+   "h": 750,
+   "alt": "",
+   "dw": 750,
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "<strong>The Rise of Old School Tattooing (1920s–1950s)</strong><br>The Old School tattoo style truly flourished during the <strong>1920s to 1950s</strong>, largely thanks to the efforts of <strong>Norman “Sailor Jerry” Collins</strong>, a tattoo artist who is considered one of the most influential figures in the development of American Traditional tattooing. Collins was based in Honolulu, Hawaii, and became known for his bold, colorful designs and refined techniques. His tattoos, which often featured nautical themes, roses, and pin-up girls, set the standard for the style.",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "Collins also helped standardize the tools and techniques used by tattoo artists, pushing for the use of sterilized needles and ink that was safer for the skin. His work was widely popular among sailors, military men, and the working class, as tattoos were often seen as a rite of passage, a symbol of toughness, and a marker of identity.",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "During this era, tattoos were deeply embedded in the military culture. Many servicemen, particularly those in the Navy, used tattoos to symbolize their experiences and affiliations. Common motifs included anchors (symbolizing hope and stability), eagles (patriotism), and skulls (representing death or survival).",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "img",
+   "src": "/wp-content/uploads/2025/01/styles_OldSchool3.png",
+   "w": 750,
+   "h": 750,
+   "alt": "",
+   "dw": 750,
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "<strong>Cultural Influence and Symbols</strong><br>Many symbols that define the Old School style come from the social, cultural, and military contexts in which tattoos were popular. For example:",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "list",
+   "html": "<ul><li><strong>Swallows</strong>: Swallows are iconic Old School tattoos, often seen on sailors. They symbolize a safe return home, with the belief that if a sailor got a swallow tattoo, they would always find their way back to shore.</li><li><strong>Anchors</strong>: Representing stability and a sailor’s life at sea, anchors were one of the most popular Old School motifs.</li><li><strong>Hearts and Daggers</strong>: These tattoos often symbolize love and sacrifice. The heart with a dagger through it is a representation of a broken heart or love lost, a theme that resonates with many individuals.</li><li><strong>Skulls</strong>: A common image in Old School tattoos, skulls are often associated with death, danger, and rebellion.</li></ul>",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "<strong>Decline and Revival</strong><br>By the <strong>1960s and 1970s</strong>, tattooing began to face a decline in mainstream popularity due to shifting social norms and the rise of new tattoo styles. The advent of more detailed, fine-line tattoos and the influence of pop culture led to a diversification of tattoo techniques. The Old School style, with its bold, simple designs, started to be viewed as outdated by some in the tattoo community.",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "However, by the <strong>1990s</strong>, the Old School tattoo style experienced a resurgence. The rise of tattoo culture in mainstream fashion, as well as the popularity of tattooed celebrities and the growing acceptance of body art in general, helped bring the Old School aesthetic back into the limelight. Artists began to adapt the classic style to suit contemporary tastes, and a new generation of tattoo enthusiasts rediscovered its timeless appeal.",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "<strong>Modern Influence</strong><br>Today, the Old School style remains a cornerstone of tattoo art. It is often viewed as both a tribute to the history of tattooing and a timeless aesthetic that continues to appeal to both seasoned tattoo collectors and newcomers. Modern artists often mix Old School elements with other styles, creating hybrid designs that maintain the bold outlines and primary colors of the original style while incorporating new ideas.",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "The influence of Old School tattooing can be seen in a variety of contemporary trends, such as the resurgence of interest in classic Americana, pin-up art, and retro-style graphics. It is also recognized as an art form that emphasizes craftsmanship and tradition, which has led to its ongoing popularity in tattoo culture.",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "<strong>Conclusion</strong><br>The Old School tattoo style is a testament to the rich history of tattooing, blending cultural traditions with artistic expression. From its roots in the sailor culture of the early 20th century to its resurgence in the modern tattoo scene, Old School tattoos continue to embody the timeless values of boldness, loyalty, and personal meaning. With its distinct aesthetic and enduring popularity, Old School tattoos remain an iconic part of the tattoo world.",
+   "m": [
+    16,
+    0
+   ]
+  }
+ ],
+ "unknown": []
+}

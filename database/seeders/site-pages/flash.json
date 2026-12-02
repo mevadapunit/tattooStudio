@@ -1,0 +1,298 @@
+{
+ "path": "/flash",
+ "title": "Flash",
+ "docTitle": "Flash – Find Your Inspiration",
+ "hero": {
+  "title": "Flash",
+  "s": {
+   "backgroundColor": "rgb(103, 83, 233)",
+   "backgroundImage": "/wp-content/uploads/2025/02/Dark-Art-Photography.jpg",
+   "backgroundSize": "cover",
+   "backgroundPosition": "67% 31%",
+   "paddingTop": "100px",
+   "paddingLeft": "20px",
+   "paddingRight": "20px",
+   "color": "rgb(255, 255, 255)",
+   "overlay": "rgb(0, 0, 0)/0.6"
+  },
+  "ts": {
+   "color": "rgb(255, 255, 255)",
+   "fontFamily": "Yeseva One",
+   "fontSize": "60.8px",
+   "fontWeight": "400",
+   "lineHeight": "76.608px"
+  },
+  "h": 327
+ },
+ "blocks": [
+  {
+   "t": "h",
+   "l": 3,
+   "html": "Background and History of the Tattoo Style “Flash”",
+   "s": {
+    "color": "rgb(13, 13, 13)",
+    "fontFamily": "Yeseva One",
+    "fontSize": "28.8px",
+    "fontWeight": "400",
+    "lineHeight": "36px"
+   },
+   "m": [
+    0,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "<strong>Flash tattoos</strong> refer to pre-designed tattoo artworks displayed in tattoo shops, often on large sheets or boards, for customers to choose from. The style, which can be specific or generic, has a unique history tied to the evolution of tattoo culture, particularly in Western societies. The term “flash” came about because of the rapid process of these designs being made available and quickly applied to clients.",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "img",
+   "src": "/wp-content/uploads/2025/01/styles_Flash1.png",
+   "w": 750,
+   "h": 750,
+   "alt": "",
+   "dw": 750,
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "h",
+   "l": 4,
+   "html": "Early Beginnings of Tattoo Art (Pre-20th Century)",
+   "s": {
+    "color": "rgb(13, 13, 13)",
+    "fontFamily": "Yeseva One",
+    "fontSize": "22.4px",
+    "fontWeight": "400",
+    "lineHeight": "31.36px"
+   },
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "Tattooing dates back thousands of years, with evidence found in ancient Egypt, Polynesia, and other parts of the world. Early tattoos were often deeply symbolic, associated with rites of passage, tribal identity, or spiritual beliefs. However, the concept of tattoo “flash” as we know it today didn’t emerge until the early 20th century, when tattooing started becoming more mainstream in Western culture.",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "h",
+   "l": 4,
+   "html": "The Birth of Flash Tattoo (1920s-1940s)",
+   "s": {
+    "color": "rgb(13, 13, 13)",
+    "fontFamily": "Yeseva One",
+    "fontSize": "22.4px",
+    "fontWeight": "400",
+    "lineHeight": "31.36px"
+   },
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "img",
+   "src": "/wp-content/uploads/2025/01/styles_Flash2.png",
+   "w": 750,
+   "h": 750,
+   "alt": "",
+   "dw": 750,
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "In the early 20th century, tattooing began to shift from a largely subcultural practice to a more widespread form of personal expression, especially in the United States. Tattoo artists like <strong>Norman “Sailor Jerry” Collins</strong> and <strong>Maud Wagner</strong> were instrumental in this change. Sailor Jerry, known for his traditional American style tattoos, was one of the first to popularize the idea of flash art.",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "Around the 1920s, tattoo shops began to use pre-drawn designs displayed on walls or large sheets for potential customers to choose from, making the process of getting a tattoo faster and more efficient. Sailor Jerry Collins, in particular, was a pioneer in creating these flash sheets, which featured bold, colorful, and symbolic designs like anchors, skulls, eagles, and roses. These designs became highly recognizable and synonymous with the classic American tattoo style.",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "The use of flash designs not only streamlined the tattoo process but also helped artists advertise their work. It allowed for more variety in design options and created a way for customers to visually understand the artist’s style before committing to a tattoo.",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "img",
+   "src": "/wp-content/uploads/2025/01/styles_Flash3.png",
+   "w": 750,
+   "h": 750,
+   "alt": "",
+   "dw": 750,
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "h",
+   "l": 4,
+   "html": "Flash as a Signature Style (1950s-1970s)",
+   "s": {
+    "color": "rgb(13, 13, 13)",
+    "fontFamily": "Yeseva One",
+    "fontSize": "22.4px",
+    "fontWeight": "400",
+    "lineHeight": "31.36px"
+   },
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "Flash tattoos continued to evolve through the mid-20th century, with tattoo shops increasingly using these designs as part of their business model. Artists began to develop their own distinct styles of flash, and each tattoo artist’s flash sheet became a signature of their work. Flash art was often displayed in tattoo parlors for walk-in customers, many of whom preferred to choose a quick design from a set of pre-drawn options.",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "During the 1950s and 1960s, flash became even more widespread with the rise of tattooed subcultures like sailors, bikers, and punks, who were drawn to the classic American tattoo style that flash encapsulated. The designs on flash sheets became associated with these countercultures, further cementing the link between tattoos and rebellion.",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "h",
+   "l": 4,
+   "html": "The Rise of Custom Tattoos and Flash’s Decline (1980s-1990s)",
+   "s": {
+    "color": "rgb(13, 13, 13)",
+    "fontFamily": "Yeseva One",
+    "fontSize": "22.4px",
+    "fontWeight": "400",
+    "lineHeight": "31.36px"
+   },
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "By the 1980s, the tattoo world began to experience a shift. Custom tattoos became more popular as clients sought one-of-a-kind designs that represented their individual stories or personal meanings. With this shift, the prominence of flash tattoos began to fade. Artists and customers increasingly moved away from pre-drawn, mass-produced designs in favor of unique, custom artwork.",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "However, flash did not completely disappear. Many artists still used flash for reference or for clients looking for a quick tattoo. Flash art also became a significant part of tattoo culture as a source of inspiration and an archival method for styles, ideas, and trends.",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "h",
+   "l": 4,
+   "html": "Flash Tattoos in the Modern Era (2000s-Present)",
+   "s": {
+    "color": "rgb(13, 13, 13)",
+    "fontFamily": "Yeseva One",
+    "fontSize": "22.4px",
+    "fontWeight": "400",
+    "lineHeight": "31.36px"
+   },
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "In the 21st century, tattoo flash has enjoyed a resurgence, particularly in the context of the growing tattoo community’s embrace of nostalgia and traditional styles. Today, many tattoo artists, particularly those focused on traditional American tattooing, still create flash designs that reflect classic elements—such as pin-up girls, skulls, roses, and eagles.",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "Tattoo conventions have also become a popular venue for flash tattoos, with many renowned artists offering limited-edition flash sheets at these events. The flash tattoo has become a way for tattoo artists to showcase their signature designs and for customers to purchase a piece of a tattoo artist’s personal art style.",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "<strong>Neo-traditional</strong> tattoo artists have also embraced flash art, adding modern twists on classic designs. Some tattooers even have personal “flash books” that customers can browse before their appointments, blending both custom and pre-designed styles.",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "h",
+   "l": 4,
+   "html": "Flash as Art and Culture",
+   "s": {
+    "color": "rgb(13, 13, 13)",
+    "fontFamily": "Yeseva One",
+    "fontSize": "22.4px",
+    "fontWeight": "400",
+    "lineHeight": "31.36px"
+   },
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "In addition to its use in shops, flash art has evolved into a distinct cultural art form. Tattoo flash sheets are now collected by enthusiasts, with vintage sheets from the early 20th century highly coveted. Flash tattoos are regarded not just as a quick option for clients but also as a showcase of an artist’s creativity, craftsmanship, and unique vision.",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "Artists like <strong>Ed Hardy</strong>, <strong>Don Ed Hardy</strong>, and <strong>Mike Malone</strong> contributed significantly to the rise of flash art’s cultural relevance, making it a defining part of American tattoo culture. Their influence helped ensure that flash art continued to be seen as an essential part of tattoo history, linking the present-day tattoo scene to its roots.",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "Today, tattoo flash remains a beloved and iconic part of tattoo culture, whether used for its historical value, as a quick solution for customers, or as an expression of an artist’s creativity.",
+   "m": [
+    16,
+    0
+   ]
+  }
+ ],
+ "unknown": []
+}

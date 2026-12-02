@@ -1,0 +1,901 @@
+{
+ "path": "/styles",
+ "title": "Styles",
+ "docTitle": "Styles – Find Your Inspiration",
+ "hero": {
+  "title": "Styles",
+  "s": {
+   "backgroundColor": "rgb(103, 83, 233)",
+   "backgroundImage": "/wp-content/uploads/2025/02/Dark-Art-Photography.jpg",
+   "backgroundSize": "cover",
+   "backgroundPosition": "67% 31%",
+   "paddingTop": "100px",
+   "paddingLeft": "20px",
+   "paddingRight": "20px",
+   "color": "rgb(255, 255, 255)",
+   "overlay": "rgb(0, 0, 0)/0.6"
+  },
+  "ts": {
+   "color": "rgb(255, 255, 255)",
+   "fontFamily": "Yeseva One",
+   "fontSize": "60.8px",
+   "fontWeight": "400",
+   "lineHeight": "76.608px"
+  },
+  "h": 327
+ },
+ "blocks": [
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "c": [
+      {
+       "t": "col",
+       "w": 93,
+       "pad": 0,
+       "align": "center",
+       "c": [
+        {
+         "t": "h",
+         "l": 2,
+         "html": "Click on Any of the 103 Tattoo Styles To Learn More",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontFamily": "Yeseva One",
+          "fontSize": "48px",
+          "fontWeight": "400",
+          "lineHeight": "54.864px"
+         },
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "gallery",
+   "search": true,
+   "template": "pfg-template-modern-cards",
+   "cols": 1,
+   "itemW": 840,
+   "items": [
+    {
+     "src": "/wp-content/uploads/2025/05/3D-3.png",
+     "w": 1366,
+     "h": 1366,
+     "alt": "3D",
+     "title": "3D",
+     "href": "/3d-tattoo-style"
+    },
+    {
+     "src": "/wp-content/uploads/2024/12/styles_Abstract2-1024x1024.png",
+     "w": 1366,
+     "h": 1366,
+     "alt": "Abstract",
+     "title": "Abstract",
+     "href": "/abstract"
+    },
+    {
+     "src": "/wp-content/uploads/2025/05/AfroAmerican-2.png",
+     "w": 1366,
+     "h": 1366,
+     "alt": "Afro American",
+     "title": "Afro American",
+     "href": "/afro-american-tattoo-style"
+    },
+    {
+     "src": "/wp-content/uploads/2025/01/styles_Ambigram1-1024x1024.png",
+     "w": 1366,
+     "h": 1366,
+     "alt": "Ambigram",
+     "title": "Ambigram",
+     "href": "/ambigram"
+    },
+    {
+     "src": "/wp-content/uploads/2025/05/Animal-1.png",
+     "w": 1366,
+     "h": 1366,
+     "alt": "Animal",
+     "title": "Animal",
+     "href": "/animal-tattoo-style"
+    },
+    {
+     "src": "/wp-content/uploads/2025/01/styles_Anime3-1024x1024.png",
+     "w": 1366,
+     "h": 1366,
+     "alt": "Anime",
+     "title": "Anime",
+     "href": "/anime"
+    },
+    {
+     "src": "/wp-content/uploads/2025/01/styles_Armband2-1024x1024.png",
+     "w": 1366,
+     "h": 1366,
+     "alt": "Armband",
+     "title": "Armband",
+     "href": "/Armband"
+    },
+    {
+     "src": "/wp-content/uploads/2025/06/ArtNouveau-2.png",
+     "w": 1366,
+     "h": 1366,
+     "alt": "Art Nouveau",
+     "title": "Art Nouveau",
+     "href": "/art-nouveau-tattoo-style"
+    },
+    {
+     "src": "/wp-content/uploads/2025/06/AvantGarde-1.png",
+     "w": 1366,
+     "h": 1366,
+     "alt": "Avant Garde",
+     "title": "Avant Garde",
+     "href": "/avant-garde-tattoo-style"
+    },
+    {
+     "src": "/wp-content/uploads/2025/01/styles_Baroque2-1024x1024.png",
+     "w": 1366,
+     "h": 1366,
+     "alt": "Baroque",
+     "title": "Baroque",
+     "href": "/Baroque"
+    },
+    {
+     "src": "/wp-content/uploads/2025/01/styles_Biomechanical2-1024x1024.png",
+     "w": 1366,
+     "h": 1366,
+     "alt": "Biomechanical",
+     "title": "Biomechanical",
+     "href": "/Biomechanical"
+    },
+    {
+     "src": "/wp-content/uploads/2025/01/styles_Bioorganic1-1024x1024.png",
+     "w": 1366,
+     "h": 1366,
+     "alt": "Bioorganic",
+     "title": "Bioorganic",
+     "href": "/Bio-organic"
+    },
+    {
+     "src": "/wp-content/uploads/2025/01/styles_Black-and-grey-realism.jpg",
+     "w": 1365,
+     "h": 1758,
+     "alt": "Black and grey",
+     "title": "Black and grey",
+     "href": "/black-grey"
+    },
+    {
+     "src": "/wp-content/uploads/2025/06/Blackout-1.png",
+     "w": 1366,
+     "h": 1366,
+     "alt": "Black Out",
+     "title": "Black Out",
+     "href": "/blackout"
+    },
+    {
+     "src": "/wp-content/uploads/2025/01/styles_Blackwork4-870x1024.jpg",
+     "w": 1366,
+     "h": 1607,
+     "alt": "Blackwork",
+     "title": "Blackwork",
+     "href": "/Blackwork"
+    },
+    {
+     "src": "/wp-content/uploads/2025/01/styles_Bodymods1-1024x1024.png",
+     "w": 1366,
+     "h": 1366,
+     "alt": "Bodymods",
+     "title": "Bodymods",
+     "href": "/Body-Mods"
+    },
+    {
+     "src": "/wp-content/uploads/2025/01/styles_BoldLettering1-1024x1024.png",
+     "w": 1366,
+     "h": 1366,
+     "alt": "BoldLettering",
+     "title": "BoldLettering",
+     "href": "/Bold-Lettering"
+    },
+    {
+     "src": "/wp-content/uploads/2025/01/styles_Botanical1-1024x1024.png",
+     "w": 1366,
+     "h": 1366,
+     "alt": "Botanical",
+     "title": "Botanical",
+     "href": "/Botanical"
+    },
+    {
+     "src": "/wp-content/uploads/2025/01/styles_Cartoons1-1024x1024.png",
+     "w": 1366,
+     "h": 1366,
+     "alt": "Cartoons",
+     "title": "Cartoons",
+     "href": "/Cartoon"
+    },
+    {
+     "src": "/wp-content/uploads/2025/01/styles_Celtic1.png",
+     "w": 1366,
+     "h": 1366,
+     "alt": "Celtic",
+     "title": "Celtic",
+     "href": "/Celtic"
+    },
+    {
+     "src": "/wp-content/uploads/2025/01/styles_Chicano2.png",
+     "w": 1366,
+     "h": 1366,
+     "alt": "Chicano",
+     "title": "Chicano",
+     "href": "/Chicano"
+    },
+    {
+     "src": "/wp-content/uploads/2025/01/styles_Chinese3.png",
+     "w": 1366,
+     "h": 1366,
+     "alt": "Chinese",
+     "title": "Chinese",
+     "href": "/Chinese"
+    },
+    {
+     "src": "/wp-content/uploads/2025/06/Chrome-2.png",
+     "w": 1366,
+     "h": 1366,
+     "alt": "Chrome",
+     "title": "Chrome",
+     "href": "/chrome-tattoo-style"
+    },
+    {
+     "src": "/wp-content/uploads/2025/01/styles_ClassicColor2.png",
+     "w": 1366,
+     "h": 1366,
+     "alt": "Classic Color",
+     "title": "Classic Color",
+     "href": "/Classic"
+    },
+    {
+     "src": "/wp-content/uploads/2025/06/Comic-3.png",
+     "w": 1366,
+     "h": 1366,
+     "alt": "Comic",
+     "title": "Comic",
+     "href": "/comic-tattoo-style"
+    },
+    {
+     "src": "/wp-content/uploads/2025/06/Contemporary-1.png",
+     "w": 1366,
+     "h": 1366,
+     "alt": "Contemporary",
+     "title": "Contemporary",
+     "href": "/contemporary-tattoo-style"
+    },
+    {
+     "src": "/wp-content/uploads/2025/06/Cosmetic4.png",
+     "w": 1366,
+     "h": 908,
+     "alt": "Cosmetic",
+     "title": "Cosmetic",
+     "href": "/cosmetic-tattoos"
+    },
+    {
+     "src": "/wp-content/uploads/2025/06/CosmicColorism-3.png",
+     "w": 1366,
+     "h": 1366,
+     "alt": "Cosmic Colorism",
+     "title": "Cosmic Colorism",
+     "href": "/cosmic-colorism-tattoo-style"
+    },
+    {
+     "src": "/wp-content/uploads/2025/06/Cubism-3.png",
+     "w": 1366,
+     "h": 1366,
+     "alt": "Cubism",
+     "title": "Cubism",
+     "href": "/cubism-tattoo-style"
+    },
+    {
+     "src": "/wp-content/uploads/2025/06/Cultural-2.png",
+     "w": 1366,
+     "h": 1366,
+     "alt": "Cultural",
+     "title": "Cultural",
+     "href": "/cultural-tattoo-style"
+    },
+    {
+     "src": "/wp-content/uploads/2025/06/Cybersigilism-3.png",
+     "w": 1366,
+     "h": 1366,
+     "alt": "Cybersigilism",
+     "title": "Cybersigilism",
+     "href": "/cybersigilism-tattoo-style"
+    },
+    {
+     "src": "/wp-content/uploads/2025/01/styles_Darkart2-1024x1024.png",
+     "w": 1366,
+     "h": 1366,
+     "alt": "Dark art",
+     "title": "Dark art",
+     "href": "/Dark-Art"
+    },
+    {
+     "src": "/wp-content/uploads/2025/01/styles_Dotwork2.png",
+     "w": 1366,
+     "h": 1366,
+     "alt": "Dotwork",
+     "title": "Dotwork",
+     "href": "/Dotwork"
+    },
+    {
+     "src": "/wp-content/uploads/2025/06/Engraving-3.png",
+     "w": 1366,
+     "h": 1366,
+     "alt": "Engraving",
+     "title": "Engraving",
+     "href": "/engraving-tattoo-style"
+    },
+    {
+     "src": "/wp-content/uploads/2025/01/styles_Expressionalism3.png",
+     "w": 1366,
+     "h": 1366,
+     "alt": "Expressionalism",
+     "title": "Expressionalism",
+     "href": "/Expressionism"
+    },
+    {
+     "src": "/wp-content/uploads/2025/01/styles_Fantasy2.png",
+     "w": 1366,
+     "h": 1366,
+     "alt": "Fantasy",
+     "title": "Fantasy",
+     "href": "/Fantasy"
+    },
+    {
+     "src": "/wp-content/uploads/2025/06/FemalePortrait-3.png",
+     "w": 1366,
+     "h": 1366,
+     "alt": "FemalePortrait",
+     "title": "FemalePortrait",
+     "href": "/female-portrait-tattoo-style"
+    },
+    {
+     "src": "/wp-content/uploads/2025/01/styles_Fineline1.png",
+     "w": 1366,
+     "h": 1366,
+     "alt": "Fineline",
+     "title": "Fineline",
+     "href": "/Fine-Line"
+    },
+    {
+     "src": "/wp-content/uploads/2025/01/styles_Flash2.png",
+     "w": 1366,
+     "h": 1366,
+     "alt": "Flash",
+     "title": "Flash",
+     "href": "/Flash"
+    },
+    {
+     "src": "/wp-content/uploads/2025/01/styles_Floral3.png",
+     "w": 1365,
+     "h": 1365,
+     "alt": "Floral",
+     "title": "Floral",
+     "href": "/Floral"
+    },
+    {
+     "src": "/wp-content/uploads/2025/06/FolkArt-3.png",
+     "w": 1366,
+     "h": 1366,
+     "alt": "Folk Art",
+     "title": "Folk Art",
+     "href": "/folk-art-tattoo-style"
+    },
+    {
+     "src": "/wp-content/uploads/2025/01/styles_Geometric2-1024x1024.png",
+     "w": 1366,
+     "h": 1366,
+     "alt": "Geometric",
+     "title": "Geometric",
+     "href": "/Geometric"
+    },
+    {
+     "src": "/wp-content/uploads/2025/06/Glitter-3.png",
+     "w": 1366,
+     "h": 1366,
+     "alt": "Glitter",
+     "title": "Glitter",
+     "href": "/glitter-tattoo-style"
+    },
+    {
+     "src": "/wp-content/uploads/2025/01/styles_Graffiti1.png",
+     "w": 1366,
+     "h": 1366,
+     "alt": "Graffiti",
+     "title": "Graffiti",
+     "href": "/Graffiti"
+    },
+    {
+     "src": "/wp-content/uploads/2025/01/styles_Handpoked2.png",
+     "w": 1366,
+     "h": 1366,
+     "alt": "Handpoked",
+     "title": "Handpoked",
+     "href": "/Handpoke"
+    },
+    {
+     "src": "/wp-content/uploads/2025/01/styles_Hoothoot2.png",
+     "w": 1366,
+     "h": 1366,
+     "alt": "Hoot Hoot",
+     "title": "Hoot Hoot",
+     "href": "/Hoot-Hoot"
+    },
+    {
+     "src": "/wp-content/uploads/2025/06/Horror-2.png",
+     "w": 1366,
+     "h": 1366,
+     "alt": "Horror",
+     "title": "Horror",
+     "href": "/horror-tattoo-style"
+    },
+    {
+     "src": "/wp-content/uploads/2025/06/HyperRealism-1.png",
+     "w": 1366,
+     "h": 1366,
+     "alt": "HyperRealism",
+     "title": "HyperRealism",
+     "href": "/hyperrealism-tattoo-style"
+    },
+    {
+     "src": "/wp-content/uploads/2025/01/styles_Ignorant2.png",
+     "w": 1366,
+     "h": 1366,
+     "alt": "Ignorant",
+     "title": "Ignorant",
+     "href": "/Ignorant"
+    },
+    {
+     "src": "/wp-content/uploads/2025/01/styles_Illusion2.png",
+     "w": 1366,
+     "h": 1366,
+     "alt": "Illusion",
+     "title": "Illusion",
+     "href": "/Illusion"
+    },
+    {
+     "src": "/wp-content/uploads/2025/01/styles_Illustrative1.png",
+     "w": 1366,
+     "h": 1366,
+     "alt": "Illustrative",
+     "title": "Illustrative",
+     "href": "/Illustrative"
+    },
+    {
+     "src": "/wp-content/uploads/2025/01/styles_Japanese2.png",
+     "w": 1366,
+     "h": 1366,
+     "alt": "Japanese",
+     "title": "Japanese",
+     "href": "/Japanese"
+    },
+    {
+     "src": "/wp-content/uploads/2025/01/styles_Japaneselettering2.png",
+     "w": 1366,
+     "h": 1366,
+     "alt": "Japanese Lettering",
+     "title": "Japanese Lettering",
+     "href": "/Japanese-lettering"
+    },
+    {
+     "src": "/wp-content/uploads/2025/06/Jewelry-3.png",
+     "w": 1366,
+     "h": 1366,
+     "alt": "Jewelry",
+     "title": "Jewelry",
+     "href": "/jewelry-tattoo-style"
+    },
+    {
+     "src": "/wp-content/uploads/2025/01/styles_Lettering1.png",
+     "w": 1366,
+     "h": 1366,
+     "alt": "Lettering",
+     "title": "Lettering",
+     "href": "/Lettering"
+    },
+    {
+     "src": "/wp-content/uploads/2025/01/styles_Linework1.png",
+     "w": 1366,
+     "h": 1366,
+     "alt": "Linework",
+     "title": "Linework",
+     "href": "/Linework"
+    },
+    {
+     "src": "/wp-content/uploads/2025/06/MagicRealism-1.png",
+     "w": 1365,
+     "h": 1378,
+     "alt": "MagicRealism",
+     "title": "MagicRealism",
+     "href": "/magic-realism-tattoo-style"
+    },
+    {
+     "src": "/wp-content/uploads/2025/01/styles_Manga1.png",
+     "w": 1366,
+     "h": 1366,
+     "alt": "Manga",
+     "title": "Manga",
+     "href": "/Manga"
+    },
+    {
+     "src": "/wp-content/uploads/2025/01/styles_Maroi3.png",
+     "w": 1366,
+     "h": 1366,
+     "alt": "Maroi",
+     "title": "Maroi",
+     "href": "/M%C4%81ori"
+    },
+    {
+     "src": "/wp-content/uploads/2025/01/styles_Marvel1.png",
+     "w": 1366,
+     "h": 1366,
+     "alt": "Marvel",
+     "title": "Marvel",
+     "href": "/Marvel"
+    },
+    {
+     "src": "/wp-content/uploads/2025/01/styles_Mashup1.png",
+     "w": 1366,
+     "h": 1366,
+     "alt": "Mashup",
+     "title": "Mashup",
+     "href": "/Mashup"
+    },
+    {
+     "src": "/wp-content/uploads/2025/01/styles_Memorial1.png",
+     "w": 1366,
+     "h": 1366,
+     "alt": "Memorial",
+     "title": "Memorial",
+     "href": "/Memorial"
+    },
+    {
+     "src": "/wp-content/uploads/2025/01/styles_MicroRealism2.png",
+     "w": 1366,
+     "h": 1366,
+     "alt": "Micro Realism",
+     "title": "Micro Realism",
+     "href": "/Micro-realism"
+    },
+    {
+     "src": "/wp-content/uploads/2025/06/MidwestGothic-3.png",
+     "w": 1366,
+     "h": 1366,
+     "alt": "Midwest Gothic",
+     "title": "Midwest Gothic",
+     "href": "/midwest-gothic-tattoo-style"
+    },
+    {
+     "src": "/wp-content/uploads/2025/01/styles_Minimalist2.png",
+     "w": 1366,
+     "h": 1366,
+     "alt": "Minimalist",
+     "title": "Minimalist",
+     "href": "/Minimalism"
+    },
+    {
+     "src": "/wp-content/uploads/2025/01/styles_NeoTraditional1.png",
+     "w": 1366,
+     "h": 1366,
+     "alt": "Neo Traditional",
+     "title": "Neo Traditional",
+     "href": "/Neo-Traditional"
+    },
+    {
+     "src": "/wp-content/uploads/2025/06/NeoJapanese-3.png",
+     "w": 1366,
+     "h": 1366,
+     "alt": "NeoJapanese",
+     "title": "NeoJapanese",
+     "href": "/neo-japanese-tattoo-style"
+    },
+    {
+     "src": "/wp-content/uploads/2025/06/NeoRomantic-1.png",
+     "w": 1366,
+     "h": 1366,
+     "alt": "NeoRomantic",
+     "title": "NeoRomantic",
+     "href": "/neo-romantic-tattoo-style"
+    },
+    {
+     "src": "/wp-content/uploads/2025/01/styles_NewSchool2.png",
+     "w": 1366,
+     "h": 1366,
+     "alt": "New School",
+     "title": "New School",
+     "href": "/New-School"
+    },
+    {
+     "src": "/wp-content/uploads/2025/06/Nordic-1.png",
+     "w": 1366,
+     "h": 1366,
+     "alt": "Nordic",
+     "title": "Nordic",
+     "href": "/nordic-tattoo-style"
+    },
+    {
+     "src": "/wp-content/uploads/2025/01/styles_OldSchool2.png",
+     "w": 1366,
+     "h": 1366,
+     "alt": "Old School",
+     "title": "Old School",
+     "href": "/Old-School"
+    },
+    {
+     "src": "/wp-content/uploads/2025/06/Oriental-1.png",
+     "w": 1366,
+     "h": 1388,
+     "alt": "Oriental",
+     "title": "Oriental",
+     "href": "/oriental-tattoo-style"
+    },
+    {
+     "src": "/wp-content/uploads/2025/01/styles_Ornamental2.png",
+     "w": 1366,
+     "h": 1366,
+     "alt": "Ornamental",
+     "title": "Ornamental",
+     "href": "/Ornamental"
+    },
+    {
+     "src": "/wp-content/uploads/2025/06/Paint-1.png",
+     "w": 1366,
+     "h": 1366,
+     "alt": "Paint",
+     "title": "Paint",
+     "href": "/paint-tattoo-style"
+    },
+    {
+     "src": "/wp-content/uploads/2025/01/styles_People2.png",
+     "w": 1366,
+     "h": 1366,
+     "alt": "People",
+     "title": "People",
+     "href": "/People"
+    },
+    {
+     "src": "/wp-content/uploads/2025/06/PhotoRealism-3.png",
+     "w": 1366,
+     "h": 1366,
+     "alt": "PhotoRealism",
+     "title": "PhotoRealism",
+     "href": "/photo-realism-tattoo-style"
+    },
+    {
+     "src": "/wp-content/uploads/2025/06/Pixel-1.png",
+     "w": 1365,
+     "h": 1375,
+     "alt": "Pixel",
+     "title": "Pixel",
+     "href": "/pixel-art-tattoo-style"
+    },
+    {
+     "src": "/wp-content/uploads/2025/01/styles_Polka1.png",
+     "w": 1366,
+     "h": 1366,
+     "alt": "Polka",
+     "title": "Polka",
+     "href": "/Polka-Dot"
+    },
+    {
+     "src": "/wp-content/uploads/2025/01/styles_Polynesian2.png",
+     "w": 1366,
+     "h": 1366,
+     "alt": "Polynesian",
+     "title": "Polynesian",
+     "href": "/Polynesian"
+    },
+    {
+     "src": "/wp-content/uploads/2025/06/PopArt-1.png",
+     "w": 1366,
+     "h": 1366,
+     "alt": "PopArt",
+     "title": "PopArt",
+     "href": "/pop-art-tattoo-style"
+    },
+    {
+     "src": "/wp-content/uploads/2025/01/styles_Portrait1.png",
+     "w": 1366,
+     "h": 1366,
+     "alt": "Portrait",
+     "title": "Portrait",
+     "href": "/Portraits"
+    },
+    {
+     "src": "/wp-content/uploads/2025/06/Psychedelic-3.png",
+     "w": 1366,
+     "h": 1366,
+     "alt": "Psychedelic",
+     "title": "Psychedelic",
+     "href": "/psychedelic-tattoo-style"
+    },
+    {
+     "src": "/wp-content/uploads/2025/01/styles_Quote1.png",
+     "w": 1366,
+     "h": 1366,
+     "alt": "Quote",
+     "title": "Quote",
+     "href": "/Quote"
+    },
+    {
+     "src": "/wp-content/uploads/2025/01/styles_Realism2.png",
+     "w": 1366,
+     "h": 1366,
+     "alt": "Realism",
+     "title": "Realism",
+     "href": "/Realism"
+    },
+    {
+     "src": "/wp-content/uploads/2025/01/styles_Realistic3.png",
+     "w": 1366,
+     "h": 1366,
+     "alt": "Realistic",
+     "title": "Realistic",
+     "href": "/Realistic"
+    },
+    {
+     "src": "/wp-content/uploads/2025/01/styles_RedInk1.png",
+     "w": 1366,
+     "h": 1366,
+     "alt": "RedInk",
+     "title": "RedInk",
+     "href": "/Red-ink"
+    },
+    {
+     "src": "/wp-content/uploads/2025/01/styles_Religious2.png",
+     "w": 1366,
+     "h": 1366,
+     "alt": "Religious",
+     "title": "Religious",
+     "href": "/Religious"
+    },
+    {
+     "src": "/wp-content/uploads/2025/06/Retro-1.png",
+     "w": 1366,
+     "h": 1366,
+     "alt": "Retro",
+     "title": "Retro",
+     "href": "/retro-tattoo-style"
+    },
+    {
+     "src": "/wp-content/uploads/2025/01/styles_Sacrification1.png",
+     "w": 1366,
+     "h": 1366,
+     "alt": "Sacrification",
+     "title": "Sacrification",
+     "href": "/Scarification"
+    },
+    {
+     "src": "/wp-content/uploads/2025/01/styles_Samoan2.png",
+     "w": 1366,
+     "h": 1366,
+     "alt": "Samoan",
+     "title": "Samoan",
+     "href": "/Samoan"
+    },
+    {
+     "src": "/wp-content/uploads/2025/01/styles_Script1.png",
+     "w": 1366,
+     "h": 1366,
+     "alt": "Script",
+     "title": "Script",
+     "href": "/Script"
+    },
+    {
+     "src": "/wp-content/uploads/2025/06/Sketch-3.png",
+     "w": 1366,
+     "h": 1366,
+     "alt": "Sketch",
+     "title": "Sketch",
+     "href": "/sketch-tattoo-style"
+    },
+    {
+     "src": "/wp-content/uploads/2025/01/styles_SmallLettering1.png",
+     "w": 1366,
+     "h": 1366,
+     "alt": "Small Lettering",
+     "title": "Small Lettering",
+     "href": "/Small-lettering"
+    },
+    {
+     "src": "/wp-content/uploads/2025/06/Stippling-3.png",
+     "w": 1366,
+     "h": 1366,
+     "alt": "Stippling",
+     "title": "Stippling",
+     "href": "/stippling-tattoo-style"
+    },
+    {
+     "src": "/wp-content/uploads/2025/01/styles_Stonework1.png",
+     "w": 1366,
+     "h": 1366,
+     "alt": "Stonework",
+     "title": "Stonework",
+     "href": "/Stonework"
+    },
+    {
+     "src": "/wp-content/uploads/2025/01/styles_Surrealism1.png",
+     "w": 1366,
+     "h": 1366,
+     "alt": "Surrealism",
+     "title": "Surrealism",
+     "href": "/Surrealism"
+    },
+    {
+     "src": "/wp-content/uploads/2025/06/Tabori-3.png",
+     "w": 1366,
+     "h": 1366,
+     "alt": "Tebori",
+     "title": "Tebori",
+     "href": "/tebori-tattoo-style"
+    },
+    {
+     "src": "/wp-content/uploads/2025/01/styles_Traditional1.png",
+     "w": 1366,
+     "h": 1366,
+     "alt": "Traditional",
+     "title": "Traditional",
+     "href": "/Traditional"
+    },
+    {
+     "src": "/wp-content/uploads/2025/01/styles_TrashPolka2.png",
+     "w": 1366,
+     "h": 1366,
+     "alt": "Trash Polka",
+     "title": "Trash Polka",
+     "href": "/Trash-Polka"
+    },
+    {
+     "src": "/wp-content/uploads/2025/01/styles_Tribal2.png",
+     "w": 1366,
+     "h": 1366,
+     "alt": "Tribal",
+     "title": "Tribal",
+     "href": "/Tribal"
+    },
+    {
+     "src": "/wp-content/uploads/2025/01/styles_UVLight1.png",
+     "w": 1366,
+     "h": 1366,
+     "alt": "UV Light",
+     "title": "UV Light",
+     "href": "/UV-Light"
+    },
+    {
+     "src": "/wp-content/uploads/2025/01/styles_Watercolor1.png",
+     "w": 1366,
+     "h": 1366,
+     "alt": "Watercolor",
+     "title": "Watercolor",
+     "href": "/Watercolor"
+    },
+    {
+     "src": "/wp-content/uploads/2025/01/styles_WhiteInk1.png",
+     "w": 1366,
+     "h": 1366,
+     "alt": "White Ink",
+     "title": "White Ink",
+     "href": "/White-ink"
+    }
+   ]
+  }
+ ],
+ "unknown": []
+}

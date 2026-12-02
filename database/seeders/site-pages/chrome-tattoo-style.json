@@ -1,0 +1,114 @@
+{
+ "path": "/chrome-tattoo-style",
+ "title": "Chrome Tattoo Style",
+ "docTitle": "Chrome Tattoo Style – Find Your Inspiration",
+ "hero": {
+  "title": "Chrome Tattoo Style",
+  "s": {
+   "backgroundColor": "rgb(103, 83, 233)",
+   "backgroundImage": "/wp-content/uploads/2025/02/Dark-Art-Photography.jpg",
+   "backgroundSize": "cover",
+   "backgroundPosition": "67% 31%",
+   "paddingTop": "100px",
+   "paddingLeft": "20px",
+   "paddingRight": "20px",
+   "color": "rgb(255, 255, 255)",
+   "overlay": "rgb(0, 0, 0)/0.6"
+  },
+  "ts": {
+   "color": "rgb(255, 255, 255)",
+   "fontFamily": "Yeseva One",
+   "fontSize": "60.8px",
+   "fontWeight": "400",
+   "lineHeight": "76.608px"
+  },
+  "h": 327
+ },
+ "blocks": [
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 100,
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "p",
+         "html": "Chrome tattoos are the ultimate blend of futuristic style and artistic precision. Known for their glossy, mirror-like effect, these tattoos mimic the reflective surfaces of polished metal, giving the illusion of liquid steel, molten silver, or shining chrome plating right on the skin. The result is bold, hyper-stylized, and visually magnetic.",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/06/Chrome-1.png",
+         "w": 432,
+         "h": 432,
+         "alt": "",
+         "dw": 432,
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br>This style captures the essence of high-shine materials through clever use of contrast, lighting, and gradient shading. Every curve, highlight, and reflection is meticulously planned to create the illusion of depth and reflection, almost like the surface of a freshly waxed car or a sculpted piece of metal under studio lighting.<br><br>Creating a chrome tattoo requires serious skill. It is not just about drawing metallic objects — it is about simulating light. Artists must understand how reflections bend and bounce across curved surfaces, how shadow and brightness interact, and how to exaggerate these elements in ink while still keeping the design believable.<br>These tattoos often feature lettering, symbols, robotic elements, futuristic shapes, and abstract forms. One of the most popular expressions of chrome style is metallic script or 3D lettering that appears carved from steel or dripping in mercury. Other designs include biomechanical parts, armor-like patterns, or surreal imagery that feels part industrial, part dreamscape.<br><br>Color in chrome tattoos is typically kept minimal. Most pieces are done in black and gray, using contrast to create a high-gloss look. However, some artists incorporate subtle tones of white, blue, or silver-gray to enhance the reflective illusion. The key is always in the shading — soft gradients, sharp highlights, and rich midtones that sell the effect of gleaming metal.<br>Placement varies, but chrome designs tend to work well on areas with space and curvature, such as the arms, chest, shoulders, or back. The natural movement of the body helps enhance the illusion of shifting light across the tattoo.",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/06/Chrome-3.png",
+         "w": 432,
+         "h": 432,
+         "alt": "",
+         "dw": 432,
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br><br>Chrome tattoos are perfect for clients who want something futuristic, luxurious, or commanding. They represent transformation, resilience, and the fusion of human and machine. Whether inspired by street culture, science fiction, cyberpunk themes, or pure aesthetic power, chrome tattoos offer a bold visual language unlike anything else in the tattoo world.<br><br>This style is about shine, strength, and sharp design. For those who want to turn their body into a piece of living, reflective art, chrome tattoos deliver a look that is as sleek as it is unforgettable.",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "unknown": []
+}

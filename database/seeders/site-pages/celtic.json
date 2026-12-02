@@ -1,0 +1,298 @@
+{
+ "path": "/celtic",
+ "title": "Celtic",
+ "docTitle": "Celtic – Find Your Inspiration",
+ "hero": {
+  "title": "Celtic",
+  "s": {
+   "backgroundColor": "rgb(103, 83, 233)",
+   "backgroundImage": "/wp-content/uploads/2025/02/Dark-Art-Photography.jpg",
+   "backgroundSize": "cover",
+   "backgroundPosition": "67% 31%",
+   "paddingTop": "100px",
+   "paddingLeft": "20px",
+   "paddingRight": "20px",
+   "color": "rgb(255, 255, 255)",
+   "overlay": "rgb(0, 0, 0)/0.6"
+  },
+  "ts": {
+   "color": "rgb(255, 255, 255)",
+   "fontFamily": "Yeseva One",
+   "fontSize": "60.8px",
+   "fontWeight": "400",
+   "lineHeight": "76.608px"
+  },
+  "h": 327
+ },
+ "blocks": [
+  {
+   "t": "p",
+   "html": "Celtic tattooing is a distinct style of body art rooted in the rich cultural and artistic traditions of the Celtic people, who thrived across regions of Europe, particularly in what is now Ireland, Scotland, Wales, and parts of mainland Europe. This style draws heavily on ancient Celtic art, mythology, and symbolism, which date back thousands of years.",
+   "m": [
+    0,
+    16
+   ]
+  },
+  {
+   "t": "img",
+   "src": "/wp-content/uploads/2025/01/styles_Celtic1.png",
+   "w": 750,
+   "h": 750,
+   "alt": "",
+   "dw": 750,
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "h",
+   "l": 3,
+   "html": "<strong>Historical Background</strong>",
+   "s": {
+    "color": "rgb(13, 13, 13)",
+    "fontFamily": "Yeseva One",
+    "fontSize": "28.8px",
+    "fontWeight": "400",
+    "lineHeight": "36px"
+   },
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "The Celts were a diverse group of tribal societies connected by similar language, culture, and artistic expression. They emerged around 1200 BCE and reached their height during the Iron Age (circa 600 BCE–400 CE). Celtic art is characterized by intricate patterns, interwoven designs, and symbolic imagery, much of which has been preserved in archaeological finds, manuscripts, and stone carvings.",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "h",
+   "l": 4,
+   "html": "<strong>Origins of Celtic Tattooing</strong>",
+   "s": {
+    "color": "rgb(13, 13, 13)",
+    "fontFamily": "Yeseva One",
+    "fontSize": "22.4px",
+    "fontWeight": "400",
+    "lineHeight": "31.36px"
+   },
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "While there is limited direct evidence of tattooing among the ancient Celts, body modification and art were central to their culture. Tattoos may have served as markers of identity, spiritual significance, or tribal affiliation. Historical accounts, such as those of Roman authors like Julius Caesar, describe the Celts as painting or marking their bodies with woad, a blue dye derived from the plant <em>Isatis tinctoria</em>. However, whether these markings were permanent tattoos or temporary decorations remains unclear.",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "The revival of Celtic tattooing in modern times reflects a re-imagining of these ancient practices, merging historical aesthetics with contemporary tattoo artistry.",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "img",
+   "src": "/wp-content/uploads/2025/01/styles_Celtic2.png",
+   "w": 750,
+   "h": 750,
+   "alt": "",
+   "dw": 750,
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "h",
+   "l": 3,
+   "html": "<strong>Key Features of Celtic Tattoo Art</strong>",
+   "s": {
+    "color": "rgb(13, 13, 13)",
+    "fontFamily": "Yeseva One",
+    "fontSize": "28.8px",
+    "fontWeight": "400",
+    "lineHeight": "36px"
+   },
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "Celtic tattoos are renowned for their complexity, symmetry, and symbolic depth. Common elements include:",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "list",
+   "html": "<ol><li><strong>Knotwork</strong></li></ol>",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "list",
+   "html": "<ul><li>Interwoven lines that form continuous loops, representing eternity, interconnectedness, and the cycle of life.</li><li>Often used to signify unity and the infinite nature of spiritual and earthly realms.</li></ul>",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "list",
+   "html": "<ol><li><strong>Spirals and Triskeles</strong></li></ol>",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "list",
+   "html": "<ul><li>Spiral designs, such as the triskele (three-armed spiral), symbolize movement, growth, and cycles of life, death, and rebirth.</li><li>These motifs are often linked to nature and cosmic energies.</li></ul>",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "list",
+   "html": "<ol><li><strong>Animals</strong></li></ol>",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "list",
+   "html": "<ul><li>Stylized depictions of animals like wolves, birds, stags, and dragons were believed to hold spiritual power or represent clan emblems.</li><li>Each animal often carries its own symbolic meaning, such as strength, wisdom, or transformation.</li></ul>",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "list",
+   "html": "<ol><li><strong>Crosses and Religious Motifs</strong></li></ol>",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "list",
+   "html": "<ul><li>The Celtic cross combines Christian and pagan elements, with the circle representing the sun or eternal life.</li><li>Christian influence began to shape Celtic art following the arrival of Christianity in Ireland around the 5th century CE.</li></ul>",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "list",
+   "html": "<ol><li><strong>Tree of Life</strong></li></ol>",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "list",
+   "html": "<ul><li>A central symbol in Celtic mythology, the tree represents the connection between the heavens, earth, and underworld, as well as renewal and resilience.</li></ul>",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "h",
+   "l": 3,
+   "html": "<strong>Modern Revival of Celtic Tattoos</strong>",
+   "s": {
+    "color": "rgb(13, 13, 13)",
+    "fontFamily": "Yeseva One",
+    "fontSize": "28.8px",
+    "fontWeight": "400",
+    "lineHeight": "36px"
+   },
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "The resurgence of interest in Celtic culture during the 19th and 20th centuries, fueled by nationalism and Romanticism, played a key role in popularizing Celtic-inspired tattoos. This interest grew as tattooing itself became more widely accepted in Western culture.",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "Modern Celtic tattoos often blend ancient motifs with contemporary tattooing techniques. Artists may reinterpret traditional designs to fit modern aesthetics, while maintaining their symbolic integrity. Today, Celtic tattoos are chosen not only for their visual appeal but also for their deep cultural and spiritual meanings.",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "img",
+   "src": "/wp-content/uploads/2025/01/styles_Celtic3.png",
+   "w": 750,
+   "h": 750,
+   "alt": "",
+   "dw": 750,
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "h",
+   "l": 3,
+   "html": "<strong>Cultural Significance</strong>",
+   "s": {
+    "color": "rgb(13, 13, 13)",
+    "fontFamily": "Yeseva One",
+    "fontSize": "28.8px",
+    "fontWeight": "400",
+    "lineHeight": "36px"
+   },
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "For those of Celtic descent, these tattoos can be a way of connecting with ancestral heritage and expressing pride in their cultural identity. Others are drawn to the universal themes of interconnectedness, spirituality, and resilience that Celtic art embodies.",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "While Celtic tattoos are widely admired, it is important to approach them with respect for their cultural origins. Informed appreciation of their historical and symbolic context helps honor the legacy of this timeless artistic tradition.",
+   "m": [
+    16,
+    0
+   ]
+  }
+ ],
+ "unknown": []
+}

@@ -1,0 +1,274 @@
+{
+ "path": "/blog",
+ "title": "CommunityForum",
+ "docTitle": "CommunityForum – Find Your Inspiration",
+ "hero": {
+  "title": "CommunityForum",
+  "s": {
+   "backgroundColor": "rgb(103, 83, 233)",
+   "backgroundImage": "/wp-content/uploads/2025/02/Dark-Art-Photography.jpg",
+   "backgroundSize": "cover",
+   "backgroundPosition": "67% 31%",
+   "paddingTop": "100px",
+   "paddingLeft": "20px",
+   "paddingRight": "20px",
+   "color": "rgb(255, 255, 255)",
+   "overlay": "rgb(0, 0, 0)/0.6"
+  },
+  "ts": {
+   "color": "rgb(255, 255, 255)",
+   "fontFamily": "Yeseva One",
+   "fontSize": "60.8px",
+   "fontWeight": "400",
+   "lineHeight": "76.608px"
+  },
+  "h": 327
+ },
+ "blocks": [
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 100,
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 80,
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "p",
+         "html": "Welcome to the TattooMe Discussion Forum — where artists and ink lovers come together to share ideas, ask questions, and talk everything tattoo. Whether you’re looking for inspiration, advice on your next piece, aftercare tips, or industry insights, this is your space to connect, learn, and be heard. Join the conversation, share your experiences, and become part of a growing community built around the art of tattooing.",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontSize": "19.2px",
+          "fontWeight": "400",
+          "lineHeight": "28.8px"
+         },
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "c": [
+      {
+       "t": "col",
+       "w": 100,
+       "pad": 0,
+       "align": "center",
+       "c": [
+        {
+         "t": "posts",
+         "items": []
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 60,
+       "v": "center",
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "left",
+       "c": [
+        {
+         "t": "h",
+         "l": 2,
+         "html": "Blog",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontFamily": "Yeseva One",
+          "fontSize": "48px",
+          "fontWeight": "800",
+          "lineHeight": "54.864px"
+         },
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "t": "col",
+       "w": 40,
+       "v": "center",
+       "s": {
+        "paddingTop": "30px",
+        "paddingBottom": "30px"
+       },
+       "pad": 15,
+       "align": "right",
+       "c": []
+      }
+     ]
+    },
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 60,
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 0,
+       "align": "center",
+       "c": [
+        {
+         "t": "posts",
+         "items": [
+          {
+           "title": "CommunityForum",
+           "href": "/blog",
+           "imgMissing": true,
+           "imgRatio": "4/3",
+           "imgBg": "rgb(204, 204, 204)",
+           "category": "No category",
+           "meta": [
+            "December 31, 2024"
+           ],
+           "w": 204,
+           "ts": {
+            "color": "rgb(13, 13, 13)",
+            "fontFamily": "Yeseva One",
+            "fontSize": "22.4px",
+            "fontWeight": "400",
+            "lineHeight": "31.36px"
+           }
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "t": "col",
+       "w": 40,
+       "s": {
+        "backgroundImage": "/wp-content/uploads/2026/04/blog-pro.jpg",
+        "backgroundSize": "cover",
+        "backgroundPosition": "50% 50%",
+        "borderRadius": "6px",
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 0,
+       "align": "center",
+       "c": [
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2026/04/DonSmall1.jpg",
+         "w": 994,
+         "h": 1491,
+         "alt": "",
+         "dw": 418,
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "unknown": []
+}

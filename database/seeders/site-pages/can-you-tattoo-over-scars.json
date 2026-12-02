@@ -1,0 +1,72 @@
+{
+ "path": "/can-you-tattoo-over-scars",
+ "title": "Can you tattoo over scars?",
+ "docTitle": "Can you tattoo over scars? – Find Your Inspiration",
+ "hero": {
+  "title": "Can you tattoo over scars?",
+  "s": {
+   "backgroundColor": "rgb(103, 83, 233)",
+   "backgroundImage": "/wp-content/uploads/2025/02/Dark-Art-Photography.jpg",
+   "backgroundSize": "cover",
+   "backgroundPosition": "67% 31%",
+   "paddingTop": "100px",
+   "paddingLeft": "20px",
+   "paddingRight": "20px",
+   "color": "rgb(255, 255, 255)",
+   "overlay": "rgb(0, 0, 0)/0.6"
+  },
+  "ts": {
+   "color": "rgb(255, 255, 255)",
+   "fontFamily": "Yeseva One",
+   "fontSize": "60.8px",
+   "fontWeight": "400",
+   "lineHeight": "76.608px"
+  },
+  "h": 327
+ },
+ "blocks": [
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 100,
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "p",
+         "html": "<strong>What You Need to Know Before Inking Over Scar Tissue</strong><br>Tattooing over scars is possible, and for many people, it can be a powerful way to reclaim their skin and turn a past experience into art. But scar tissue behaves differently than healthy skin, so the process requires more care and the right artist.<br>✅ <strong>Yes, you can tattoo over most types of scars<br></strong> Flat, fully healed scars are typically good candidates for tattooing. These include surgical scars, stretch marks, and faded injury scars that are at least 12 to 18 months old.<br>✅ <strong>Scar tattoos can be deeply meaningful<br></strong> For many people, getting a tattoo over a scar helps with emotional healing. It allows them to take control of their body image and turn something painful into a symbol of strength, beauty, or transformation.<br>✅ <strong>Experienced artists know how to work with texture<br></strong> Scar tissue holds ink differently and can be more unpredictable. A skilled artist will adjust their pressure and choose designs that flow with the scar’s shape to get better results and smooth healing.<br>❌ <strong>Don’t tattoo over fresh or raised scars<br></strong> Scars that are red, raised, keloid-prone, or still healing are not ready for tattooing. Tattooing over them can damage the skin further or lead to poor ink retention and irritation.<br>❌ <strong>Don’t expect perfect results on the first pass<br></strong> Scarred skin may heal differently, absorb ink unevenly, or need a touch-up once it settles. Be patient with the process, and don’t expect the same outcome as tattooing on smooth, healthy skin.<br>❌ <strong>Avoid artists without scar cover-up experience<br></strong> Not every tattoo artist is trained to work on scarred skin. Choose someone who has done similar work and understands how to design around scar patterns to get the cleanest, most lasting result.<br>Tattooing over scars can be a powerful transformation. With the right timing, the right design, and the right artist, it’s more than possible — it can be life-changing.",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "unknown": []
+}

@@ -1,0 +1,114 @@
+{
+ "path": "/comic-tattoo-style",
+ "title": "Comic Tattoo Style",
+ "docTitle": "Comic Tattoo Style – Find Your Inspiration",
+ "hero": {
+  "title": "Comic Tattoo Style",
+  "s": {
+   "backgroundColor": "rgb(103, 83, 233)",
+   "backgroundImage": "/wp-content/uploads/2025/02/Dark-Art-Photography.jpg",
+   "backgroundSize": "cover",
+   "backgroundPosition": "67% 31%",
+   "paddingTop": "100px",
+   "paddingLeft": "20px",
+   "paddingRight": "20px",
+   "color": "rgb(255, 255, 255)",
+   "overlay": "rgb(0, 0, 0)/0.6"
+  },
+  "ts": {
+   "color": "rgb(255, 255, 255)",
+   "fontFamily": "Yeseva One",
+   "fontSize": "60.8px",
+   "fontWeight": "400",
+   "lineHeight": "76.608px"
+  },
+  "h": 327
+ },
+ "blocks": [
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 100,
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "p",
+         "html": "Comic tattoos are bold, colorful, and packed with character. Inspired by comic books, graphic novels, and pop art, this style brings dramatic expression and storytelling directly onto the skin. With thick black outlines, saturated colors, and exaggerated motion, comic tattoos feel like frozen action scenes — full of life, drama, and punch.<br>This style pulls directly from the visual language of classic and modern comics. Think speech bubbles, halftone dots, motion lines, and over-the-top facial expressions. The goal is not realism. It is emotion, impact, and high energy. Every line, color block, and detail is designed to feel like it came straight off the page.",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/06/Comic-1.png",
+         "w": 432,
+         "h": 432,
+         "alt": "",
+         "dw": 432,
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br><br>Comic tattoos often feature beloved superheroes, villains, or original characters rendered in a graphic art style. Some designs replicate iconic comic book panels, while others remix classic tropes to create something entirely unique. From Batman to manga-inspired warriors, from vintage pulp art to futuristic cyberpunk scenes, the possibilities are endless.<br>Lettering is also a key part of the aesthetic. Words like “BAM,” “CRASH,” and “WOW” are often used to amplify the energy of the design. Some tattoos use narrative captions or quotes to give context, while others rely on explosive visuals alone to tell the story.<br><br>Color is crucial in comic tattoos. Bright reds, electric blues, deep yellows, and solid blacks are used to create striking contrast and keep the design visually loud. Halftone shading techniques — those small dots that give depth and texture — are commonly used to mimic the printing style of classic comics. Even when done in black and gray, the layout still aims for high-impact readability.<br>This style often works best on medium to large areas like forearms, thighs, chests, or calves, giving the design space to breathe and move. Whether a single dynamic character or a full narrative sleeve, comic tattoos benefit from strong composition and a clear visual flow.",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/06/Comic-2.png",
+         "w": 432,
+         "h": 432,
+         "alt": "",
+         "dw": 432,
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br><br>Comic style tattoos are perfect for fans of storytelling, nostalgia, pop culture, and expressive design. They blend humor, action, and art into something that feels both personal and playful. Whether you want to pay tribute to your favorite hero or design an entirely new one, this style gives you the tools to bring that world to life.<br><br>A comic tattoo is not just a picture. It is a scene. A voice. A moment frozen in time, drawn with heart and inked with energy.",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "unknown": []
+}

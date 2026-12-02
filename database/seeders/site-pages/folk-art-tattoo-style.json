@@ -1,0 +1,114 @@
+{
+ "path": "/folk-art-tattoo-style",
+ "title": "Folk Art Tattoo Style",
+ "docTitle": "Folk Art Tattoo Style – Find Your Inspiration",
+ "hero": {
+  "title": "Folk Art Tattoo Style",
+  "s": {
+   "backgroundColor": "rgb(103, 83, 233)",
+   "backgroundImage": "/wp-content/uploads/2025/02/Dark-Art-Photography.jpg",
+   "backgroundSize": "cover",
+   "backgroundPosition": "67% 31%",
+   "paddingTop": "100px",
+   "paddingLeft": "20px",
+   "paddingRight": "20px",
+   "color": "rgb(255, 255, 255)",
+   "overlay": "rgb(0, 0, 0)/0.6"
+  },
+  "ts": {
+   "color": "rgb(255, 255, 255)",
+   "fontFamily": "Yeseva One",
+   "fontSize": "60.8px",
+   "fontWeight": "400",
+   "lineHeight": "76.608px"
+  },
+  "h": 327
+ },
+ "blocks": [
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 100,
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "p",
+         "html": "Folk art tattoos are a celebration of culture, storytelling, and handmade beauty. This style draws inspiration from the traditional crafts, patterns, and symbols passed down through generations across communities around the world. It is colorful, sincere, and deeply connected to identity — a style that wears history and heart right on the skin.<br>Unlike academic or high-concept art styles, folk art is rooted in everyday life. It reflects the voices of the people — not the elite — and often features bold forms, simplified shapes, and symbolic imagery. In tattooing, this translates to designs that are charming, vibrant, and full of personality.",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/06/FolkArt-1.png",
+         "w": 432,
+         "h": 432,
+         "alt": "",
+         "dw": 432,
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br><br>Folk art tattoos take cues from textiles, embroidery, woodcut prints, pottery, and religious icons. Depending on the cultural source, they may include floral patterns, geometric shapes, animals, sacred hearts, sunbursts, or stylized human figures. Each element tells a story, and many designs are loaded with meaning related to family, land, love, protection, and community.<br>The style is known for its flat color fields, bold outlines, and balanced compositions. There is little shading or realism — instead, there is rhythm and repetition. The charm of folk art lies in its imperfections and the warmth it carries. These tattoos feel handmade, human, and emotionally honest.<br><br>Color plays a major role in folk art tattooing. Artists often use rich, primary tones or traditional regional palettes that echo cultural aesthetics — deep reds, earthy browns, cobalt blues, and golden yellows. The color choices are as symbolic as the shapes themselves, reflecting joy, growth, faith, and vitality.<br>Placement is flexible. Folk art designs can be stand-alone pieces, small motifs scattered across the body, or full compositions that wrap around limbs or stretch across the back or chest. Their modular nature allows for creative freedom, with each design adding to a growing personal tapestry.",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/06/FolkArt-2.png",
+         "w": 432,
+         "h": 432,
+         "alt": "",
+         "dw": 432,
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br><br>Folk art tattoos resonate with clients who want to honor their roots, celebrate heritage, or simply carry a sense of warmth and tradition with them. They are perfect for those who love meaningful simplicity, handcrafted charm, and timeless design.<br>This style invites both nostalgia and pride — whether you are honoring your ancestry or embracing the universal language of folk art from another culture, the message is always one of connection, story, and soul.<br><br>A folk art tattoo is more than an image. It is a piece of cultural memory made permanent. It honors where we come from and reminds us that beauty often lives in the simple, the honest, and the handmade.",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "unknown": []
+}

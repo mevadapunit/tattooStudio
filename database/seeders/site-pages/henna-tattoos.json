@@ -1,0 +1,135 @@
+{
+ "path": "/henna-tattoos",
+ "title": "Henna Tattoos",
+ "docTitle": "Henna Tattoos – Find Your Inspiration",
+ "hero": {
+  "title": "Henna Tattoos",
+  "s": {
+   "backgroundColor": "rgb(103, 83, 233)",
+   "backgroundImage": "/wp-content/uploads/2025/02/Dark-Art-Photography.jpg",
+   "backgroundSize": "cover",
+   "backgroundPosition": "67% 31%",
+   "paddingTop": "100px",
+   "paddingLeft": "20px",
+   "paddingRight": "20px",
+   "color": "rgb(255, 255, 255)",
+   "overlay": "rgb(0, 0, 0)/0.6"
+  },
+  "ts": {
+   "color": "rgb(255, 255, 255)",
+   "fontFamily": "Yeseva One",
+   "fontSize": "60.8px",
+   "fontWeight": "400",
+   "lineHeight": "76.608px"
+  },
+  "h": 327
+ },
+ "blocks": [
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 100,
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "p",
+         "html": "<strong>Background and History of Henna Tattoos</strong><br>Henna tattoos, also known as <strong>mehndi</strong>, are a form of body art that has been practiced for thousands of years across multiple cultures and regions. Unlike permanent tattoos, henna tattoos are <strong>temporary</strong>, created by applying a paste made from the powdered leaves of the <strong>henna plant</strong> (<em>Lawsonia inermis</em>), which stains the skin with a reddish-brown hue.",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/06/Henna2.png",
+         "w": 803,
+         "h": 800,
+         "alt": "",
+         "dw": 803,
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br><br><strong>Origins and Ancient Use</strong><br>The origins of henna can be traced back over <strong>5,000 years</strong>, with the earliest known uses found in <strong>ancient Egypt</strong>, where it was used to dye hair, nails, and even the fingers and toes of mummies as part of burial rituals. Some archaeological findings suggest henna was used in <strong>pre-dynastic Egypt (around 3200 BCE)</strong>.<br>Henna’s use spread throughout:<br><strong>North Africa</strong><br>The <strong>Middle East</strong><br><strong>South Asia</strong><br>Parts of <strong>Southeast Asia</strong><br>As trade routes expanded, so did the cultural practices involving henna.",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/06/Henna4.png",
+         "w": 565,
+         "h": 606,
+         "alt": "",
+         "dw": 565,
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br><br><strong>Cultural Significance and Symbolism</strong><br>Henna has played an important role in cultural ceremonies, especially in <strong>weddings, births, and religious festivals</strong>. It is often applied in intricate patterns on the hands, feet, or other parts of the body and is associated with <strong>blessing, luck, joy, and protection</strong>.<br>In <strong>Indian culture</strong>, henna is an essential part of wedding rituals. The bride’s hands and feet are adorned with elaborate designs, believed to bring good fortune and deepen love and affection in marriage.<br>In <strong>Moroccan and North African cultures</strong>, henna is used in both ceremonial and medicinal contexts. It is believed to ward off the “evil eye” and provide spiritual protection.<br>In <strong>Middle Eastern traditions</strong>, henna is also used for celebration, often during Eid or other festive occasions.<br><br><strong>Henna in Modern Times</strong><br>Today, henna tattoos have gained global popularity not just as a cultural tradition, but also as a form of <strong>body art and self-expression</strong>. Common in festivals, fashion events, and beach destinations, henna has become a popular alternative for people who want temporary, non-invasive tattoos.<br>Modern henna artists often blend <strong>traditional motifs</strong>—such as paisleys, mandalas, and floral patterns—with <strong>contemporary styles</strong>, adapting the art for broader appeal. Henna is also used in <strong>cosmetics</strong>, such as natural hair dye.<br>However, it’s important to distinguish <strong>natural henna</strong> from <strong>“black henna,”</strong> which may contain harmful chemicals like <strong>para-phenylenediamine (PPD)</strong>. Natural henna is reddish-brown and safe, while black henna can cause severe allergic reactions and is often discouraged by dermatologists.",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/06/Henna3.png",
+         "w": 793,
+         "h": 796,
+         "alt": "",
+         "dw": 793,
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br>Henna tattoos represent a beautiful intersection of <strong>art, culture, and tradition</strong>. From ancient rituals to modern body art, henna continues to captivate people around the world. Its temporary nature, intricate beauty, and deep cultural roots make it a unique and enduring form of expression.",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "unknown": []
+}

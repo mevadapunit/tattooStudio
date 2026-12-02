@@ -1,0 +1,114 @@
+{
+ "path": "/ornamental",
+ "title": "Ornamental",
+ "docTitle": "Ornamental – Find Your Inspiration",
+ "hero": {
+  "title": "Ornamental",
+  "s": {
+   "backgroundColor": "rgb(103, 83, 233)",
+   "backgroundImage": "/wp-content/uploads/2025/02/Dark-Art-Photography.jpg",
+   "backgroundSize": "cover",
+   "backgroundPosition": "67% 31%",
+   "paddingTop": "100px",
+   "paddingLeft": "20px",
+   "paddingRight": "20px",
+   "color": "rgb(255, 255, 255)",
+   "overlay": "rgb(0, 0, 0)/0.6"
+  },
+  "ts": {
+   "color": "rgb(255, 255, 255)",
+   "fontFamily": "Yeseva One",
+   "fontSize": "60.8px",
+   "fontWeight": "400",
+   "lineHeight": "76.608px"
+  },
+  "h": 327
+ },
+ "blocks": [
+  {
+   "t": "p",
+   "html": "Introduction: Discover the rich history and intricate details of Ornamental tattooing, one of the oldest and most captivating styles in the tattoo world. This guide explores various well-known styles within the Ornamental genre, shedding light on its origins and contemporary expressions.",
+   "m": [
+    0,
+    16
+   ]
+  },
+  {
+   "t": "img",
+   "src": "/wp-content/uploads/2025/01/styles_Ornamental1.png",
+   "w": 750,
+   "h": 750,
+   "alt": "",
+   "dw": 750,
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "Overview: Ornamental tattooing, with its roots in ancient tribal traditions, stands out for its distinctiveness compared to traditional Tribal tattoos or heavy Blackwork. These tattoos exude a sense of sophistication, featuring elaborate designs that are often perceived as more “feminine.” Key characteristics include a focus on geometry, symmetry, and the use of black shading or delicate pointillism. Mehndi, Decorative, and Pattern Work styles all fall under the Ornamental category.",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "Mehndi: Delve into the fascinating world of Mehndi-inspired ornamental tattoos. Originating from practices in Pakistan, India, Africa, and the Middle East, Mehndi designs, traditionally temporary, have found a permanent place in contemporary tattoo culture. Artists like Dino Vallely, Helen Hitori, and Savannah Colleen showcase exceptional Mehndi-style work, incorporating mandala motifs and nature-inspired patterns.",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "img",
+   "src": "/wp-content/uploads/2025/01/styles_Ornamental2.png",
+   "w": 750,
+   "h": 750,
+   "alt": "",
+   "dw": 750,
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "Decorative: Ornamental tattooing draws inspiration not only from Mehndi but also from folk art traditions. Decorative styles may resemble crafts like crochet, lace, or woodcarving. Croatian folk art, with its heavy line and dot work, serves as an unexpected muse for modern ornamental tattoos. Explore the delicate examples by artists like Blum in Paris or the more robust works by Haivarasly and Crass Adornment.",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "img",
+   "src": "/wp-content/uploads/2025/01/styles_Ornamental3.png",
+   "w": 750,
+   "h": 750,
+   "alt": "",
+   "dw": 750,
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "Pattern Work: Dive into the bold and geometric world of Pattern Work tattoos within the Ornamental genre. Contrasting with the more organic shapes of Decorative-Ornamental tattoos, Pattern Work emphasizes clean, repetitive shapes, often incorporating elements inspired by Mehndi. Artists such as Raimundo Ramirez in Brazil and Johno in Salem, MA showcase their mastery in creating visually striking pattern work designs.",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "Conclusion: As you contemplate getting an ornamental tattoo, this guide provides insights into the diverse styles within the genre. Appreciate the fusion of cultures and traditions as contemporary artists infuse their unique creativity into this ancient art form.",
+   "m": [
+    16,
+    0
+   ]
+  }
+ ],
+ "unknown": []
+}

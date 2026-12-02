@@ -1,0 +1,614 @@
+{
+ "path": "/health-inspection",
+ "title": "Health Inspection",
+ "docTitle": "Health Inspection – Find Your Inspiration",
+ "hero": {
+  "title": "Health Inspection",
+  "s": {
+   "backgroundColor": "rgb(103, 83, 233)",
+   "backgroundImage": "/wp-content/uploads/2025/02/Dark-Art-Photography.jpg",
+   "backgroundSize": "cover",
+   "backgroundPosition": "67% 31%",
+   "paddingTop": "100px",
+   "paddingLeft": "20px",
+   "paddingRight": "20px",
+   "color": "rgb(255, 255, 255)",
+   "overlay": "rgb(0, 0, 0)/0.6"
+  },
+  "ts": {
+   "color": "rgb(255, 255, 255)",
+   "fontFamily": "Yeseva One",
+   "fontSize": "60.8px",
+   "fontWeight": "400",
+   "lineHeight": "76.608px"
+  },
+  "h": 327
+ },
+ "blocks": [
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 100,
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 100,
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "p",
+         "html": "<br><strong>Tattoo Studio Cleanliness &amp; Compliance: How to Ace Health Inspections</strong><br>Running a tattoo studio isn’t just about ink and art—it’s also about health, hygiene, and keeping your business inspection-ready. Health departments regularly inspect tattoo shops to make sure they’re clean, safe, and compliant with local regulations. That means sanitation, sterilization, documentation, and training aren’t just best practices—they’re requirements.",
+         "s": {
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br>Here’s your complete guide to keeping your studio clean, compliant, and inspection-ready all year long.<br><br>🧼 Sanitation: The Foundation of a Safe Studio<br>Every session starts and ends with proper sanitation. A clean station protects both your clients and your staff.",
+         "s": {
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br><strong>Clean Work Areas</strong>",
+         "s": {
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br>Disinfect all surfaces—chairs, trays, lamps—before, during, and after each session using <strong>hospital-grade, EPA-approved disinfectants</strong>. Use fresh barriers on all equipment for every new client to prevent cross-contamination.",
+         "s": {
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br><strong>Handwashing &amp; Glove Use</strong>",
+         "s": {
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br>Proper hand hygiene is non-negotiable. Every studio should have dedicated handwashing stations equipped with:<br>✔ Hot and cold running water<br>✔ Liquid antibacterial soap<br>✔ Paper towel dispensers<br>✔ Hands-free trash bins",
+         "s": {
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br>Wash your hands for <strong>at least 20 seconds</strong> before gloving up and after removing gloves. Always change gloves between tasks.<br><br>♻️ <strong>Waste Management: Handle with Care</strong>",
+         "s": {
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br>Work with a licensed medical waste disposal service for regular pickups of sharps and bio-hazards. Keep disposal logs for at least <strong>three years</strong> and train your team to follow proper protocols using clearly labeled containers for different waste types.",
+         "s": {
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br><br>🔬 <strong>Sterilization: Tools, Records &amp; Routine</strong>",
+         "s": {
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br>Sterilizing equipment properly is essential to prevent infections and pass inspections.",
+         "s": {
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br><strong>Autoclave Operation</strong>",
+         "s": {
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br>Log each autoclave cycle, including:<br>✔ Load number<br>✔ Operator initials<br>✔ Spore test results",
+         "s": {
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br>Store sterilization records for at least <strong>three years</strong>.",
+         "s": {
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br><strong>Tool Storage</strong>",
+         "s": {
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br>After autoclaving, tools must be:<br>✔ Stored in sealed pouches with <strong>chemical indicators</strong><br>✔ Clearly labeled with sterilization and expiration dates<br>✔ Kept in <strong>clean, dry cabinets</strong>, monitored daily for temperature and humidity",
+         "s": {
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br><strong>Equipment Maintenance</strong>",
+         "s": {
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br>Regular maintenance keeps your sterilization gear safe and effective:",
+         "s": {
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br>✔ <strong>Daily:</strong> Clean chambers, check seals and water levels<br>✔ <strong>Weekly:</strong> Test safety valves, clean filters<br>✔ <strong>Monthly:</strong> Calibrate gauges and inspect gaskets<br>✔ <strong>Annually:</strong> Get certified by a manufacturer-authorized tech",
+         "s": {
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br>Take any faulty equipment out of use until it’s repaired and re-certified.<br><br>🏢 <strong>Layout &amp; Facility Standards</strong>",
+         "s": {
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br>Your studio’s physical setup matters for both safety and compliance.",
+         "s": {
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br><strong>Workstation Setup</strong>",
+         "s": {
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br>✔ Non-porous, smooth, crack-free surfaces<br>✔ Hands-free handwashing stations<br>✔ Minimum of <strong>3 feet of clearance</strong> around all work areas",
+         "s": {
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br><strong>Restroom Requirements</strong>",
+         "s": {
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br>✔ Separate facilities for clients and staff<br>✔ Running water between <strong>90–110°F</strong><br>✔ Hands-free soap and paper towel dispensers<br>✔ Self-closing doors and ventilation<br>✔ ADA-compliant features<br>✔ Daily cleaning logs posted and maintained",
+         "s": {
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br><strong>Prohibited Activities in Tattooing Areas</strong>",
+         "s": {
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br>✔ Eating or drinking<br>✔ Smoking or vaping<br>✔ Makeup application<br>✔ Personal item storage<br>✔ Pets (service animals are the only exception)",
+         "s": {
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br>Use clear signage and physical barriers to enforce these rules and provide a designated break space for staff.<br><br>🗂️<strong> Record-Keeping: Stay Organized, Stay Ready</strong>",
+         "s": {
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br>Well-organized documentation shows professionalism and ensures smooth inspections.<br><strong>Client Records</strong>",
+         "s": {
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br>Keep digital or physical copies of:<br>✔ Signed consent forms<br>✔ Aftercare instructions<br>✔ Procedure notes",
+         "s": {
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br>Use tools like <strong>TattooME </strong>to streamline record-keeping and reduce paper clutter.",
+         "s": {
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br><strong>Staff Certifications</strong>",
+         "s": {
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br>Maintain up-to-date records for:<br>✔ Bloodborne Pathogen Training (renew annually)<br>✔ CPR/First Aid (at least one certified person per shift)<br>✔ State/local tattoo licenses<br>✔ Hepatitis B vaccination or signed declination forms",
+         "s": {
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br>Set reminders for renewals at least <strong>60 days</strong> in advance.",
+         "s": {
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br><strong>Compliance Documents to Keep on File</strong>",
+         "s": {
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br>✔ Business license &amp; insurance<br>✔ Health department permits<br>✔ Sterilization &amp; spore testing logs<br>✔ OSHA documents<br>✔ Emergency protocols<br>✔ SDS (Safety Data Sheets) for all chemicals",
+         "s": {
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br>Organize everything by category and date in labeled digital folders—or physical files if needed. Regular audits help keep things up-to-date.<br><br>✅<strong> Inspection Readiness: No Surprises</strong>",
+         "s": {
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br>You shouldn’t be scrambling the day an inspector shows up. Instead, build inspection readiness into your routine.",
+         "s": {
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br><strong>Mock Inspections</strong>",
+         "s": {
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br>Run internal inspections <strong>once a month</strong> using your local health department’s checklist. Rotate who leads it so the whole team is comfortable with procedures and expectations.",
+         "s": {
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br><strong>Staff Training</strong><br>✔ Review safety policies monthly<br>✔ Conduct mock inspections with Q&amp;A practice<br>✔ Teach team members where documents are stored and how to explain them<br>✔ Practice emergency drills and hygiene protocols<br>Well-trained staff equals smooth inspections.<br><br>💻 <strong>Digitize &amp; Automate Your Compliance</strong>",
+         "s": {
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br>Going digital can save hours of admin work and reduce the chance of missing important steps.",
+         "s": {
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br><strong>Digitize Key Records:</strong>",
+         "s": {
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br>✔ Client consent forms and aftercare instructions<br>✔ Inspection and sterilization logs<br>✔ Staff licenses and certifications",
+         "s": {
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br>Use Tools Like <em>Tattoo</em>Me to:",
+         "s": {
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br>✔ Collect and store digital consent forms<br>✔ Set reminders for certification renewals<br>✔ Track equipment maintenance schedules<br>✔ Manage client records with ease",
+         "s": {
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br><strong>Stay Up-to-Date</strong>",
+         "s": {
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br>✔ Review digital files weekly<br>✔ Conduct full audits every quarter<br>✔ Update your master document checklist regularly<br><br><strong>Final Thoughts: Stay Clean, Stay Professional</strong><br>A clean, organized, and compliant studio isn’t just about passing inspections—it builds client trust and shows your commitment to safety and professionalism.<br>With the right systems in place, you’ll spend less time worrying about paperwork and more time focused on what you do best: creating incredible tattoos.<br>",
+         "s": {
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "unknown": []
+}

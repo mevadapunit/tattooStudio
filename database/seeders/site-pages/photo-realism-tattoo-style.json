@@ -1,0 +1,114 @@
+{
+ "path": "/photo-realism-tattoo-style",
+ "title": "Photo Realism Tattoo Style",
+ "docTitle": "Photo Realism Tattoo Style – Find Your Inspiration",
+ "hero": {
+  "title": "Photo Realism Tattoo Style",
+  "s": {
+   "backgroundColor": "rgb(103, 83, 233)",
+   "backgroundImage": "/wp-content/uploads/2025/02/Dark-Art-Photography.jpg",
+   "backgroundSize": "cover",
+   "backgroundPosition": "67% 31%",
+   "paddingTop": "100px",
+   "paddingLeft": "20px",
+   "paddingRight": "20px",
+   "color": "rgb(255, 255, 255)",
+   "overlay": "rgb(0, 0, 0)/0.6"
+  },
+  "ts": {
+   "color": "rgb(255, 255, 255)",
+   "fontFamily": "Yeseva One",
+   "fontSize": "60.8px",
+   "fontWeight": "400",
+   "lineHeight": "76.608px"
+  },
+  "h": 327
+ },
+ "blocks": [
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 100,
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "p",
+         "html": "Photo realism tattoos are the pinnacle of precision and technique in body art. This style focuses on creating tattoos that look exactly like photographs — capturing the smallest details, subtle lighting, and true-to-life textures with stunning clarity. From portraits and wildlife to still life and landscapes, photo realism brings the world onto the skin with breathtaking accuracy.<br>The goal of photo realism is to eliminate the appearance of a tattoo altogether. The ink is so skillfully applied that the design appears almost printed or three-dimensional, as though it were lifted directly from a camera lens. Every pore, wrinkle, shadow, and reflection is carefully studied and recreated by the artist.",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/06/PhotoRealism-1.png",
+         "w": 432,
+         "h": 432,
+         "alt": "",
+         "dw": 432,
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br><br>Subjects in photo realism tattoos are diverse but always rooted in reality. Popular themes include portraits of loved ones or celebrities, hyper-detailed animals, hands, eyes, architecture, and nature scenes. Many clients also choose emotional or iconic imagery — like a specific moment captured in a photograph — to preserve in ink forever.<br>This style demands intense focus and control. Artists use advanced shading, layering, and contrast techniques to mimic how light interacts with real objects. Smooth gradient work, feathered edges, and careful texture replication are essential. It often takes many hours or multiple sessions to achieve the desired level of realism.<br><br>Both black and gray and full color are used in photo realism tattoos. Black and gray designs emphasize mood, contrast, and depth. Color photo realism captures every tone and hue exactly as it appears in the original reference — from subtle skin tones and glossy eyes to metallic reflections or vibrant natural elements.<br>Photo realism tattoos typically work best on medium to large areas of the body, such as the upper arm, forearm, back, thigh, or chest. These areas give the artist enough space to render the fine details needed for high-resolution clarity. The larger the canvas, the more lifelike the result.",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/06/PhotoRealism-2.png",
+         "w": 432,
+         "h": 432,
+         "alt": "",
+         "dw": 432,
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br><br>This style is ideal for clients who value artistic excellence, visual impact, and the preservation of a specific image or memory. It is chosen by those who want their tattoo to make people look twice — not just because it’s beautiful, but because it feels real.<br><br>A photo realism tattoo is not just ink. It is a moment captured forever — a flawless replica of emotion, presence, and life, worn with pride and precision.",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "unknown": []
+}

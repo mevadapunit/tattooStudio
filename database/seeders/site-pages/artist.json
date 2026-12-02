@@ -1,0 +1,2093 @@
+{
+ "path": "/artist",
+ "title": "Artist",
+ "docTitle": "Artist – Find Your Inspiration",
+ "hero": {
+  "title": "Artist",
+  "s": {
+   "backgroundColor": "rgb(103, 83, 233)",
+   "backgroundImage": "/wp-content/uploads/2025/02/Dark-Art-Photography.jpg",
+   "backgroundSize": "cover",
+   "backgroundPosition": "67% 31%",
+   "paddingTop": "100px",
+   "paddingLeft": "20px",
+   "paddingRight": "20px",
+   "color": "rgb(255, 255, 255)",
+   "overlay": "rgb(0, 0, 0)/0.6"
+  },
+  "ts": {
+   "color": "rgb(255, 255, 255)",
+   "fontFamily": "Yeseva One",
+   "fontSize": "60.8px",
+   "fontWeight": "400",
+   "lineHeight": "76.608px"
+  },
+  "h": 327
+ },
+ "blocks": [
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 99.8,
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "left",
+       "c": [
+        {
+         "t": "h",
+         "l": 2,
+         "html": "Tattoo Software Built For You",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontFamily": "Yeseva One",
+          "fontSize": "48px",
+          "fontWeight": "400",
+          "lineHeight": "54.864px",
+          "textAlign": "center"
+         },
+         "m": [
+          0,
+          10
+         ]
+        },
+        {
+         "t": "video",
+         "dw": 1169,
+         "dh": 658,
+         "src": "/wp-content/uploads/2026/09/TattoomeSaas.mp4",
+         "controls": true,
+         "m": [
+          0,
+          10
+         ]
+        },
+        {
+         "t": "h",
+         "l": 2,
+         "html": "Key Points of TattooMe",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontFamily": "Yeseva One",
+          "fontSize": "48px",
+          "fontWeight": "400",
+          "lineHeight": "54.864px",
+          "textAlign": "center"
+         },
+         "m": [
+          0,
+          10
+         ]
+        },
+        {
+         "t": "p",
+         "html": "As a Professional Artist you are always striving to become the best you can be. You are looking to perfect your art and learn everything to make you more money while saving time and effort.  Here at TattooMe we are here to help you along the way.",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontSize": "19.2px",
+          "fontWeight": "400",
+          "lineHeight": "28.8px"
+         },
+         "m": [
+          0,
+          10
+         ]
+        },
+        {
+         "t": "h",
+         "l": 2,
+         "html": "We connect clients with Tattoo Artists — <span style=\"color:rgb(241, 32, 59)\">without </span>taking a cut",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontFamily": "Yeseva One",
+          "fontSize": "48px",
+          "fontWeight": "400",
+          "lineHeight": "54.864px",
+          "textAlign": "center"
+         },
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 25,
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "left",
+       "c": [
+        {
+         "t": "icon",
+         "svg": "<svg version=\"1.1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" viewBox=\"0 0 512 545.5\"><path d=\"M256 96c105.85 0 192 86.15 192 192s-86.15 192-192 192S64 393.85 64 288 150.15 96 256 96zm0 32c-4.365 0-8.725.66-13 1l35.5 2.5 8.5 37-48 9-13-18-27.5 6L208 208l-64 30.5-43 34 15.5 31.5H176l64.5 48.5-17 64L241 447c4.913.45 9.967 1 15 1 24.67 0 48.16-5.586 69-15.5l25.5-80s-11.788-29-13.5-29-33.5 5.5-33.5 5.5l-31-25.5 15.5-48 27.5-20.5 28-4 26 16 11-20-43-14-34.5 11-2.5-33 14-12 17 7.5-3-32 13-1.5c-24.724-15.633-54.002-25-85.5-25zm-18 1c-12.907 1.427-25.216 4.203-37 8.5l12 2zM97 300.5c5.036 65.723 49.095 120.422 109.5 140l-45.5-56h-18.5l-30-33v-33z\"></path></svg>",
+         "size": 28,
+         "h": 30,
+         "color": "rgb(47, 124, 255)",
+         "box": {
+          "backgroundColor": "rgba(47, 124, 255, 0.1)",
+          "borderRadius": "30px",
+          "padding": "22px"
+         },
+         "align": "left",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "h",
+         "l": 5,
+         "html": "TattooMe is designed to be a Global Tattoo Community.  We aren’t just a software company. Every Aspect of Tattooing from A-Z is all Right Here!",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontFamily": "Yeseva One",
+          "fontSize": "18px",
+          "fontWeight": "400",
+          "lineHeight": "25.2px"
+         },
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "t": "col",
+       "w": 25,
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "left",
+       "c": [
+        {
+         "t": "icon",
+         "svg": "<svg version=\"1.1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" viewBox=\"0 0 512 545.5\"><path d=\"M48 128h416v320H311l-43.5 43.5-11.5 11-11.5-11L201 448H48V128zm32 32v256h134.5l5 4.5L256 457l36.5-36.5 5-4.5H432V160H80zm64 48h224v32H144v-32zm0 64h224v32H144v-32zm0 64h160v32H144v-32z\"></path></svg>",
+         "size": 28,
+         "h": 30,
+         "color": "rgb(47, 124, 255)",
+         "box": {
+          "backgroundColor": "rgba(47, 124, 255, 0.1)",
+          "borderRadius": "30px",
+          "padding": "22px"
+         },
+         "align": "left",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "h",
+         "l": 5,
+         "html": "We strive to provide Breaking news and insight into the Tattoo World.  This way you can be up-to-date with the latest trends and styles and equipment.",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontFamily": "Yeseva One",
+          "fontSize": "18px",
+          "fontWeight": "400",
+          "lineHeight": "25.2px"
+         },
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "t": "col",
+       "w": 25,
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "left",
+       "c": [
+        {
+         "t": "icon",
+         "svg": "<svg version=\"1.1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" viewBox=\"0 0 512 545.5\"><path d=\"M395 96.5c13.39 0 26.867 5.367 37 15.5 20.267 20.267 20.267 53.233 0 73.5l-.5 1-1 1 9.5 9.5-11 11-249.5 249.5-3.5 3.5-5 1-88 17.5-23.5 5 5-23.5L82 373l1-5 3.5-3.5L336 115l11-11 10 9.5 1.5-1.5c10.133-10.133 23.11-15.5 36.5-15.5zm0 31.5c-4.99 0-9.733 2.233-14 6.5l-1.5 1.5 28.5 28.5 1.5-1.5c8.533-8.533 8.533-19.967 0-28.5-4.267-4.267-9.51-6.5-14.5-6.5zm-47.5 21L324 172l48 48 23-23.5zM302 195L134.5 362l29 6.5 10 2 2 10 6.5 29L349 242zM111.5 389.5L105 422l17 17 32.5-6.5-8-35z\"></path></svg>",
+         "size": 28,
+         "h": 30,
+         "color": "rgb(47, 124, 255)",
+         "box": {
+          "backgroundColor": "rgba(47, 124, 255, 0.1)",
+          "borderRadius": "30px",
+          "padding": "22px"
+         },
+         "align": "left",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "h",
+         "l": 5,
+         "html": "Tattooing is a Life Long commitment to Perfecting your Art. We want to be with you every step of the way!  We are here to listen to your feedback and learn from you.",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontFamily": "Yeseva One",
+          "fontSize": "18px",
+          "fontWeight": "400",
+          "lineHeight": "25.2px"
+         },
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "t": "col",
+       "w": 25,
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "left",
+       "c": [
+        {
+         "t": "icon",
+         "svg": "<svg version=\"1.1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" viewBox=\"0 0 1792 1896.0833\"><path d=\"M832 512q0-80-56-136t-136-56-136 56-56 136q0 42 19 83-41-19-83-19-80 0-136 56t-56 136 56 136 136 56 136-56 56-136q0-42-19-83 41 19 83 19 80 0 136-56t56-136zm851 704q0 17-49 66t-66 49q-9 0-28.5-16t-36.5-33-38.5-40-24.5-26l-96 96 220 220q28 28 28 68 0 42-39 81t-81 39q-40 0-68-28l-671-671q-176 131-365 131-163 0-265.5-102.5T0 784q0-160 95-313t248-248 313-95q163 0 265.5 102.5T1024 496q0 189-131 365l355 355 96-96q-3-3-26-24.5t-40-38.5-33-36.5-16-28.5q0-17 49-66t66-49q13 0 23 10 6 6 46 44.5t82 79.5 86.5 86 73 78 28.5 41z\"></path></svg>",
+         "size": 28,
+         "h": 30,
+         "color": "rgb(47, 124, 255)",
+         "box": {
+          "backgroundColor": "rgba(47, 124, 255, 0.1)",
+          "borderRadius": "30px",
+          "padding": "22px"
+         },
+         "align": "left",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "h",
+         "l": 5,
+         "html": "We Developed Tattoo  Specific Software as a Key to your Education and Success to make You the Most Money with the Least Effort.",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontFamily": "Yeseva One",
+          "fontSize": "18px",
+          "fontWeight": "400",
+          "lineHeight": "25.2px"
+         },
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "section",
+   "boxed": true,
+   "s": {
+    "backgroundColor": "rgba(13, 13, 13, 0.05)"
+   },
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 99.1,
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "h",
+         "l": 2,
+         "html": "Key Reasons To Use TattooMe!",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontFamily": "Yeseva One",
+          "fontSize": "48px",
+          "fontWeight": "400",
+          "lineHeight": "54.864px"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/04/ArtistOptions1-1.png",
+         "w": 812,
+         "h": 336,
+         "alt": "",
+         "dw": 812,
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2026/05/SubscriptionPlans2.jpg",
+         "w": 836,
+         "h": 470,
+         "alt": "",
+         "dw": 836,
+         "align": "center",
+         "href": "/subscriptionplans",
+         "target": "_blank",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "hr",
+         "color": "rgb(47, 124, 255)",
+         "thick": 3,
+         "widthPct": 50,
+         "icon": {
+          "svg": "<svg version=\"1.1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" viewBox=\"0 0 512 545.5\"><path d=\"M272 80c35.356 0 64 28.644 64 64h96v112h-32c-19.043 0-32 12.957-32 32s12.957 32 32 32h32v112h-96c0 35.356-28.644 64-64 64s-64-28.644-64-64h-96v-80c-35.356 0-64-28.644-64-64s28.644-64 64-64v-80h96c0-35.356 28.644-64 64-64zm0 32c-19.043 0-32 12.957-32 32v32h-96v80h-32c-19.043 0-32 12.957-32 32s12.957 32 32 32h32v80h96v32c0 19.043 12.957 32 32 32s32-12.957 32-32v-32h96v-48c-35.356 0-64-28.644-64-64s28.644-64 64-64v-48h-96v-32c0-19.043-12.957-32-32-32z\"></path></svg>",
+          "size": 47,
+          "h": 50,
+          "color": "rgb(47, 124, 255)"
+         },
+         "gap": 10,
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/12/TattooSalesCycle.jpg",
+         "w": 809,
+         "h": 1031,
+         "alt": "",
+         "dw": 809,
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "c": [
+      {
+       "t": "col",
+       "w": 100,
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 0,
+       "align": "center",
+       "c": [
+        {
+         "t": "row",
+         "justify": "center",
+         "items": "stretch",
+         "gap": 0,
+         "s": {
+          "paddingTop": "8px",
+          "paddingBottom": "50px",
+          "paddingLeft": "8px",
+          "paddingRight": "8px"
+         },
+         "c": [
+          {
+           "t": "col",
+           "w": 10,
+           "s": {
+            "paddingTop": "15px",
+            "paddingBottom": "15px",
+            "paddingRight": "15px"
+           },
+           "pad": 8,
+           "align": "left",
+           "c": [
+            {
+             "t": "h",
+             "l": 3,
+             "html": "01",
+             "s": {
+              "color": "rgb(204, 204, 204)",
+              "fontFamily": "Yeseva One",
+              "fontSize": "28.8px",
+              "fontWeight": "400",
+              "lineHeight": "36px"
+             },
+             "m": [
+              0,
+              0
+             ]
+            }
+           ]
+          },
+          {
+           "t": "col",
+           "w": 40,
+           "s": {
+            "paddingTop": "15px",
+            "paddingBottom": "15px",
+            "paddingLeft": "15px",
+            "paddingRight": "15px"
+           },
+           "pad": 8,
+           "align": "left",
+           "c": [
+            {
+             "t": "h",
+             "l": 2,
+             "html": "Customer Service",
+             "s": {
+              "color": "rgb(13, 13, 13)",
+              "fontFamily": "Yeseva One",
+              "fontSize": "48px",
+              "fontWeight": "400",
+              "lineHeight": "54.864px"
+             },
+             "m": [
+              0,
+              10
+             ]
+            },
+            {
+             "t": "p",
+             "html": "We pride ourselves as being easily reachable.  We accept text messages, calls and emails.  We will respond within 24 hours at the most to any concern or questions that you might have.",
+             "s": {
+              "color": "rgb(101, 101, 101)"
+             },
+             "m": [
+              0,
+              10
+             ]
+            },
+            {
+             "t": "p",
+             "html": "Usually, we respond within the hour, but as we bring on more and more artists we are looking at hiring more team members to support you.",
+             "s": {
+              "color": "rgb(101, 101, 101)"
+             },
+             "m": [
+              0,
+              10
+             ]
+            },
+            {
+             "t": "p",
+             "html": "We have spent a lot of time making video tutorials going over every aspect of our software.  So this is the place to check first for any common question.",
+             "m": [
+              0,
+              0
+             ]
+            }
+           ]
+          },
+          {
+           "t": "col",
+           "w": 50,
+           "s": {
+            "paddingTop": "15px",
+            "paddingBottom": "15px",
+            "paddingLeft": "15px",
+            "paddingRight": "15px"
+           },
+           "pad": 8,
+           "align": "center",
+           "c": [
+            {
+             "t": "img",
+             "src": "/wp-content/uploads/2025/04/ChatGPT-Image-Apr-13-2025-02_14_59-PM.png",
+             "w": 1024,
+             "h": 1024,
+             "alt": "",
+             "dw": 555,
+             "radius": "6px",
+             "align": "center",
+             "m": [
+              0,
+              0
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "t": "col",
+       "w": 100,
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 0,
+       "align": "center",
+       "c": [
+        {
+         "t": "row",
+         "justify": "center",
+         "items": "stretch",
+         "gap": 0,
+         "s": {
+          "border": "1px solid rgb(204, 204, 204)",
+          "paddingTop": "50px",
+          "paddingBottom": "50px",
+          "paddingLeft": "8px",
+          "paddingRight": "8px"
+         },
+         "c": [
+          {
+           "t": "col",
+           "w": 10,
+           "s": {
+            "paddingTop": "15px",
+            "paddingBottom": "15px",
+            "paddingRight": "15px"
+           },
+           "pad": 8,
+           "align": "left",
+           "c": [
+            {
+             "t": "h",
+             "l": 3,
+             "html": "02",
+             "s": {
+              "color": "rgb(204, 204, 204)",
+              "fontFamily": "Yeseva One",
+              "fontSize": "28.8px",
+              "fontWeight": "400",
+              "lineHeight": "36px"
+             },
+             "m": [
+              0,
+              0
+             ]
+            }
+           ]
+          },
+          {
+           "t": "col",
+           "w": 40,
+           "s": {
+            "paddingTop": "15px",
+            "paddingBottom": "15px",
+            "paddingLeft": "15px",
+            "paddingRight": "15px"
+           },
+           "pad": 8,
+           "align": "left",
+           "c": [
+            {
+             "t": "h",
+             "l": 2,
+             "html": "Artist Financial Dashboard",
+             "s": {
+              "color": "rgb(13, 13, 13)",
+              "fontFamily": "Yeseva One",
+              "fontSize": "48px",
+              "fontWeight": "400",
+              "lineHeight": "54.864px"
+             },
+             "m": [
+              0,
+              10
+             ]
+            },
+            {
+             "t": "p",
+             "html": "TattooMe software allows an artist to easily see their Sales/ Calendar / Expenses/ Walk-Ins, etc.",
+             "s": {
+              "color": "rgb(101, 101, 101)"
+             },
+             "m": [
+              0,
+              10
+             ]
+            },
+            {
+             "t": "p",
+             "html": "We created a Dashboard for you to start taking control over your finances and overall business",
+             "s": {
+              "color": "rgb(101, 101, 101)"
+             },
+             "m": [
+              0,
+              10
+             ]
+            },
+            {
+             "t": "p",
+             "html": "No Longer is writing commissions on paper considered efficient.  Every aspect of your job is now ELECTRONIC!",
+             "s": {
+              "color": "rgb(101, 101, 101)"
+             },
+             "m": [
+              0,
+              10
+             ]
+            },
+            {
+             "t": "p",
+             "html": "Think of the how much more time you will have to create beautiful art.",
+             "s": {
+              "color": "rgb(101, 101, 101)"
+             },
+             "m": [
+              0,
+              10
+             ]
+            },
+            {
+             "t": "p",
+             "html": "For the first time EVER, you can easily see how much you our Actually making every month.",
+             "m": [
+              0,
+              0
+             ]
+            }
+           ]
+          },
+          {
+           "t": "col",
+           "w": 50,
+           "s": {
+            "paddingTop": "15px",
+            "paddingBottom": "15px",
+            "paddingLeft": "15px",
+            "paddingRight": "15px"
+           },
+           "pad": 8,
+           "align": "center",
+           "c": [
+            {
+             "t": "img",
+             "src": "/wp-content/uploads/2025/04/ChatGPT-Image-Apr-13-2025-07_09_00-PM.png",
+             "w": 1024,
+             "h": 1536,
+             "alt": "",
+             "dw": 555,
+             "radius": "6px",
+             "align": "center",
+             "m": [
+              0,
+              0
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "t": "row",
+         "justify": "center",
+         "items": "stretch",
+         "gap": 0,
+         "s": {
+          "border": "1px solid rgb(204, 204, 204)",
+          "paddingTop": "50px",
+          "paddingBottom": "50px",
+          "paddingLeft": "8px",
+          "paddingRight": "8px"
+         },
+         "c": [
+          {
+           "t": "col",
+           "w": 10,
+           "s": {
+            "paddingTop": "15px",
+            "paddingBottom": "15px",
+            "paddingRight": "15px"
+           },
+           "pad": 8,
+           "align": "left",
+           "c": [
+            {
+             "t": "h",
+             "l": 3,
+             "html": "03",
+             "s": {
+              "color": "rgb(204, 204, 204)",
+              "fontFamily": "Yeseva One",
+              "fontSize": "28.8px",
+              "fontWeight": "400",
+              "lineHeight": "36px"
+             },
+             "m": [
+              0,
+              0
+             ]
+            }
+           ]
+          },
+          {
+           "t": "col",
+           "w": 40,
+           "s": {
+            "paddingTop": "15px",
+            "paddingBottom": "15px",
+            "paddingLeft": "15px",
+            "paddingRight": "15px"
+           },
+           "pad": 8,
+           "align": "left",
+           "c": [
+            {
+             "t": "h",
+             "l": 2,
+             "html": "Artist Image Gallery",
+             "s": {
+              "color": "rgb(13, 13, 13)",
+              "fontFamily": "Yeseva One",
+              "fontSize": "48px",
+              "fontWeight": "400",
+              "lineHeight": "54.864px"
+             },
+             "m": [
+              0,
+              10
+             ]
+            },
+            {
+             "t": "p",
+             "html": "TattooMe software allows every artist to post all their images securely on our site.",
+             "s": {
+              "color": "rgb(101, 101, 101)"
+             },
+             "m": [
+              0,
+              10
+             ]
+            },
+            {
+             "t": "p",
+             "html": "We have created a way to Automatically crop your images to save space.  We have created a FIRST EVER Tattoo Image Search tool.  This is what we are most excited about.",
+             "s": {
+              "color": "rgb(101, 101, 101)"
+             },
+             "m": [
+              0,
+              10
+             ]
+            },
+            {
+             "t": "p",
+             "html": "Every image you upload is TAGGED with (Artist name/Zip code/Subject / Style / Placement",
+             "s": {
+              "color": "rgb(101, 101, 101)"
+             },
+             "m": [
+              0,
+              10
+             ]
+            },
+            {
+             "t": "p",
+             "html": "This allows prospective customers to easily find you and your incredible art.",
+             "s": {
+              "color": "rgb(101, 101, 101)"
+             },
+             "m": [
+              0,
+              10
+             ]
+            },
+            {
+             "t": "p",
+             "html": "This One Tool will bring the country and the eventually the whole world to see your art.",
+             "m": [
+              0,
+              0
+             ]
+            }
+           ]
+          },
+          {
+           "t": "col",
+           "w": 50,
+           "s": {
+            "paddingTop": "15px",
+            "paddingBottom": "15px",
+            "paddingLeft": "15px",
+            "paddingRight": "15px"
+           },
+           "pad": 8,
+           "align": "center",
+           "c": [
+            {
+             "t": "img",
+             "src": "/wp-content/uploads/2025/04/CaymusImageGallery.png",
+             "w": 946,
+             "h": 835,
+             "alt": "",
+             "dw": 555,
+             "radius": "6px",
+             "align": "center",
+             "m": [
+              0,
+              0
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "t": "row",
+         "justify": "center",
+         "items": "stretch",
+         "gap": 0,
+         "s": {
+          "border": "1px solid rgb(204, 204, 204)",
+          "paddingTop": "50px",
+          "paddingBottom": "50px",
+          "paddingLeft": "8px",
+          "paddingRight": "8px"
+         },
+         "c": [
+          {
+           "t": "col",
+           "w": 10,
+           "s": {
+            "paddingTop": "15px",
+            "paddingBottom": "15px",
+            "paddingRight": "15px"
+           },
+           "pad": 8,
+           "align": "left",
+           "c": [
+            {
+             "t": "h",
+             "l": 3,
+             "html": "04",
+             "s": {
+              "color": "rgb(204, 204, 204)",
+              "fontFamily": "Yeseva One",
+              "fontSize": "28.8px",
+              "fontWeight": "400",
+              "lineHeight": "36px"
+             },
+             "m": [
+              0,
+              0
+             ]
+            }
+           ]
+          },
+          {
+           "t": "col",
+           "w": 40,
+           "s": {
+            "paddingTop": "15px",
+            "paddingBottom": "15px",
+            "paddingLeft": "15px",
+            "paddingRight": "15px"
+           },
+           "pad": 8,
+           "align": "left",
+           "c": [
+            {
+             "t": "h",
+             "l": 2,
+             "html": "Artist Profile Page",
+             "s": {
+              "color": "rgb(13, 13, 13)",
+              "fontFamily": "Yeseva One",
+              "fontSize": "48px",
+              "fontWeight": "400",
+              "lineHeight": "54.864px"
+             },
+             "m": [
+              0,
+              10
+             ]
+            },
+            {
+             "t": "p",
+             "html": "TattooMe Software Artist Profile Page is where you identify your personal information, as well as choose the style of Art your prefer.",
+             "s": {
+              "color": "rgb(101, 101, 101)"
+             },
+             "m": [
+              0,
+              10
+             ]
+            },
+            {
+             "t": "p",
+             "html": "This profile page allows you to change your address in case you work for a different shop since the software is Artist Specific.",
+             "s": {
+              "color": "rgb(101, 101, 101)"
+             },
+             "m": [
+              0,
+              10
+             ]
+            },
+            {
+             "t": "p",
+             "html": "There are dozens and dozens of other details not shown here that is used to create your Free Profile Page on our Website",
+             "s": {
+              "color": "rgb(101, 101, 101)"
+             },
+             "m": [
+              0,
+              0
+             ]
+            }
+           ]
+          },
+          {
+           "t": "col",
+           "w": 50,
+           "s": {
+            "paddingTop": "15px",
+            "paddingBottom": "15px",
+            "paddingLeft": "15px",
+            "paddingRight": "15px"
+           },
+           "pad": 8,
+           "align": "center",
+           "c": [
+            {
+             "t": "img",
+             "src": "/wp-content/uploads/2026/04/ArtistPage042926.png",
+             "alt": "",
+             "dw": 555,
+             "radius": "6px",
+             "align": "center",
+             "m": [
+              0,
+              0
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "t": "row",
+         "justify": "center",
+         "items": "stretch",
+         "gap": 0,
+         "s": {
+          "border": "1px solid rgb(204, 204, 204)",
+          "paddingTop": "50px",
+          "paddingBottom": "50px",
+          "paddingLeft": "8px",
+          "paddingRight": "8px"
+         },
+         "c": [
+          {
+           "t": "col",
+           "w": 10,
+           "s": {
+            "paddingTop": "15px",
+            "paddingBottom": "15px",
+            "paddingRight": "15px"
+           },
+           "pad": 8,
+           "align": "left",
+           "c": [
+            {
+             "t": "h",
+             "l": 3,
+             "html": "05",
+             "s": {
+              "color": "rgb(204, 204, 204)",
+              "fontFamily": "Yeseva One",
+              "fontSize": "28.8px",
+              "fontWeight": "400",
+              "lineHeight": "36px"
+             },
+             "m": [
+              0,
+              0
+             ]
+            }
+           ]
+          },
+          {
+           "t": "col",
+           "w": 40,
+           "s": {
+            "paddingTop": "15px",
+            "paddingBottom": "15px",
+            "paddingLeft": "15px",
+            "paddingRight": "15px"
+           },
+           "pad": 8,
+           "align": "left",
+           "c": [
+            {
+             "t": "h",
+             "l": 2,
+             "html": "Get Paid For Referrals",
+             "s": {
+              "color": "rgb(13, 13, 13)",
+              "fontFamily": "Yeseva One",
+              "fontSize": "48px",
+              "fontWeight": "400",
+              "lineHeight": "54.864px"
+             },
+             "m": [
+              0,
+              10
+             ]
+            },
+            {
+             "t": "p",
+             "html": "TattooMe continues to provide the best cost savings to their members.  We have a simple referral program to help pay for the Already Low Cost of our Software.",
+             "s": {
+              "color": "rgb(101, 101, 101)"
+             },
+             "m": [
+              0,
+              10
+             ]
+            },
+            {
+             "t": "p",
+             "html": "Simply go to your Dashboard under Profile and then Referrals.",
+             "s": {
+              "color": "rgb(101, 101, 101)"
+             },
+             "m": [
+              0,
+              10
+             ]
+            },
+            {
+             "t": "p",
+             "html": "You must know the artist you are referring for them to accept and get the credit.",
+             "s": {
+              "color": "rgb(101, 101, 101)"
+             },
+             "m": [
+              0,
+              0
+             ]
+            }
+           ]
+          },
+          {
+           "t": "col",
+           "w": 50,
+           "s": {
+            "paddingTop": "15px",
+            "paddingBottom": "15px",
+            "paddingLeft": "15px",
+            "paddingRight": "15px"
+           },
+           "pad": 8,
+           "align": "center",
+           "c": [
+            {
+             "t": "img",
+             "src": "/wp-content/uploads/2026/04/TattooMeReferalImage.png",
+             "w": 1536,
+             "h": 1024,
+             "alt": "",
+             "dw": 555,
+             "radius": "6px",
+             "align": "center",
+             "m": [
+              0,
+              0
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "t": "row",
+         "justify": "center",
+         "items": "stretch",
+         "gap": 0,
+         "s": {
+          "border": "1px solid rgb(204, 204, 204)",
+          "paddingTop": "50px",
+          "paddingBottom": "50px",
+          "paddingLeft": "8px",
+          "paddingRight": "8px"
+         },
+         "c": [
+          {
+           "t": "col",
+           "w": 10,
+           "s": {
+            "paddingTop": "15px",
+            "paddingBottom": "15px",
+            "paddingRight": "15px"
+           },
+           "pad": 8,
+           "align": "left",
+           "c": [
+            {
+             "t": "h",
+             "l": 3,
+             "html": "06",
+             "s": {
+              "color": "rgb(204, 204, 204)",
+              "fontFamily": "Yeseva One",
+              "fontSize": "28.8px",
+              "fontWeight": "400",
+              "lineHeight": "36px"
+             },
+             "m": [
+              0,
+              0
+             ]
+            }
+           ]
+          },
+          {
+           "t": "col",
+           "w": 40,
+           "s": {
+            "paddingTop": "15px",
+            "paddingBottom": "15px",
+            "paddingLeft": "15px",
+            "paddingRight": "15px"
+           },
+           "pad": 8,
+           "align": "left",
+           "c": [
+            {
+             "t": "h",
+             "l": 2,
+             "html": "Inventory",
+             "s": {
+              "color": "rgb(13, 13, 13)",
+              "fontFamily": "Yeseva One",
+              "fontSize": "48px",
+              "fontWeight": "400",
+              "lineHeight": "54.864px"
+             },
+             "m": [
+              0,
+              10
+             ]
+            },
+            {
+             "t": "p",
+             "html": "TattooMe has you covered in every aspect of your business. We are working on an inventory system so that you can keep track of all the items you use on a regular basis.",
+             "s": {
+              "color": "rgb(101, 101, 101)"
+             },
+             "m": [
+              0,
+              10
+             ]
+            },
+            {
+             "t": "p",
+             "html": "This inventory system will alert you when items reach a Re-Order point and Automatically creates an Expense Transaction for every purchase.  This is a huge Time Saver!",
+             "s": {
+              "color": "rgb(101, 101, 101)"
+             },
+             "m": [
+              0,
+              10
+             ]
+            },
+            {
+             "t": "p",
+             "html": "You will simply use your phone to scan the UPC bar codes on the boxes to update the inventory.",
+             "s": {
+              "color": "rgb(101, 101, 101)"
+             },
+             "m": [
+              0,
+              0
+             ]
+            }
+           ]
+          },
+          {
+           "t": "col",
+           "w": 50,
+           "s": {
+            "paddingTop": "15px",
+            "paddingBottom": "15px",
+            "paddingLeft": "15px",
+            "paddingRight": "15px"
+           },
+           "pad": 8,
+           "align": "center",
+           "c": [
+            {
+             "t": "img",
+             "src": "/wp-content/uploads/2026/05/CameraScan.png",
+             "w": 1448,
+             "h": 1086,
+             "alt": "",
+             "dw": 555,
+             "radius": "6px",
+             "align": "center",
+             "m": [
+              0,
+              0
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "t": "row",
+         "justify": "center",
+         "items": "stretch",
+         "gap": 0,
+         "s": {
+          "border": "1px solid rgb(204, 204, 204)",
+          "paddingTop": "50px",
+          "paddingBottom": "50px",
+          "paddingLeft": "8px",
+          "paddingRight": "8px"
+         },
+         "c": [
+          {
+           "t": "col",
+           "w": 10,
+           "s": {
+            "paddingTop": "15px",
+            "paddingBottom": "15px",
+            "paddingRight": "15px"
+           },
+           "pad": 8,
+           "align": "left",
+           "c": [
+            {
+             "t": "h",
+             "l": 3,
+             "html": "07",
+             "s": {
+              "color": "rgb(204, 204, 204)",
+              "fontFamily": "Yeseva One",
+              "fontSize": "28.8px",
+              "fontWeight": "400",
+              "lineHeight": "36px"
+             },
+             "m": [
+              0,
+              0
+             ]
+            }
+           ]
+          },
+          {
+           "t": "col",
+           "w": 40,
+           "s": {
+            "paddingTop": "15px",
+            "paddingBottom": "15px",
+            "paddingLeft": "15px",
+            "paddingRight": "15px"
+           },
+           "pad": 8,
+           "align": "left",
+           "c": [
+            {
+             "t": "h",
+             "l": 2,
+             "html": "Safety Compliance",
+             "s": {
+              "color": "rgb(13, 13, 13)",
+              "fontFamily": "Yeseva One",
+              "fontSize": "48px",
+              "fontWeight": "400",
+              "lineHeight": "54.864px"
+             },
+             "m": [
+              0,
+              10
+             ]
+            },
+            {
+             "t": "p",
+             "html": "TattooMe is designed to create a great experience for Artists and Customers. Everyone expects that a professional artist has spent the time and effort to create a safe environment for their customer.  Maintaining a current BBP and Tattoo License is the first step in Safeguarding Customers.",
+             "s": {
+              "color": "rgb(101, 101, 101)"
+             },
+             "m": [
+              0,
+              10
+             ]
+            },
+            {
+             "t": "p",
+             "html": "We have implemented a Badge System showcasing an Artist Compliance to the regulations mandated in the state they work in.",
+             "s": {
+              "color": "rgb(101, 101, 101)"
+             },
+             "m": [
+              0,
+              10
+             ]
+            },
+            {
+             "t": "p",
+             "html": "Tier 2 and Above Artists are Automatically Provided the Top Rated Badge as long as their Licenses are Up To Date",
+             "m": [
+              0,
+              0
+             ]
+            }
+           ]
+          },
+          {
+           "t": "col",
+           "w": 50,
+           "s": {
+            "paddingTop": "15px",
+            "paddingBottom": "15px",
+            "paddingLeft": "15px",
+            "paddingRight": "15px"
+           },
+           "pad": 8,
+           "align": "center",
+           "c": [
+            {
+             "t": "img",
+             "src": "/wp-content/uploads/2026/04/BadgeImage3.png",
+             "w": 1536,
+             "h": 1260,
+             "alt": "",
+             "dw": 555,
+             "radius": "6px",
+             "align": "center",
+             "m": [
+              0,
+              0
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "t": "row",
+         "justify": "center",
+         "items": "stretch",
+         "gap": 0,
+         "s": {
+          "border": "1px solid rgb(204, 204, 204)",
+          "paddingTop": "50px",
+          "paddingBottom": "50px",
+          "paddingLeft": "8px",
+          "paddingRight": "8px"
+         },
+         "c": [
+          {
+           "t": "col",
+           "w": 10,
+           "s": {
+            "paddingTop": "15px",
+            "paddingBottom": "15px",
+            "paddingRight": "15px"
+           },
+           "pad": 8,
+           "align": "left",
+           "c": [
+            {
+             "t": "h",
+             "l": 3,
+             "html": "08",
+             "s": {
+              "color": "rgb(204, 204, 204)",
+              "fontFamily": "Yeseva One",
+              "fontSize": "28.8px",
+              "fontWeight": "400",
+              "lineHeight": "36px"
+             },
+             "m": [
+              0,
+              0
+             ]
+            }
+           ]
+          },
+          {
+           "t": "col",
+           "w": 40,
+           "s": {
+            "paddingTop": "15px",
+            "paddingBottom": "15px",
+            "paddingLeft": "15px",
+            "paddingRight": "15px"
+           },
+           "pad": 8,
+           "align": "left",
+           "c": [
+            {
+             "t": "h",
+             "l": 2,
+             "html": "Free Artist Software?",
+             "s": {
+              "color": "rgb(13, 13, 13)",
+              "fontFamily": "Yeseva One",
+              "fontSize": "48px",
+              "fontWeight": "400",
+              "lineHeight": "54.864px"
+             },
+             "m": [
+              0,
+              10
+             ]
+            },
+            {
+             "t": "p",
+             "html": "We understand the temptation to use “Free Software”, but if it costs you more time and money in the End it is technically Not Free.  In addition, No software or Platform besides TattooMe is designed to drive New Customers to you for FREE!!!",
+             "s": {
+              "color": "rgb(101, 101, 101)"
+             },
+             "m": [
+              0,
+              10
+             ]
+            },
+            {
+             "t": "p",
+             "html": "Our Platform is Tattoo Specific for customers all over the country.  A customer can search your art style,  or where you are located and book an appointment with you for Free.  We don’t charge to connect you to New customers.  This is just and added benefit of being a member of our growing community.",
+             "s": {
+              "color": "rgb(101, 101, 101)"
+             },
+             "m": [
+              0,
+              0
+             ]
+            }
+           ]
+          },
+          {
+           "t": "col",
+           "w": 50,
+           "s": {
+            "paddingTop": "15px",
+            "paddingBottom": "15px",
+            "paddingLeft": "15px",
+            "paddingRight": "15px"
+           },
+           "pad": 8,
+           "align": "center",
+           "c": [
+            {
+             "t": "img",
+             "src": "/wp-content/uploads/2026/05/FreeScamComparison.png",
+             "w": 1491,
+             "h": 1055,
+             "alt": "",
+             "dw": 555,
+             "radius": "6px",
+             "align": "center",
+             "m": [
+              0,
+              0
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "t": "row",
+         "justify": "center",
+         "items": "stretch",
+         "gap": 0,
+         "s": {
+          "border": "1px solid rgb(204, 204, 204)",
+          "paddingTop": "50px",
+          "paddingBottom": "50px",
+          "paddingLeft": "8px",
+          "paddingRight": "8px"
+         },
+         "c": [
+          {
+           "t": "col",
+           "w": 10,
+           "s": {
+            "paddingTop": "15px",
+            "paddingBottom": "15px",
+            "paddingRight": "15px"
+           },
+           "pad": 8,
+           "align": "left",
+           "c": [
+            {
+             "t": "h",
+             "l": 3,
+             "html": "09",
+             "s": {
+              "color": "rgb(204, 204, 204)",
+              "fontFamily": "Yeseva One",
+              "fontSize": "28.8px",
+              "fontWeight": "400",
+              "lineHeight": "36px"
+             },
+             "m": [
+              0,
+              0
+             ]
+            }
+           ]
+          },
+          {
+           "t": "col",
+           "w": 40,
+           "s": {
+            "paddingTop": "15px",
+            "paddingBottom": "15px",
+            "paddingLeft": "15px",
+            "paddingRight": "15px"
+           },
+           "pad": 8,
+           "align": "left",
+           "c": [
+            {
+             "t": "h",
+             "l": 2,
+             "html": "Save Money With Our Business Expense Tracker",
+             "s": {
+              "color": "rgb(13, 13, 13)",
+              "fontFamily": "Yeseva One",
+              "fontSize": "48px",
+              "fontWeight": "400",
+              "lineHeight": "54.864px"
+             },
+             "m": [
+              0,
+              10
+             ]
+            },
+            {
+             "t": "p",
+             "html": "We have created the most comprehensive expense reporting tool specifically designed for Tattoo Artists.",
+             "s": {
+              "color": "rgb(101, 101, 101)"
+             },
+             "m": [
+              0,
+              10
+             ]
+            },
+            {
+             "t": "p",
+             "html": "Know how much you are making at Any time with our Reports and Dashboard.  Stay on top of All your expenses with our easy to use Expense Module that tracks Every Aspect of Being a Professional Tattoo Artist.  No longer do you have to spend hours and hours going through bank statements at the end of the year and see how much you spend.",
+             "s": {
+              "color": "rgb(101, 101, 101)"
+             },
+             "m": [
+              0,
+              10
+             ]
+            },
+            {
+             "t": "p",
+             "html": "After your first payment we will send you a video explaining how to take advantage of being a Professional Contract Worker and use the Tax Guidelines to save you hundreds if not thousands of dollars a year!",
+             "m": [
+              0,
+              0
+             ]
+            }
+           ]
+          },
+          {
+           "t": "col",
+           "w": 50,
+           "s": {
+            "paddingTop": "15px",
+            "paddingBottom": "15px",
+            "paddingLeft": "15px",
+            "paddingRight": "15px"
+           },
+           "pad": 8,
+           "align": "center",
+           "c": [
+            {
+             "t": "img",
+             "src": "/wp-content/uploads/2026/05/ExpenseTrackerImage.png",
+             "w": 1254,
+             "h": 1254,
+             "alt": "",
+             "dw": 555,
+             "radius": "6px",
+             "align": "center",
+             "m": [
+              0,
+              0
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 80,
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "h",
+         "l": 2,
+         "html": "Mandatory Items as an Artist",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontFamily": "Yeseva One",
+          "fontSize": "48px",
+          "fontWeight": "400",
+          "lineHeight": "54.864px"
+         },
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 25,
+       "pad": 15,
+       "align": "left",
+       "c": [
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/04/tattooappointment3.jpg",
+         "w": 600,
+         "h": 500,
+         "alt": "",
+         "dw": 278,
+         "radius": "6px",
+         "border": "4px solid rgb(63, 63, 63)",
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "h",
+         "l": 4,
+         "html": "Appointment Software",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontFamily": "Yeseva One",
+          "fontSize": "22.4px",
+          "fontWeight": "400",
+          "lineHeight": "31.36px"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "Our Appointment software allows email updates to the customers.  With an intuitive Calendar to book appointments and a Intuitive Dashboard.",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "buttons",
+         "items": [
+          {
+           "label": "Learn more",
+           "icon": {
+            "svg": "<svg version=\"1.1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" viewBox=\"0 0 512 545.5\"><path d=\"M299.5 140.5l136 136 11 11.5-11 11.5-136 136-23-23L385 304H64v-32h321L276.5 163.5z\"></path></svg>",
+            "size": 17,
+            "h": 18,
+            "color": "rgb(47, 124, 255)"
+           },
+           "iconAfter": true,
+           "href": "/appointment-software",
+           "target": "_blank",
+           "s": {
+            "color": "rgb(47, 124, 255)",
+            "fontWeight": "600",
+            "lineHeight": "24px"
+           }
+          }
+         ],
+         "align": "normal",
+         "link": true,
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "t": "col",
+       "w": 25,
+       "pad": 15,
+       "align": "left",
+       "c": [
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/04/tattooClientForms3.jpg",
+         "w": 600,
+         "h": 500,
+         "alt": "",
+         "dw": 278,
+         "radius": "6px",
+         "border": "4px solid rgb(63, 63, 63)",
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "h",
+         "l": 4,
+         "html": "Consent Forms",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontFamily": "Yeseva One",
+          "fontSize": "22.4px",
+          "fontWeight": "400",
+          "lineHeight": "31.36px"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "TattooMe provides all the necessary Consent forms Electronically. Gone is the day of manually writing down all the information and storing it.",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "buttons",
+         "items": [
+          {
+           "label": "Learn more",
+           "icon": {
+            "svg": "<svg version=\"1.1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" viewBox=\"0 0 512 545.5\"><path d=\"M299.5 140.5l136 136 11 11.5-11 11.5-136 136-23-23L385 304H64v-32h321L276.5 163.5z\"></path></svg>",
+            "size": 17,
+            "h": 18,
+            "color": "rgb(47, 124, 255)"
+           },
+           "iconAfter": true,
+           "href": "/consent-forms",
+           "target": "_blank",
+           "s": {
+            "color": "rgb(47, 124, 255)",
+            "fontWeight": "600",
+            "lineHeight": "24px"
+           }
+          }
+         ],
+         "align": "normal",
+         "link": true,
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "t": "col",
+       "w": 25,
+       "pad": 15,
+       "align": "left",
+       "c": [
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/04/HealthInspection3.jpg",
+         "w": 600,
+         "h": 500,
+         "alt": "",
+         "dw": 278,
+         "radius": "6px",
+         "border": "4px solid rgb(63, 63, 63)",
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "h",
+         "l": 4,
+         "html": "Health Inspection",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontFamily": "Yeseva One",
+          "fontSize": "22.4px",
+          "fontWeight": "400",
+          "lineHeight": "31.36px"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "Safety and Cleanliness is very important in your industry.  We provide all the necessary information for you to pass inspection.",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "buttons",
+         "items": [
+          {
+           "label": "Learn more",
+           "icon": {
+            "svg": "<svg version=\"1.1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" viewBox=\"0 0 512 545.5\"><path d=\"M299.5 140.5l136 136 11 11.5-11 11.5-136 136-23-23L385 304H64v-32h321L276.5 163.5z\"></path></svg>",
+            "size": 17,
+            "h": 18,
+            "color": "rgb(47, 124, 255)"
+           },
+           "iconAfter": true,
+           "href": "/health-inspection",
+           "target": "_blank",
+           "s": {
+            "color": "rgb(47, 124, 255)",
+            "fontWeight": "600",
+            "lineHeight": "24px"
+           }
+          }
+         ],
+         "align": "normal",
+         "link": true,
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "t": "col",
+       "w": 25,
+       "pad": 15,
+       "align": "left",
+       "c": [
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/04/tattooaftercareimage3.png",
+         "w": 600,
+         "h": 500,
+         "alt": "",
+         "dw": 278,
+         "radius": "6px",
+         "border": "4px solid rgb(63, 63, 63)",
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "h",
+         "l": 4,
+         "html": "AfterCare Guide",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontFamily": "Yeseva One",
+          "fontSize": "22.4px",
+          "fontWeight": "400",
+          "lineHeight": "31.36px"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "TattooMe automatically sends AfterCare instructions on your behalf to make sure your customers have a great experience.",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "buttons",
+         "items": [
+          {
+           "label": "Learn more",
+           "icon": {
+            "svg": "<svg version=\"1.1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" viewBox=\"0 0 512 545.5\"><path d=\"M299.5 140.5l136 136 11 11.5-11 11.5-136 136-23-23L385 304H64v-32h321L276.5 163.5z\"></path></svg>",
+            "size": 17,
+            "h": 18,
+            "color": "rgb(47, 124, 255)"
+           },
+           "iconAfter": true,
+           "href": "/aftercare-2",
+           "target": "_blank",
+           "s": {
+            "color": "rgb(47, 124, 255)",
+            "fontWeight": "600",
+            "lineHeight": "24px"
+           }
+          }
+         ],
+         "align": "normal",
+         "link": true,
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "section",
+   "boxed": true,
+   "c": []
+  }
+ ],
+ "unknown": []
+}

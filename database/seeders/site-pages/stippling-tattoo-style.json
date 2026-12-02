@@ -1,0 +1,114 @@
+{
+ "path": "/stippling-tattoo-style",
+ "title": "Stippling Tattoo Style",
+ "docTitle": "Stippling Tattoo Style – Find Your Inspiration",
+ "hero": {
+  "title": "Stippling Tattoo Style",
+  "s": {
+   "backgroundColor": "rgb(103, 83, 233)",
+   "backgroundImage": "/wp-content/uploads/2025/02/Dark-Art-Photography.jpg",
+   "backgroundSize": "cover",
+   "backgroundPosition": "67% 31%",
+   "paddingTop": "100px",
+   "paddingLeft": "20px",
+   "paddingRight": "20px",
+   "color": "rgb(255, 255, 255)",
+   "overlay": "rgb(0, 0, 0)/0.6"
+  },
+  "ts": {
+   "color": "rgb(255, 255, 255)",
+   "fontFamily": "Yeseva One",
+   "fontSize": "60.8px",
+   "fontWeight": "400",
+   "lineHeight": "76.608px"
+  },
+  "h": 327
+ },
+ "blocks": [
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 100,
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "p",
+         "html": "Stippling tattoos are built dot by dot — a meticulous technique that transforms tiny marks into rich, dimensional artwork. Also known as dotwork, this style uses small, evenly spaced dots to create shading, texture, and depth instead of traditional lines or gradients. The result is a tattoo that feels soft, organic, and highly detailed, with a unique visual rhythm unlike any other.<br>At first glance, stippling tattoos may appear subtle or minimalist, but up close, they reveal stunning complexity. Every dot is placed with purpose. Closer spacing creates darker tones, while wider spacing allows light to flow through. Together, these thousands of tiny marks form shapes, shadows, and patterns with extraordinary precision.",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/06/Stippling-1.png",
+         "w": 432,
+         "h": 432,
+         "alt": "",
+         "dw": 432,
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br><br>This style is often used for mandalas, sacred geometry, botanical designs, anatomical illustrations, and spiritual symbols. It also works beautifully in portraits, animals, celestial themes, or surreal scenes where mood and intricacy are key. Whether abstract or representational, stippling tattoos create an almost meditative aesthetic — calm, refined, and hypnotic.<br>Most stippling work is done in black and gray, although some artists use subtle color or red ink to create emphasis. The black-and-gray palette helps highlight the contrast and technique, giving the dots more room to speak for themselves. The style often pairs well with fine lines or minimalist frameworks, adding depth without overwhelming the composition.<br><br>Creating a stippling tattoo takes time, focus, and an artist’s steady hand. Each area must be built slowly, allowing the shading to form naturally. It’s a process that requires patience and precision — making the final result all the more impressive.<br>Stippling tattoos work well on both small and large scales. A simple geometric piece might sit beautifully on a wrist or sternum, while a full sleeve can be created entirely from layered dotwork and patterning. The technique adapts to many placements, but the most popular areas include the forearms, thighs, back, and chest — anywhere the details can be appreciated.",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/06/Stippling-2.png",
+         "w": 432,
+         "h": 432,
+         "alt": "",
+         "dw": 432,
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br><br>This style is perfect for clients who value subtlety, craftsmanship, and timeless design. It speaks to lovers of balance, order, and visual harmony. Whether spiritual, mathematical, or symbolic, stippling tattoos offer a quiet power — where less truly becomes more.<br><br>A stippling tattoo is not just technique. It is precision turned into poetry — a slow, deliberate build toward something deeply beautiful and infinitely detailed.",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "unknown": []
+}

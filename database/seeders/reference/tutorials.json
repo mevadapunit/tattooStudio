@@ -1,0 +1,98 @@
+[
+    {
+        "id": 10,
+        "title": "Dashboard",
+        "title_description": "Overview of your Dashboard",
+        "category": "Getting Started",
+        "link": null,
+        "video": "uploads/tutorials/1791135704.mp4",
+        "video_duration": "1:39",
+        "sort": 1,
+        "created_at": "2026-10-04 10:41:44",
+        "updated_at": "2026-10-04 10:42:21"
+    },
+    {
+        "id": 11,
+        "title": "Banner",
+        "title_description": "How to use the Banner Tab",
+        "category": "Artist Profile",
+        "link": null,
+        "video": "uploads/tutorials/1791135827.mp4",
+        "video_duration": "3:23",
+        "sort": 2,
+        "created_at": "2026-10-04 10:43:47",
+        "updated_at": "2026-10-04 10:43:47"
+    },
+    {
+        "id": 12,
+        "title": "Carousel",
+        "title_description": "How to use the Carousel",
+        "category": "Artist Profile",
+        "link": null,
+        "video": "uploads/tutorials/1791135866.mp4",
+        "video_duration": "1:52",
+        "sort": 3,
+        "created_at": "2026-10-04 10:44:26",
+        "updated_at": "2026-10-04 10:44:26"
+    },
+    {
+        "id": 13,
+        "title": "Traveling",
+        "title_description": "Traveling and Convention Notification",
+        "category": "Artist Profile",
+        "link": null,
+        "video": "uploads/tutorials/1791135939.mp4",
+        "video_duration": "3:27",
+        "sort": 4,
+        "created_at": "2026-10-04 10:45:39",
+        "updated_at": "2026-10-04 10:45:39"
+    },
+    {
+        "id": 14,
+        "title": "Walk In",
+        "title_description": "How to manage a Walk In Customer",
+        "category": "Customers",
+        "link": null,
+        "video": "uploads/tutorials/1791137916.mp4",
+        "video_duration": "2:59",
+        "sort": 5,
+        "created_at": "2026-10-04 11:18:36",
+        "updated_at": "2026-10-04 11:18:52"
+    },
+    {
+        "id": 15,
+        "title": "Subscription",
+        "title_description": "Subscribing to TattooMe via ACH",
+        "category": "Artist Profile",
+        "link": null,
+        "video": "uploads/tutorials/1791138540.mp4",
+        "video_duration": "5:41",
+        "sort": 8,
+        "created_at": "2026-10-04 11:29:00",
+        "updated_at": "2026-10-04 11:29:00"
+    },
+    {
+        "id": 16,
+        "title": "Quote",
+        "title_description": "Customer and Artist Quote Interaction",
+        "category": "Customers",
+        "link": null,
+        "video": "uploads/tutorials/1791161639.mp4",
+        "video_duration": "14:21",
+        "sort": 8,
+        "created_at": "2026-10-04 17:53:59",
+        "updated_at": "2026-10-04 17:53:59"
+    },
+    {
+        "id": 17,
+        "title": "Artwork",
+        "title_description": "Uploading images",
+        "category": "Artist Profile",
+        "link": null,
+        "video": "uploads/tutorials/1791908585.mp4",
+        "video_duration": "4:00",
+        "sort": 6,
+        "created_at": "2026-10-13 09:23:05",
+        "updated_at": "2026-10-13 09:23:05"
+    }
+]

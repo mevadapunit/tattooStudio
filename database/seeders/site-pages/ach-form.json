@@ -1,0 +1,226 @@
+{
+ "path": "/ach-form",
+ "title": "ACH Form",
+ "docTitle": "ACH Form – Find Your Inspiration",
+ "hero": {
+  "title": "ACH Form",
+  "s": {
+   "backgroundColor": "rgb(103, 83, 233)",
+   "backgroundImage": "/wp-content/uploads/2025/02/Dark-Art-Photography.jpg",
+   "backgroundSize": "cover",
+   "backgroundPosition": "67% 31%",
+   "paddingTop": "100px",
+   "paddingLeft": "20px",
+   "paddingRight": "20px",
+   "color": "rgb(255, 255, 255)",
+   "overlay": "rgb(0, 0, 0)/0.6"
+  },
+  "ts": {
+   "color": "rgb(255, 255, 255)",
+   "fontFamily": "Yeseva One",
+   "fontSize": "60.8px",
+   "fontWeight": "400",
+   "lineHeight": "76.608px"
+  },
+  "h": 327
+ },
+ "blocks": [
+  {
+   "t": "h",
+   "l": 2,
+   "html": "TattooMe ACH Recurring Payment Authorization Form",
+   "s": {
+    "color": "rgb(13, 13, 13)",
+    "fontFamily": "Yeseva One",
+    "fontSize": "42px",
+    "fontWeight": "400",
+    "lineHeight": "48.006px",
+    "textAlign": "center"
+   },
+   "m": [
+    35,
+    35
+   ]
+  },
+  {
+   "t": "p",
+   "html": "\nBy signing this form, you authorize TattooMe, located at 623 W Pacific Coast Highway #H, Long Beach, CA 90806, to initiate recurring ACH debit entries to the bank account indicated below for payment of your TattooMe software subscription.\n",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "<strong>Billing Authorization</strong>",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "\nYou authorize TattooMe to charge your checking or savings account on a recurring monthly basis for your selected TattooMe subscription plan at the then-current monthly rate associated with your selected tier.\n\nCharges will be initiated on either the 1st or the 15th of each month, depending on your enrollment date.\n\nIf your subscription includes a promotional or trial period, your initial debit will occur after the trial period ends, followed by recurring monthly debits.\n",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "<strong>Change in Amount or Date</strong>",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "\nIf the amount or scheduled debit date changes, you will receive notice at least 10 days prior to the next scheduled debit. ",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "<strong>Cancellation / Revocation of Authorization</strong>",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "\nThis authorization will remain in effect until you cancel it. You may revoke this authorization by providing written notice at least 10 days prior to the next scheduled debit.\n\nCancellation requests must be submitted by email to info@tattoome.net\n\nor by mailing written notice to:\n\nTattooMe\n623 W Pacific Coast Highway #H\nLong Beach, CA 90806 ",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "widget",
+   "kind": "form",
+   "action": "/wp-content/themes/kubio/ach/ach-pdf-handler.php",
+   "fields": [
+    {
+     "name": "artist_name",
+     "type": "text",
+     "label": "",
+     "required": true
+    },
+    {
+     "name": "current_year",
+     "type": "text",
+     "label": "YYYY",
+     "required": true
+    },
+    {
+     "name": "website",
+     "type": "text",
+     "label": ""
+    },
+    {
+     "name": "billing_date",
+     "type": "select-one",
+     "label": "",
+     "required": true
+    },
+    {
+     "name": "address",
+     "type": "text",
+     "label": "",
+     "required": true
+    },
+    {
+     "name": "phone",
+     "type": "text",
+     "label": "999-999-9999",
+     "required": true
+    },
+    {
+     "name": "email",
+     "type": "email",
+     "label": "",
+     "required": true
+    },
+    {
+     "name": "account_type",
+     "type": "select-one",
+     "label": "",
+     "required": true
+    },
+    {
+     "name": "name_on_account",
+     "type": "text",
+     "label": "",
+     "required": true
+    },
+    {
+     "name": "bank_name",
+     "type": "text",
+     "label": "",
+     "required": true
+    },
+    {
+     "name": "account_number",
+     "type": "text",
+     "label": "",
+     "required": true
+    },
+    {
+     "name": "routing_number",
+     "type": "text",
+     "label": "9-digit routing number",
+     "required": true
+    },
+    {
+     "name": "bank_city_state",
+     "type": "text",
+     "label": "",
+     "required": true
+    },
+    {
+     "name": "ach_acknowledgment",
+     "type": "checkbox",
+     "label": "I authorize TattooMe to initiate recurring ACH debits from my bank account as described above.",
+     "required": true
+    }
+   ]
+  },
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 100,
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": []
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "unknown": []
+}

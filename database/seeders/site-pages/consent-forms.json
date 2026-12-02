@@ -1,0 +1,317 @@
+{
+ "path": "/consent-forms",
+ "title": "Consent Forms",
+ "docTitle": "Consent Forms – Find Your Inspiration",
+ "hero": {
+  "title": "Consent Forms",
+  "s": {
+   "backgroundColor": "rgb(103, 83, 233)",
+   "backgroundImage": "/wp-content/uploads/2025/02/Dark-Art-Photography.jpg",
+   "backgroundSize": "cover",
+   "backgroundPosition": "67% 31%",
+   "paddingTop": "100px",
+   "paddingLeft": "20px",
+   "paddingRight": "20px",
+   "color": "rgb(255, 255, 255)",
+   "overlay": "rgb(0, 0, 0)/0.6"
+  },
+  "ts": {
+   "color": "rgb(255, 255, 255)",
+   "fontFamily": "Yeseva One",
+   "fontSize": "60.8px",
+   "fontWeight": "400",
+   "lineHeight": "76.608px"
+  },
+  "h": 327
+ },
+ "blocks": [
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 100,
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 100,
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "p",
+         "html": "<br><strong>Digital Tattoo Consent: A Guide for Studio Compliance &amp; Efficiency</strong>",
+         "s": {
+          "textAlign": "justify"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br>Why Consent Matters",
+         "s": {
+          "textAlign": "justify"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br>Before the first drop of ink, collecting proper consent and client information is essential—not just for safety and professionalism but also to stay compliant with state and local laws. With digital tools, studios can streamline intake, protect data, and simplify day-to-day operations.<br><br><strong>Step 1:</strong> <strong>Collect Client Information</strong>",
+         "s": {
+          "textAlign": "justify"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br>Gather the following details for every client:<br>✔ Full legal name<br>✔ Date of birth<br>✔ Address<br>✔ Phone number<br>✔ Email address<br>",
+         "s": {
+          "textAlign": "justify"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br><strong>Pro Tip:</strong> Use a standardized digital intake form. Tools like <em>Tattoo</em>Me store this info securely and make it accessible for future visits.<br><br><strong>Step 2: Verify Identity</strong>",
+         "s": {
+          "textAlign": "justify"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br>To comply with legal standards:<br>✔ Check a valid, government-issued photo ID<br>✔ Confirm the ID isn’t expired<br>✔ Record the ID type and number",
+         "s": {
+          "textAlign": "justify"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br>With client permission, store a secure digital copy",
+         "s": {
+          "textAlign": "justify"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br><br><strong>Step 3: Screen for Health Issues</strong>",
+         "s": {
+          "textAlign": "justify"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br>Ask about:<br>✔ Medical conditions<br>✔ Current medications<br>✔ Allergies<br>✔ Skin sensitivities or conditions",
+         "s": {
+          "textAlign": "justify"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br><strong>Reminder:</strong> Update health info for returning clients at each session.",
+         "s": {
+          "textAlign": "justify"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br><strong>Benefits of Digital Health Forms:</strong><br>✔ Mandatory fields ensure complete responses<br>✔ Digital signatures confirm accuracy<br>✔ Auto-saving allows for quick future updates<br><br><strong>Step 4: Legal Documentation</strong>",
+         "s": {
+          "textAlign": "justify"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br>Keep your studio protected with clear, professional legal forms:<br>1️⃣Risk Disclosure<br>Explain:<br>✔ Infection risks<br>✔ Allergic reactions<br>✔ Healing complications<br>✔ Color retention variability<br>✔ Possible need for touch-ups",
+         "s": {
+          "textAlign": "justify"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br>2️⃣Liability Waivers<br>Should include:<br>✔ Risk acknowledgment<br>✔ Disclosure of health conditions<br>✔ Agreement to follow aftercare<br>✔ Aftercare Instructions",
+         "s": {
+          "textAlign": "justify"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br>Provide clear, written aftercare guidelines—digitally or printed. These not only promote proper healing but also serve as legal proof of due diligence.<br><strong>Bonus Tip:</strong> Platforms like <em>Tattoo</em>Me log client acknowledgments with time-stamped digital signatures for legal security.<br><strong><br>Step 5: Digital vs. Paper Forms</strong>",
+         "s": {
+          "textAlign": "justify"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br>Switching to digital forms has major advantages:",
+         "s": {
+          "textAlign": "justify"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br>Digital isn’t just convenient—it’s key to security and compliance.<br><br><strong><br>Step 6: Integrate with Studio Operations</strong>",
+         "s": {
+          "textAlign": "justify"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br>Look for digital tools that connect with:<br>✔ Appointment scheduling<br>✔ Deposit and payment systems<br>✔ SMS or Email Reminders<br>✔ Photo storage<br>✔ Sales and financial reporting<br>This ensures your entire workflow—from booking to consent to follow-up—is seamless.<br><br><strong>Step 7: Stay Legally Compliant</strong><br>State &amp; Local Laws<br>Each state has unique tattoo consent laws. In general:<br>✔ ID verification is mandatory for clients 18+<br>✔ Medical history and informed consent must be documented<br>✔ Health Department Standards<br>✔ Store records securely and accessibly<br>✔ Keep consent records for 2–7 years (depending on local regulations)<br>✔ Use searchable digital storage<br><br> <br><strong>Step 8: Keep Forms Up to Date</strong><br>✔ Routine Updates",
+         "s": {
+          "textAlign": "justify"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br>Regularly review and update forms to reflect changes in:<br>✔ Legal regulations<br>✔ Health and safety guidelines<br>✔ Studio policies",
+         "s": {
+          "textAlign": "justify"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br>Platforms like <em>Tattoo</em>Me can sync updates across all devices in real time.",
+         "s": {
+          "textAlign": "justify"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "Final Thoughts: Build a Smarter Studio<br>A digital consent system boosts efficiency, strengthens legal compliance, and enhances client trust. Here’s how to make it work for your studio:<br>Key Pillars of a Digital Consent System:<br>✔ <strong>Digital Form Integration</strong> – Eliminate paper clutter<br>✔ <strong>Secure Data Management</strong> – Protect client privacy<br>✔ <strong>Ongoing Compliance</strong> – Stay up-to-date with laws<br>✔ <strong>Operational Sync</strong> – Connect consent with scheduling, payments &amp; more<br>Studios that embrace digital tools see fewer no-shows, smoother intake, better legal coverage—and a more professional image.<br>",
+         "s": {
+          "textAlign": "justify"
+         },
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "unknown": []
+}

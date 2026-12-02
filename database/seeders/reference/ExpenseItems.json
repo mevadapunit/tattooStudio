@@ -1,0 +1,50 @@
+[
+    {
+        "id": 1,
+        "description": "Aftercare & Retail (aftercare products, merch, resale items)"
+    },
+    {
+        "id": 2,
+        "description": "Banking & Payment Fees (card processing, chargebacks, bank fees"
+    },
+    {
+        "id": 3,
+        "description": "Education & Training (seminars, courses, conferences"
+    },
+    {
+        "id": 4,
+        "description": "Equipment & Tools (machines, power supplies, lights, furniture"
+    },
+    {
+        "id": 5,
+        "description": "Marketing & Advertising (ads, promos, printing, sponsorships"
+    },
+    {
+        "id": 6,
+        "description": "Meals (Business"
+    },
+    {
+        "id": 7,
+        "description": "Professional Fees & Insurance (licenses, permits, insurance, legal, accounting"
+    },
+    {
+        "id": 8,
+        "description": "Shop Rent / Booth / Commission"
+    },
+    {
+        "id": 9,
+        "description": "Software & Subscriptions (booking, design apps, music, cloud storage"
+    },
+    {
+        "id": 10,
+        "description": "Supplies & Consumables (needles, gloves, paper towels, etc."
+    },
+    {
+        "id": 11,
+        "description": "Travel & Mileage (conventions, guest spots, parking, rideshare"
+    },
+    {
+        "id": 12,
+        "description": "Utilities & Internet / Phone"
+    }
+]

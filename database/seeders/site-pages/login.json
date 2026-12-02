@@ -1,0 +1,95 @@
+{
+ "path": "/login",
+ "title": "Login",
+ "docTitle": "Login – Find Your Inspiration",
+ "hero": {
+  "title": "Login",
+  "s": {
+   "backgroundColor": "rgb(103, 83, 233)",
+   "backgroundImage": "/wp-content/uploads/2025/02/Dark-Art-Photography.jpg",
+   "backgroundSize": "cover",
+   "backgroundPosition": "67% 31%",
+   "paddingTop": "100px",
+   "paddingLeft": "20px",
+   "paddingRight": "20px",
+   "color": "rgb(255, 255, 255)",
+   "overlay": "rgb(0, 0, 0)/0.6"
+  },
+  "ts": {
+   "color": "rgb(255, 255, 255)",
+   "fontFamily": "Yeseva One",
+   "fontSize": "60.8px",
+   "fontWeight": "400",
+   "lineHeight": "76.608px"
+  },
+  "h": 371
+ },
+ "blocks": [
+  {
+   "t": "p",
+   "html": "<br>\n<br>\n<br>\n    <br>\n    <br>\n    Login Options\n    \n\n",
+   "m": [
+    0,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "Admin Login",
+   "s": {
+    "color": "rgb(47, 124, 255)",
+    "fontWeight": "600",
+    "lineHeight": "24px"
+   },
+   "m": [
+    0,
+    15
+   ]
+  },
+  {
+   "t": "p",
+   "html": "Sales Login",
+   "s": {
+    "color": "rgb(47, 124, 255)",
+    "fontWeight": "600",
+    "lineHeight": "24px"
+   },
+   "m": [
+    0,
+    15
+   ]
+  },
+  {
+   "t": "p",
+   "html": "Artist Login",
+   "s": {
+    "color": "rgb(47, 124, 255)",
+    "fontWeight": "600",
+    "lineHeight": "24px"
+   },
+   "m": [
+    0,
+    15
+   ]
+  },
+  {
+   "t": "p",
+   "html": "Customer Login",
+   "s": {
+    "color": "rgb(47, 124, 255)",
+    "fontWeight": "600",
+    "lineHeight": "24px"
+   },
+   "m": [
+    0,
+    15
+   ]
+  }
+ ],
+ "unknown": [
+  "A.btn btn-danger btn-lg",
+  "A.btn btn-success btn-lg",
+  "A.btn btn-info btn-lg",
+  "A.btn btn-warning btn-lg"
+ ]
+}

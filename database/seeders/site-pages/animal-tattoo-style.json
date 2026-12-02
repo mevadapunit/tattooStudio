@@ -1,0 +1,147 @@
+{
+ "path": "/animal-tattoo-style",
+ "title": "Animal Tattoo Style",
+ "docTitle": "Animal Tattoo Style – Find Your Inspiration",
+ "hero": {
+  "title": "Animal Tattoo Style",
+  "s": {
+   "backgroundColor": "rgb(103, 83, 233)",
+   "backgroundImage": "/wp-content/uploads/2025/02/Dark-Art-Photography.jpg",
+   "backgroundSize": "cover",
+   "backgroundPosition": "67% 31%",
+   "paddingTop": "100px",
+   "paddingLeft": "20px",
+   "paddingRight": "20px",
+   "color": "rgb(255, 255, 255)",
+   "overlay": "rgb(0, 0, 0)/0.6"
+  },
+  "ts": {
+   "color": "rgb(255, 255, 255)",
+   "fontFamily": "Yeseva One",
+   "fontSize": "60.8px",
+   "fontWeight": "400",
+   "lineHeight": "76.608px"
+  },
+  "h": 327
+ },
+ "blocks": [
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 100,
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "p",
+         "html": "Animal tattoos are one of the most timeless and universally meaningful forms of body art. From ancient civilizations to modern pop culture, animals have always carried symbolic weight. They represent instincts, power, loyalty, freedom, transformation, and the deep connection between humanity and nature.",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/05/Animal-2.png",
+         "w": 432,
+         "h": 432,
+         "alt": "",
+         "dw": 432,
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br>The animal tattoo style is not defined by a single look. It stretches across realism, traditional, illustrative, blackwork, and neo-traditional approaches, adapting to the personality and message behind each creature. Whether bold and aggressive or soft and spiritual, animal tattoos speak a language that resonates across all cultures.<br><br>Each animal carries its own unique energy and meaning. Lions often symbolize courage, strength, and leadership. Wolves represent loyalty, wild nature, and pack mentality. Birds reflect freedom and the soul’s journey. Snakes speak to rebirth, transformation, and primal wisdom. Elephants stand for memory, family, and wisdom. From panthers to koi fish, each choice tells a story and connects the wearer to something larger than themselves.<br>Many clients choose animals that reflect parts of their own identity, spirit, or life path. Others select them as totems, guardians, or symbols of people they admire or have lost. A butterfly might represent transformation after hardship, while a bear could embody protection and raw strength.<br>",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/05/Animal-3.png",
+         "w": 432,
+         "h": 432,
+         "alt": "",
+         "dw": 432,
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br>This style offers incredible creative flexibility. Animal tattoos can be executed in photorealistic detail, capturing every hair and glint in the eye, or they can be highly stylized, with symbolic line work, abstract elements, or surreal surroundings. Artists may choose to focus on a single animal or blend multiple species into one design, especially in full sleeves, back pieces, or chest work.<br>Some artists incorporate natural habitats, sacred symbols, or cosmic backgrounds to deepen the narrative. Others lean into symmetry and geometry to give animal tattoos a sacred, almost divine feeling. Whether it is a coiled snake around the forearm or a soaring eagle across the chest, the body becomes a vessel for the creature’s energy.<br><br>Animal tattoos also carry cultural significance. In Native American traditions, animals are seen as spirit guides and messengers. In Eastern philosophy, creatures like the tiger, crane, and dragon are sacred symbols of balance and inner strength. Across Africa, Europe, and South America, animal figures have played central roles in myths, creation stories, and tribal markings. In every culture, animals are more than just animals. They are reflections of something eternal.<br><br>For clients looking for a design that is rich in symbolism and personal connection, animal tattoos are a powerful choice. They are timeless, versatile, and always meaningful. Whether wild or wise, fierce or gentle, the right animal can become a lifelong companion — forever etched in ink.",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 100,
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": []
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "unknown": []
+}

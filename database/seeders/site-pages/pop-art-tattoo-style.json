@@ -1,0 +1,114 @@
+{
+ "path": "/pop-art-tattoo-style",
+ "title": "Pop Art Tattoo Style",
+ "docTitle": "Pop Art Tattoo Style – Find Your Inspiration",
+ "hero": {
+  "title": "Pop Art Tattoo Style",
+  "s": {
+   "backgroundColor": "rgb(103, 83, 233)",
+   "backgroundImage": "/wp-content/uploads/2025/02/Dark-Art-Photography.jpg",
+   "backgroundSize": "cover",
+   "backgroundPosition": "67% 31%",
+   "paddingTop": "100px",
+   "paddingLeft": "20px",
+   "paddingRight": "20px",
+   "color": "rgb(255, 255, 255)",
+   "overlay": "rgb(0, 0, 0)/0.6"
+  },
+  "ts": {
+   "color": "rgb(255, 255, 255)",
+   "fontFamily": "Yeseva One",
+   "fontSize": "60.8px",
+   "fontWeight": "400",
+   "lineHeight": "76.608px"
+  },
+  "h": 327
+ },
+ "blocks": [
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 100,
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "p",
+         "html": "Pop Art tattoos are a vibrant celebration of bold color, graphic style, and cultural commentary. Inspired by the mid-20th century art movement led by figures like Roy Lichtenstein and Andy Warhol, this tattoo style transforms everyday images into high-impact statements. It’s playful, punchy, and packed with attitude — perfect for those who want their ink to stand out loud and clear.<br>This style is known for its comic book aesthetics, thick black outlines, bright flat colors, halftone dot patterns, and speech bubbles. It takes visual cues from mass media, advertisements, cartoons, and pop culture icons. Pop Art tattoos often feel like they’ve been pulled straight from a vintage comic strip or billboard and pasted onto the skin in technicolor.",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/06/PopArt-2.png",
+         "w": 432,
+         "h": 432,
+         "alt": "",
+         "dw": 432,
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br><br>Common subjects include dramatic portraits, pin-up girls, pop icons, exploding text, candy wrappers, retro products, comic panels, and cartoonish expressions. Many designs feature phrases like “WOW,” “BOOM,” or “LOVE” in bold lettering, emphasizing emotion and energy. Some tattoos even mimic the printed textures of classic comics, using dot shading and exaggerated linework to recreate the style faithfully.<br>Color is central to Pop Art tattoos. Artists use high-saturation primary colors — red, blue, yellow — along with black and white for contrast. These tattoos are made to pop. Everything is exaggerated, clean, and graphic, with no subtlety and no blending. The result is a piece that catches the eye immediately and feels alive with motion and character.<br><br>Though the style looks fun and simple, it requires sharp precision. Each line must be crisp, each shape balanced, and the color perfectly flat. The challenge lies in controlling the clean contrast while still delivering a powerful visual hit.<br>Pop Art tattoos are typically done on visible and flat areas like the arm, forearm, calf, or thigh. They work great as individual pieces or as part of larger compositions that mix text and imagery, like a collage or sleeve of visual sound bites.",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/06/PopArt-3.png",
+         "w": 432,
+         "h": 432,
+         "alt": "",
+         "dw": 432,
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br><br>This style is perfect for anyone who loves art history, comic culture, retro aesthetics, or bold personal expression. It’s fun, fearless, and a little rebellious — exactly like the movement it was born from.<br><br>A Pop Art tattoo is not just a design. It’s a statement. A flash of irony, nostalgia, and style that turns the skin into a living billboard of bold emotion and unforgettable imagery.",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "unknown": []
+}

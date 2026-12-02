@@ -1,0 +1,176 @@
+{
+ "path": "/aftercare-2",
+ "title": "Tattoo After Care Guide",
+ "docTitle": "Tattoo After Care Guide – Find Your Inspiration",
+ "hero": {
+  "title": "Tattoo After Care Guide",
+  "s": {
+   "backgroundColor": "rgb(103, 83, 233)",
+   "backgroundImage": "/wp-content/uploads/2025/02/Dark-Art-Photography.jpg",
+   "backgroundSize": "cover",
+   "backgroundPosition": "67% 31%",
+   "paddingTop": "100px",
+   "paddingLeft": "20px",
+   "paddingRight": "20px",
+   "color": "rgb(255, 255, 255)",
+   "overlay": "rgb(0, 0, 0)/0.6"
+  },
+  "ts": {
+   "color": "rgb(255, 255, 255)",
+   "fontFamily": "Yeseva One",
+   "fontSize": "60.8px",
+   "fontWeight": "400",
+   "lineHeight": "76.608px"
+  },
+  "h": 327
+ },
+ "blocks": [
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 100,
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 100,
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "p",
+         "html": "Proper tattoo aftercare is essential for vibrant results and a healthy healing process. Follow this step-by-step guide to protect your ink and avoid complications<br>",
+         "s": {
+          "textAlign": "justify"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "video",
+         "dw": 1092,
+         "dh": 617,
+         "src": "/wp-content/uploads/2025/04/TattooAftercare.mp4",
+         "controls": true,
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br>📅 Healing Timeline: What to Do &amp; When<br>🕒 <strong>First 2–10 Hours</strong><br>✅Keep the bandage on as directed by your artist.<br>✅When removing it, wash your hands thoroughly.<br>✅Gently clean the tattoo with fragrance-free antibacterial soap (e.g., <strong>Dial Gold®</strong>).<br>✅Pat dry with a paper towel and let it air dry for 10–15 minutes.<br>✅Apply a thin layer of ointment (e.g., <strong>A+D®</strong>).<br>💡 Some fluid and excess ink is normal — don’t panic!<br><br>⏰ <strong>First 48 Hours</strong><br>📍Clean your tattoo 2–3 times a day using lukewarm water and fragrance-free soap.<br>📍Apply a thin layer of ointment after each cleaning.<br>",
+         "s": {
+          "textAlign": "justify"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<strong>Avoid</strong>:<br>🔹Soaking the tattoo (baths, swimming).<br>🔹Tight or abrasive clothing.<br>🔹Direct sunlight.<br>🔹Sleeping on the tattooed area.<br><br>📆 <strong>Weeks 1–4</strong><br>✔ Switch to an <strong>unscented lotion</strong> once peeling begins (usually Day 3).<br>✔ Wash the tattoo once daily and moisturize 1–2 times a day.<br>✔ Keep the area clean, moisturized, and out of the sun.<br>",
+         "s": {
+          "textAlign": "justify"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<strong>Normal signs of healing</strong> include:<br>1️⃣Light scabbing or flaking.<br>2️⃣Mild itching.<br>3️⃣A dull appearance as the tattoo settles.<br><br>🧼 Step-by-Step Cleaning Instructions<br>How to Clean Your Tattoo<br>✔ Wash your hands thoroughly with antibacterial soap.<br>✔ Clean the tattoo gently with lukewarm water and fragrance-free soap.<br>✔ Pat dry with a clean paper towel.<br>✔ Let the tattoo air dry completely before applying any product.<br>✨ Be gentle. Don’t scrub or soak the area.<br><br>💧 Moisturizing Timeline",
+         "s": {
+          "textAlign": "justify"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/04/aftercare1.png",
+         "w": 1048,
+         "h": 228,
+         "alt": "",
+         "dw": 1048,
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br>DUse a small amount (about the size of a grain of rice). Too much can clog pores and delay healing.<br><br>🚫 What to Avoid<br>✔ Heavy sweating or intense workouts.<br>✔ Direct water pressure during showers.<br>✔ Pools, hot tubs, oceans, or lakes.<br>✔ Makeup or cosmetic products on the tattoo.<br>✔ Picking or scratching scabs.<br>✔ Harsh chemicals or exfoliants.<br><br>📲 Enhance Aftercare with Online Resources<br>Add value with QR codes on your printed guides! Link to:<br>Video tutorials<br>FAQs<br>💡 73% of clients use supplemental resources — studios that offer them report a <strong>28% increase in client satisfaction</strong>.<br><br>Let your new tattoo heal beautifully with proper care from Day 1. For any questions, consult your artist or visit <a href=\"/aftercare-2\" style=\"color:rgb(47, 124, 255);text-decoration:none;font-weight:600\">TattooMe Aftercare</a> for more resources.<br>",
+         "s": {
+          "textAlign": "justify"
+         },
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "unknown": []
+}

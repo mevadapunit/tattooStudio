@@ -1,0 +1,4521 @@
+{
+ "path": "/ink-lover",
+ "title": "Ink Lover",
+ "docTitle": "Ink Lover – Find Your Inspiration",
+ "hero": {
+  "title": "Ink Lover",
+  "s": {
+   "backgroundColor": "rgb(103, 83, 233)",
+   "backgroundImage": "/wp-content/uploads/2025/02/Dark-Art-Photography.jpg",
+   "backgroundSize": "cover",
+   "backgroundPosition": "67% 31%",
+   "paddingTop": "100px",
+   "paddingLeft": "20px",
+   "paddingRight": "20px",
+   "color": "rgb(255, 255, 255)",
+   "overlay": "rgb(0, 0, 0)/0.6"
+  },
+  "ts": {
+   "color": "rgb(255, 255, 255)",
+   "fontFamily": "Yeseva One",
+   "fontSize": "60.8px",
+   "fontWeight": "400",
+   "lineHeight": "76.608px"
+  },
+  "h": 327
+ },
+ "blocks": [
+  {
+   "t": "section",
+   "boxed": true,
+   "s": {
+    "backgroundColor": "rgba(13, 13, 13, 0.05)"
+   },
+   "pull": -150,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "backgroundColor": "rgb(255, 255, 255)",
+      "borderRadius": "6px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 33.3,
+       "s": {
+        "paddingTop": "30px",
+        "paddingBottom": "30px",
+        "paddingLeft": "30px",
+        "paddingRight": "30px"
+       },
+       "pad": 0,
+       "align": "center",
+       "c": [
+        {
+         "t": "icon",
+         "svg": "<svg version=\"1.1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" viewBox=\"0 0 2048 1896.0833\"><path d=\"M960 0l960 384v128h-128q0 26-20.5 45t-48.5 19H197q-28 0-48.5-19T128 512H0V384zM256 640h256v768h128V640h256v768h128V640h256v768h128V640h256v768h59q28 0 48.5 19t20.5 45v64H128v-64q0-26 20.5-45t48.5-19h59V640zm1595 960q28 0 48.5 19t20.5 45v128H0v-128q0-26 20.5-45t48.5-19h1782z\"></path></svg>",
+         "size": 40,
+         "h": 37,
+         "color": "rgb(241, 124, 32)",
+         "box": {
+          "borderRadius": "300px",
+          "padding": "20px"
+         },
+         "align": "center",
+         "mb": 10,
+         "m": [
+          0,
+          10
+         ]
+        },
+        {
+         "t": "h",
+         "l": 5,
+         "html": "<a href=\"/ink-lover#Tattoo-Education\" style=\"color:rgb(47, 124, 255);text-decoration:none;font-weight:600;font-family:Josefin Sans\">Tattoo Education</a>",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontFamily": "Yeseva One",
+          "fontSize": "18px",
+          "fontWeight": "400",
+          "lineHeight": "25.2px",
+          "letterSpacing": "1px",
+          "textTransform": "uppercase"
+         },
+         "m": [
+          0,
+          10
+         ]
+        },
+        {
+         "t": "p",
+         "html": "Become well educated on ALL things Tattoo: From Picking the Right Design and Artist to Maintaining your Art",
+         "s": {
+          "lineHeight": "24px"
+         },
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "t": "col",
+       "w": 33.3,
+       "s": {
+        "paddingTop": "30px",
+        "paddingBottom": "30px",
+        "paddingLeft": "30px",
+        "paddingRight": "30px"
+       },
+       "pad": 0,
+       "align": "center",
+       "c": [
+        {
+         "t": "icon",
+         "svg": "<svg version=\"1.1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" viewBox=\"0 0 2048 1896.0833\"><path d=\"M1024 512H640v384h384V512zm128 640v128H512v-128h640zm0-768v640H512V384h640zm640 768v128h-512v-128h512zm0-256v128h-512V896h512zm0-256v128h-512V640h512zm0-256v128h-512V384h512zM256 1344V384H128v960q0 26 19 45t45 19 45-19 19-45zm1664 0V256H384v1088q0 33-11 64h1483q26 0 45-19t19-45zm128-1216v1216q0 80-56 136t-136 56H192q-80 0-136-56T0 1344V256h256V128h1792z\"></path></svg>",
+         "size": 40,
+         "h": 37,
+         "color": "rgb(47, 124, 255)",
+         "box": {
+          "borderRadius": "300px",
+          "padding": "20px"
+         },
+         "align": "center",
+         "mb": 10,
+         "m": [
+          0,
+          10
+         ]
+        },
+        {
+         "t": "h",
+         "l": 5,
+         "html": "<a href=\"/ink-lover#news\" style=\"color:rgb(47, 124, 255);text-decoration:none;font-weight:600;font-family:Josefin Sans\"></a><a href=\"/ink-lover#LATEST-NEWS\" style=\"color:rgb(47, 124, 255);text-decoration:none;font-weight:600;font-family:Josefin Sans\">Tattoo Trends And News</a>",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontFamily": "Yeseva One",
+          "fontSize": "18px",
+          "fontWeight": "400",
+          "lineHeight": "25.2px",
+          "letterSpacing": "1px",
+          "textTransform": "uppercase"
+         },
+         "href": "/ink-lover#news",
+         "m": [
+          0,
+          10
+         ]
+        },
+        {
+         "t": "p",
+         "html": "Get the Latest News and Trends in the Tattoo World",
+         "s": {
+          "lineHeight": "24px"
+         },
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "t": "col",
+       "w": 33.3,
+       "s": {
+        "paddingTop": "30px",
+        "paddingBottom": "30px",
+        "paddingLeft": "30px",
+        "paddingRight": "30px"
+       },
+       "pad": 0,
+       "align": "center",
+       "c": [
+        {
+         "t": "icon",
+         "svg": "<svg version=\"1.1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1500 1500\">\n\n<path d=\"M750 0c-414.209 0-750 335.791-750 750s335.791 750 750 750 750-335.791 750-750c-0.555-413.985-336.015-749.445-750-750zM1262.7 276.060c-53.010 22.125-107.67 40.036-163.485 53.596-33.404-96.541-89.596-183.615-163.815-253.815 125.64 34.92 239.010 104.265 327.3 200.221v0zM775.274 420.33c98.205-1.245 196.065-11.865 292.245-31.68 34.036 109.17 51.976 222.735 53.265 337.080h-345.51v-305.399zM775.274 369.779v-316.86c113.265 14.49 212.355 124.38 275.399 287.536-90.69 18.24-182.895 28.065-275.399 29.325zM724.726 52.92v316.86c-92.49-1.14-184.68-10.846-275.399-28.995 63.029-163.815 162.135-273.375 275.399-287.865zM724.726 420.33v303.375h-345.51c1.291-114.346 19.23-227.895 53.265-337.080 96.12 20.505 193.98 31.8 292.245 33.705zM328.32 723.705h-276.404c5.19-148.8 58.005-292.005 150.675-408.541 58.515 26.476 119.19 47.895 181.351 64.050-35.19 111.87-53.925 228.255-55.62 345.51v-1.020zM328.32 774.27c1.589 117.601 20.325 234.33 55.62 346.515-62.084 15.27-122.745 35.791-181.351 61.351-92.67-116.536-145.485-259.74-150.675-408.541l276.404 0.675zM379.214 774.27h345.51v303.375c-98.205 1.245-196.065 11.865-292.245 31.68-33.735-108.209-51.675-220.709-53.265-334.050v-1.005zM724.726 1130.221v316.86c-113.265-14.49-212.355-124.38-275.399-287.536 90.69-18.255 182.895-28.065 275.399-29.325zM775.274 1447.080v-316.86c92.49 1.14 184.68 10.846 275.399 28.995-63.029 163.815-162.135 273.375-275.399 287.865zM775.274 1079.67v-303.375h345.51c-1.291 114.346-19.23 227.895-53.265 337.080-96.12-20.505-193.98-31.8-292.245-33.705zM1171.68 776.295h276.404c-5.19 148.8-58.005 292.005-150.675 408.541-58.515-26.476-119.19-47.911-181.351-64.050 35.19-111.87 53.925-228.255 55.62-345.51v1.020zM1171.68 725.73c-1.529-117.825-20.265-234.795-55.62-347.19 62.084-15.27 122.745-35.791 181.351-61.351 92.67 116.536 145.485 259.74 150.675 408.541h-276.404zM564.601 75.839c-74.25 69.976-130.56 156.81-164.161 253.14-55.815-13.56-110.476-31.471-163.485-53.596 88.485-95.76 201.976-164.88 327.645-199.545zM236.971 1221.916c53.010-22.125 107.67-40.050 163.485-53.596 33.209 97.305 89.55 185.101 164.161 255.839-125.76-34.86-239.25-104.205-327.645-200.221v-2.024zM935.399 1424.161c74.295-70.080 130.605-157.020 164.161-253.485 55.815 13.545 110.476 31.471 163.485 53.596-88.44 95.895-201.93 165.135-327.645 199.89z\"></path>\n</svg>",
+         "size": 40,
+         "h": 40,
+         "color": "rgb(47, 124, 255)",
+         "box": {
+          "borderRadius": "300px",
+          "padding": "20px"
+         },
+         "align": "center",
+         "mb": 10,
+         "m": [
+          0,
+          10
+         ]
+        },
+        {
+         "t": "h",
+         "l": 5,
+         "html": "<a href=\"/ink-lover#news\" style=\"color:rgb(47, 124, 255);text-decoration:none;font-weight:600;font-family:Josefin Sans\"></a><a href=\"/ink-lover#Tattoo-Community\" style=\"color:rgb(47, 124, 255);text-decoration:none;font-weight:600;font-family:Josefin Sans\">Tattoo Community</a>",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontFamily": "Yeseva One",
+          "fontSize": "18px",
+          "fontWeight": "400",
+          "lineHeight": "25.2px",
+          "letterSpacing": "1px",
+          "textTransform": "uppercase"
+         },
+         "href": "/ink-lover#news",
+         "m": [
+          0,
+          10
+         ]
+        },
+        {
+         "t": "p",
+         "html": "Explore with fellow Tattoo lovers Ideas and living with great Art on your body",
+         "s": {
+          "lineHeight": "24px"
+         },
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "t": "col",
+       "w": 33.3,
+       "s": {
+        "paddingTop": "30px",
+        "paddingBottom": "30px",
+        "paddingLeft": "30px",
+        "paddingRight": "30px"
+       },
+       "pad": 0,
+       "align": "center",
+       "c": [
+        {
+         "t": "icon",
+         "svg": "<svg version=\"1.1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" viewBox=\"0 0 1611.2499 1896.0833\"><path d=\"M1468 380q28 28 48 76t20 88v1152q0 40-28 68t-68 28H96q-40 0-68-28t-28-68V96q0-40 28-68T96 0h896q40 0 88 20t76 48zm-444-244v376h376q-10-29-22-41l-313-313q-12-12-41-22zm384 1528V640H992q-40 0-68-28t-28-68V128H128v1536h1280zM768 768q52 0 90 38t38 90v384q0 52-38 90t-90 38H384q-52 0-90-38t-38-90V896q0-52 38-90t90-38h384zm492 2q20 8 20 30v576q0 22-20 30-8 2-12 2-14 0-23-9l-265-266v-90l265-266q9-9 23-9 4 0 12 2z\"></path></svg>",
+         "size": 34,
+         "h": 40,
+         "color": "rgb(78, 186, 154)",
+         "box": {
+          "borderRadius": "300px",
+          "padding": "20px"
+         },
+         "align": "center",
+         "mb": 10,
+         "m": [
+          0,
+          10
+         ]
+        },
+        {
+         "t": "h",
+         "l": 5,
+         "html": "<a href=\"/ink-lover#Celebrity\" style=\"color:rgb(47, 124, 255);text-decoration:none;font-weight:600;font-family:Josefin Sans\">Celebrity &amp; Pop Culture</a>",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontFamily": "Yeseva One",
+          "fontSize": "18px",
+          "fontWeight": "400",
+          "lineHeight": "25.2px",
+          "letterSpacing": "1px",
+          "textTransform": "uppercase"
+         },
+         "m": [
+          0,
+          10
+         ]
+        },
+        {
+         "t": "p",
+         "html": "Stay in touch with your favorite Celebrity and what inspired them",
+         "s": {
+          "lineHeight": "24px"
+         },
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "t": "col",
+       "w": 33.3,
+       "s": {
+        "paddingTop": "30px",
+        "paddingBottom": "30px",
+        "paddingLeft": "30px",
+        "paddingRight": "30px"
+       },
+       "pad": 0,
+       "align": "center",
+       "c": [
+        {
+         "t": "icon",
+         "svg": "<svg version=\"1.1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1500 1500\">\n\n<path d=\"M462.891 916.992c0 0 2.93-84.961 20.508-111.328s38.086-46.875 64.453-61.523c26.367-11.719 43.945-17.578 64.453-29.297 0 0 5.859-2.93 11.719-5.859 17.578-11.719 49.805-32.227 52.734-52.734 0-20.508 0-20.508 0-32.227 0-8.789-5.859-32.227-8.789-38.086-8.789-17.578-20.508-5.859-26.367-29.297 0-5.859-2.93-38.086 0-41.016 0-5.859 5.859-8.789 5.859-8.789s0-17.578 0-26.367c0-5.859 0-41.016 14.648-61.523 17.578-20.508 23.438-35.156 84.961-35.156 58.594 2.93 67.383 20.508 79.102 35.156 11.719 20.508 14.648 58.594 14.648 84.961 0 5.859 5.859-5.859 5.859 11.719 2.93 8.789 0 29.297 0 41.016-2.93 23.438-17.578 8.789-26.367 32.227-2.93 11.719-2.93 26.367 0 43.945 0 17.578 0 23.438 11.719 38.086 8.789 14.648 23.438 26.367 49.805 38.086h2.93c29.297 11.719 55.664 20.508 79.102 38.086s29.297 23.438 38.086 41.016c5.859 17.578 11.719 61.523 11.719 76.172 2.93 17.578 5.859 38.086 5.859 38.086s5.859-35.156 26.367-49.805c20.508-17.578 23.438-20.508 49.805-32.227 23.438-11.719 20.508-5.859 46.875-20.508s35.156-20.508 41.016-29.297c5.859-8.789 8.789-23.438 2.93-32.227s-5.859-20.508-17.578-26.367c-14.648-11.719-11.719-32.227-20.508-38.086s-14.648-8.789-14.648-17.578c-2.93-11.719-5.859-23.438-2.93-46.875 2.93-20.508 2.93-11.719 5.859-20.508s5.859-32.227 8.789-43.945c5.859-8.789 8.789-23.438 17.578-32.227s29.297-32.227 73.242-38.086c26.367-2.93 43.945 0 64.453 5.859 23.438 8.789 49.805 41.016 55.664 58.594s5.859 26.367 5.859 41.016c0 2.93 0 8.789 0 23.438 0 5.859 5.859 11.719-2.93 55.664-5.859 14.648-5.859 20.508-20.508 32.227-8.789 5.859-11.719 20.508-20.508 26.367-11.719 8.789-8.789 23.438-5.859 38.086s11.719 14.648 26.367 23.438c14.648 8.789 87.891 41.016 108.398 70.313 17.578 29.297 43.945 43.945 49.805 128.906 5.859 29.297 2.93 35.156 2.93 67.383s2.93 38.086 2.93 67.383h-483.398c0 0-8.789-96.68-17.578-82.031-11.719 14.648-26.367 84.961-26.367 84.961h-477.539c0 0-14.648-70.313-20.508-84.961-5.859-8.789-11.719 84.961-11.719 84.961h-465.82c0 0 2.93-38.086 5.859-58.594 2.93-32.227 2.93-70.313 11.719-99.609 8.789-32.227 8.789-46.875 26.367-64.453 20.508-14.648 32.227-26.367 46.875-35.156 26.367-11.719 64.453-41.016 38.086-111.328-20.508-46.875 2.93-117.188 29.297-158.203 26.367-38.086 38.086-70.313 93.75-70.313s96.68 61.523 108.398 102.539c8.789 43.945 14.648 96.68 2.93 134.766-14.648 43.945 0 67.383 61.523 99.609 23.438 11.719 32.227 49.805 38.086 61.523z\"></path>\n</svg>",
+         "size": 40,
+         "h": 40,
+         "color": "rgb(78, 186, 154)",
+         "box": {
+          "borderRadius": "300px",
+          "padding": "20px"
+         },
+         "align": "center",
+         "mb": 10,
+         "m": [
+          0,
+          10
+         ]
+        },
+        {
+         "t": "h",
+         "l": 5,
+         "html": "<a href=\"/ink-lover#Cultural\" style=\"color:rgb(47, 124, 255);text-decoration:none;font-weight:600;font-family:Josefin Sans\">Cultural &amp; Spiritual Tattoos</a>",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontFamily": "Yeseva One",
+          "fontSize": "18px",
+          "fontWeight": "400",
+          "lineHeight": "25.2px",
+          "letterSpacing": "1px",
+          "textTransform": "uppercase"
+         },
+         "m": [
+          0,
+          10
+         ]
+        },
+        {
+         "t": "p",
+         "html": "Learn about the Meanings of different Tattoo Art and Styles from around the World",
+         "s": {
+          "lineHeight": "24px"
+         },
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "t": "col",
+       "w": 33.3,
+       "s": {
+        "paddingTop": "30px",
+        "paddingBottom": "30px",
+        "paddingLeft": "30px",
+        "paddingRight": "30px"
+       },
+       "pad": 0,
+       "align": "center",
+       "c": [
+        {
+         "t": "icon",
+         "svg": "<svg version=\"1.1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" viewBox=\"0 0 1920 1896.0833\"><path d=\"M896 1408l336-384H464l-336 384h768zM1909 331q15 34 9.5 71.5T1888 468L992 1492q-38 44-96 44H128q-38 0-69.5-20.5T11 1461q-15-34-9.5-71.5T32 1324L928 300q38-44 96-44h768q38 0 69.5 20.5T1909 331z\"></path></svg>",
+         "size": 40,
+         "h": 40,
+         "color": "rgb(78, 186, 154)",
+         "box": {
+          "borderRadius": "300px",
+          "padding": "20px"
+         },
+         "align": "center",
+         "mb": 10,
+         "m": [
+          0,
+          10
+         ]
+        },
+        {
+         "t": "h",
+         "l": 5,
+         "html": "<a href=\"/ink-lover#Removal\" style=\"color:rgb(47, 124, 255);text-decoration:none;font-weight:600;font-family:Josefin Sans\">Tattoo Removal &amp; Cover-Ups</a>",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontFamily": "Yeseva One",
+          "fontSize": "18px",
+          "fontWeight": "400",
+          "lineHeight": "25.2px",
+          "letterSpacing": "1px",
+          "textTransform": "uppercase"
+         },
+         "m": [
+          0,
+          10
+         ]
+        },
+        {
+         "t": "p",
+         "html": "What to do and what are your options for fixing an unfortunate Tattoo",
+         "s": {
+          "lineHeight": "24px"
+         },
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 80,
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "hr",
+         "color": "rgb(47, 124, 255)",
+         "thick": 3,
+         "widthPct": 50,
+         "icon": {
+          "svg": "<svg version=\"1.1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" viewBox=\"0 0 2048 1896.0833\"><path d=\"M960 0l960 384v128h-128q0 26-20.5 45t-48.5 19H197q-28 0-48.5-19T128 512H0V384zM256 640h256v768h128V640h256v768h128V640h256v768h128V640h256v768h59q28 0 48.5 19t20.5 45v64H128v-64q0-26 20.5-45t48.5-19h59V640zm1595 960q28 0 48.5 19t20.5 45v128H0v-128q0-26 20.5-45t48.5-19h1782z\"></path></svg>",
+          "size": 50,
+          "h": 46,
+          "color": "rgb(47, 124, 255)"
+         },
+         "gap": 10,
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "h",
+         "l": 2,
+         "html": "<span id=\"Tattoo-Education\" style=\"color:rgb(47, 124, 255);font-weight:600;font-family:Josefin Sans\">Tattoo Education</span>",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontFamily": "Yeseva One",
+          "fontSize": "48px",
+          "fontWeight": "400",
+          "lineHeight": "54.864px"
+         },
+         "id": "Tattoo-Education",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "We are here to educate you on EVERYTHING relating to Tattoos.  This category will be always evolving and expanding.",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontSize": "19.2px",
+          "fontWeight": "400",
+          "lineHeight": "28.8px"
+         },
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 33.3,
+       "s": {
+        "backgroundColor": "rgba(204, 204, 204, 0.2)",
+        "borderRadius": "6px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2026/04/tattoo_journey_540x540.png",
+         "w": 540,
+         "h": 540,
+         "alt": "",
+         "dw": 344,
+         "radius": "6px",
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "row",
+         "justify": "center",
+         "items": "stretch",
+         "gap": 0,
+         "c": [
+          {
+           "t": "col",
+           "w": 100,
+           "s": {
+            "paddingTop": "30px",
+            "paddingBottom": "30px",
+            "paddingLeft": "30px",
+            "paddingRight": "30px"
+           },
+           "pad": 0,
+           "align": "left",
+           "c": [
+            {
+             "t": "h",
+             "l": 4,
+             "html": "<strong>#1 Resource For Answers to the Most Common Questions For Tattoo Customers</strong>",
+             "s": {
+              "color": "rgb(13, 13, 13)",
+              "fontFamily": "Yeseva One",
+              "fontSize": "22.4px",
+              "fontWeight": "400",
+              "lineHeight": "31.36px"
+             },
+             "m": [
+              0,
+              20
+             ]
+            },
+            {
+             "t": "buttons",
+             "items": [
+              {
+               "label": "Read more",
+               "icon": {
+                "svg": "<svg version=\"1.1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" viewBox=\"0 0 512 545.5\"><path d=\"M145.5 108.5l168 168L325 288l-11.5 11.5-168 168-22.5-23L279.5 288 123 131.5zm112 0l168 168L437 288l-11.5 11.5-168 168-22.5-23L391.5 288 235 131.5z\"></path></svg>",
+                "size": 15,
+                "h": 16,
+                "color": "rgb(153, 153, 153)"
+               },
+               "iconAfter": true,
+               "href": "/faq",
+               "target": "_blank",
+               "s": {
+                "color": "rgb(153, 153, 153)",
+                "fontWeight": "600",
+                "lineHeight": "24px"
+               }
+              }
+             ],
+             "align": "normal",
+             "link": true,
+             "m": [
+              0,
+              0
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "t": "col",
+       "w": 33.3,
+       "s": {
+        "backgroundColor": "rgba(204, 204, 204, 0.2)",
+        "borderRadius": "6px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/04/Education_TattooAging.png",
+         "w": 540,
+         "h": 540,
+         "alt": "",
+         "dw": 344,
+         "radius": "6px",
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "row",
+         "justify": "center",
+         "items": "stretch",
+         "gap": 0,
+         "c": [
+          {
+           "t": "col",
+           "w": 100,
+           "s": {
+            "paddingTop": "30px",
+            "paddingBottom": "30px",
+            "paddingLeft": "30px",
+            "paddingRight": "30px"
+           },
+           "pad": 0,
+           "align": "left",
+           "c": [
+            {
+             "t": "h",
+             "l": 4,
+             "html": "How long do tattoos last?",
+             "s": {
+              "color": "rgb(13, 13, 13)",
+              "fontFamily": "Yeseva One",
+              "fontSize": "22.4px",
+              "fontWeight": "400",
+              "lineHeight": "31.36px"
+             },
+             "m": [
+              0,
+              20
+             ]
+            },
+            {
+             "t": "buttons",
+             "items": [
+              {
+               "label": "Read more",
+               "icon": {
+                "svg": "<svg version=\"1.1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" viewBox=\"0 0 512 545.5\"><path d=\"M145.5 108.5l168 168L325 288l-11.5 11.5-168 168-22.5-23L279.5 288 123 131.5zm112 0l168 168L437 288l-11.5 11.5-168 168-22.5-23L391.5 288 235 131.5z\"></path></svg>",
+                "size": 15,
+                "h": 16,
+                "color": "rgb(153, 153, 153)"
+               },
+               "iconAfter": true,
+               "href": "/how-long-does-tattoo-removal-take",
+               "target": "_blank",
+               "s": {
+                "color": "rgb(153, 153, 153)",
+                "fontWeight": "600",
+                "lineHeight": "24px"
+               }
+              }
+             ],
+             "align": "normal",
+             "link": true,
+             "m": [
+              0,
+              0
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "t": "col",
+       "w": 33.3,
+       "s": {
+        "backgroundColor": "rgba(204, 204, 204, 0.2)",
+        "borderRadius": "6px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/04/Education_ScienceBehindInk.png",
+         "w": 540,
+         "h": 540,
+         "alt": "",
+         "dw": 344,
+         "radius": "6px",
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "row",
+         "justify": "center",
+         "items": "stretch",
+         "gap": 0,
+         "c": [
+          {
+           "t": "col",
+           "w": 100,
+           "s": {
+            "paddingTop": "30px",
+            "paddingBottom": "30px",
+            "paddingLeft": "30px",
+            "paddingRight": "30px"
+           },
+           "pad": 0,
+           "align": "left",
+           "c": [
+            {
+             "t": "h",
+             "l": 4,
+             "html": "The science behind tattoo ink and how it affects the skin",
+             "s": {
+              "color": "rgb(13, 13, 13)",
+              "fontFamily": "Yeseva One",
+              "fontSize": "22.4px",
+              "fontWeight": "400",
+              "lineHeight": "31.36px"
+             },
+             "m": [
+              0,
+              20
+             ]
+            },
+            {
+             "t": "buttons",
+             "items": [
+              {
+               "label": "Read more",
+               "icon": {
+                "svg": "<svg version=\"1.1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" viewBox=\"0 0 512 545.5\"><path d=\"M145.5 108.5l168 168L325 288l-11.5 11.5-168 168-22.5-23L279.5 288 123 131.5zm112 0l168 168L437 288l-11.5 11.5-168 168-22.5-23L391.5 288 235 131.5z\"></path></svg>",
+                "size": 15,
+                "h": 16,
+                "color": "rgb(153, 153, 153)"
+               },
+               "iconAfter": true,
+               "href": "/the-science-behind-tattoo-ink",
+               "target": "_blank",
+               "s": {
+                "color": "rgb(153, 153, 153)",
+                "fontWeight": "600",
+                "lineHeight": "24px"
+               }
+              }
+             ],
+             "align": "normal",
+             "link": true,
+             "m": [
+              0,
+              0
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "t": "col",
+       "w": 33.3,
+       "s": {
+        "backgroundColor": "rgba(204, 204, 204, 0.2)",
+        "borderRadius": "6px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/04/Education_CulutralInfluences.png",
+         "w": 540,
+         "h": 540,
+         "alt": "",
+         "dw": 344,
+         "radius": "6px",
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "row",
+         "justify": "center",
+         "items": "stretch",
+         "gap": 0,
+         "c": [
+          {
+           "t": "col",
+           "w": 100,
+           "s": {
+            "paddingTop": "30px",
+            "paddingBottom": "30px",
+            "paddingLeft": "30px",
+            "paddingRight": "30px"
+           },
+           "pad": 0,
+           "align": "left",
+           "c": [
+            {
+             "t": "h",
+             "l": 4,
+             "html": "Cultural influences on tattoo art",
+             "s": {
+              "color": "rgb(13, 13, 13)",
+              "fontFamily": "Yeseva One",
+              "fontSize": "22.4px",
+              "fontWeight": "400",
+              "lineHeight": "31.36px"
+             },
+             "m": [
+              0,
+              20
+             ]
+            },
+            {
+             "t": "buttons",
+             "items": [
+              {
+               "label": "Read more",
+               "icon": {
+                "svg": "<svg version=\"1.1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" viewBox=\"0 0 512 545.5\"><path d=\"M145.5 108.5l168 168L325 288l-11.5 11.5-168 168-22.5-23L279.5 288 123 131.5zm112 0l168 168L437 288l-11.5 11.5-168 168-22.5-23L391.5 288 235 131.5z\"></path></svg>",
+                "size": 15,
+                "h": 16,
+                "color": "rgb(153, 153, 153)"
+               },
+               "iconAfter": true,
+               "href": "/cultural-influences-on-tattoo-art",
+               "target": "_blank",
+               "s": {
+                "color": "rgb(153, 153, 153)",
+                "fontWeight": "600",
+                "lineHeight": "24px"
+               }
+              }
+             ],
+             "align": "normal",
+             "link": true,
+             "m": [
+              0,
+              0
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "t": "col",
+       "w": 33.3,
+       "s": {
+        "backgroundColor": "rgba(204, 204, 204, 0.2)",
+        "borderRadius": "6px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/04/Education_AllergicToTattooInk.png",
+         "w": 540,
+         "h": 540,
+         "alt": "",
+         "dw": 344,
+         "radius": "6px",
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "row",
+         "justify": "center",
+         "items": "stretch",
+         "gap": 0,
+         "c": [
+          {
+           "t": "col",
+           "w": 100,
+           "s": {
+            "paddingTop": "30px",
+            "paddingBottom": "30px",
+            "paddingLeft": "30px",
+            "paddingRight": "30px"
+           },
+           "pad": 0,
+           "align": "left",
+           "c": [
+            {
+             "t": "h",
+             "l": 4,
+             "html": "Can you be allergic to tattoo ink?",
+             "s": {
+              "color": "rgb(13, 13, 13)",
+              "fontFamily": "Yeseva One",
+              "fontSize": "22.4px",
+              "fontWeight": "400",
+              "lineHeight": "31.36px"
+             },
+             "m": [
+              0,
+              20
+             ]
+            },
+            {
+             "t": "buttons",
+             "items": [
+              {
+               "label": "Read more",
+               "icon": {
+                "svg": "<svg version=\"1.1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" viewBox=\"0 0 512 545.5\"><path d=\"M145.5 108.5l168 168L325 288l-11.5 11.5-168 168-22.5-23L279.5 288 123 131.5zm112 0l168 168L437 288l-11.5 11.5-168 168-22.5-23L391.5 288 235 131.5z\"></path></svg>",
+                "size": 15,
+                "h": 16,
+                "color": "rgb(153, 153, 153)"
+               },
+               "iconAfter": true,
+               "href": "/can-you-be-allergic-to-tattoo-ink",
+               "target": "_blank",
+               "s": {
+                "color": "rgb(153, 153, 153)",
+                "fontWeight": "600",
+                "lineHeight": "24px"
+               }
+              }
+             ],
+             "align": "normal",
+             "link": true,
+             "m": [
+              0,
+              0
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "t": "col",
+       "w": 33.3,
+       "s": {
+        "backgroundColor": "rgba(204, 204, 204, 0.2)",
+        "borderRadius": "6px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/04/Education_GettingATattooOnScars.png",
+         "w": 540,
+         "h": 540,
+         "alt": "",
+         "dw": 344,
+         "radius": "6px",
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "row",
+         "justify": "center",
+         "items": "stretch",
+         "gap": 0,
+         "c": [
+          {
+           "t": "col",
+           "w": 100,
+           "s": {
+            "paddingTop": "30px",
+            "paddingBottom": "30px",
+            "paddingLeft": "30px",
+            "paddingRight": "30px"
+           },
+           "pad": 0,
+           "align": "left",
+           "c": [
+            {
+             "t": "h",
+             "l": 4,
+             "html": "Getting a tattoo on scars:?",
+             "s": {
+              "color": "rgb(13, 13, 13)",
+              "fontFamily": "Yeseva One",
+              "fontSize": "22.4px",
+              "fontWeight": "400",
+              "lineHeight": "31.36px"
+             },
+             "m": [
+              0,
+              20
+             ]
+            },
+            {
+             "t": "buttons",
+             "items": [
+              {
+               "label": "Read more",
+               "icon": {
+                "svg": "<svg version=\"1.1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" viewBox=\"0 0 512 545.5\"><path d=\"M145.5 108.5l168 168L325 288l-11.5 11.5-168 168-22.5-23L279.5 288 123 131.5zm112 0l168 168L437 288l-11.5 11.5-168 168-22.5-23L391.5 288 235 131.5z\"></path></svg>",
+                "size": 15,
+                "h": 16,
+                "color": "rgb(153, 153, 153)"
+               },
+               "iconAfter": true,
+               "href": "/getting-a-tattoo-on-scars",
+               "target": "_blank",
+               "s": {
+                "color": "rgb(153, 153, 153)",
+                "fontWeight": "600",
+                "lineHeight": "24px"
+               }
+              }
+             ],
+             "align": "normal",
+             "link": true,
+             "m": [
+              0,
+              0
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "t": "col",
+       "w": 33.3,
+       "s": {
+        "backgroundColor": "rgba(204, 204, 204, 0.2)",
+        "borderRadius": "6px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/07/veganink5.png",
+         "w": 540,
+         "h": 540,
+         "alt": "",
+         "dw": 344,
+         "radius": "6px",
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "row",
+         "justify": "center",
+         "items": "stretch",
+         "gap": 0,
+         "c": [
+          {
+           "t": "col",
+           "w": 100,
+           "s": {
+            "paddingTop": "30px",
+            "paddingBottom": "30px",
+            "paddingLeft": "30px",
+            "paddingRight": "30px"
+           },
+           "pad": 0,
+           "align": "left",
+           "c": [
+            {
+             "t": "h",
+             "l": 4,
+             "html": "Vegan Ink Pros &amp; Cons",
+             "s": {
+              "color": "rgb(13, 13, 13)",
+              "fontFamily": "Yeseva One",
+              "fontSize": "22.4px",
+              "fontWeight": "400",
+              "lineHeight": "31.36px"
+             },
+             "m": [
+              0,
+              20
+             ]
+            },
+            {
+             "t": "buttons",
+             "items": [
+              {
+               "label": "Read more",
+               "icon": {
+                "svg": "<svg version=\"1.1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" viewBox=\"0 0 512 545.5\"><path d=\"M145.5 108.5l168 168L325 288l-11.5 11.5-168 168-22.5-23L279.5 288 123 131.5zm112 0l168 168L437 288l-11.5 11.5-168 168-22.5-23L391.5 288 235 131.5z\"></path></svg>",
+                "size": 15,
+                "h": 16,
+                "color": "rgb(153, 153, 153)"
+               },
+               "iconAfter": true,
+               "href": "/vegan-tattoo-ink",
+               "target": "_blank",
+               "s": {
+                "color": "rgb(153, 153, 153)",
+                "fontWeight": "600",
+                "lineHeight": "24px"
+               }
+              }
+             ],
+             "align": "normal",
+             "link": true,
+             "m": [
+              0,
+              0
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 99.7,
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "hr",
+         "color": "rgb(47, 124, 255)",
+         "thick": 3,
+         "widthPct": 50,
+         "icon": {
+          "svg": "<svg version=\"1.1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" viewBox=\"0 0 2048 1896.0833\"><path d=\"M1024 512H640v384h384V512zm128 640v128H512v-128h640zm0-768v640H512V384h640zm640 768v128h-512v-128h512zm0-256v128h-512V896h512zm0-256v128h-512V640h512zm0-256v128h-512V384h512zM256 1344V384H128v960q0 26 19 45t45 19 45-19 19-45zm1664 0V256H384v1088q0 33-11 64h1483q26 0 45-19t19-45zm128-1216v1216q0 80-56 136t-136 56H192q-80 0-136-56T0 1344V256h256V128h1792z\"></path></svg>",
+          "size": 50,
+          "h": 46,
+          "color": "rgb(47, 124, 255)"
+         },
+         "gap": 10,
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 80,
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "h",
+         "l": 2,
+         "html": "<span id=\"LATEST-NEWS\" style=\"color:rgb(47, 124, 255);font-weight:600;font-family:Josefin Sans\">Tattoo News &amp; Trends</span>",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontFamily": "Yeseva One",
+          "fontSize": "48px",
+          "fontWeight": "400",
+          "lineHeight": "54.864px"
+         },
+         "id": "LATEST-NEWS",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "The world of Tattoos is always evolving, with new technology and innovative artists; the canvas is never complete nor the creativity to express ones imagination!",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontSize": "19.2px",
+          "fontWeight": "400",
+          "lineHeight": "28.8px"
+         },
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 33.3,
+       "s": {
+        "backgroundColor": "rgba(204, 204, 204, 0.2)",
+        "borderRadius": "6px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/03/Lucky_Diamond_Rich_face2.jpg",
+         "w": 958,
+         "h": 954,
+         "alt": "",
+         "dw": 344,
+         "radius": "6px",
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "row",
+         "justify": "center",
+         "items": "stretch",
+         "gap": 0,
+         "c": [
+          {
+           "t": "col",
+           "w": 100,
+           "s": {
+            "paddingTop": "30px",
+            "paddingBottom": "30px",
+            "paddingLeft": "30px",
+            "paddingRight": "30px"
+           },
+           "pad": 0,
+           "align": "left",
+           "c": [
+            {
+             "t": "h",
+             "l": 4,
+             "html": "The Most Tattooed?",
+             "s": {
+              "color": "rgb(13, 13, 13)",
+              "fontFamily": "Yeseva One",
+              "fontSize": "22.4px",
+              "fontWeight": "400",
+              "lineHeight": "31.36px"
+             },
+             "m": [
+              0,
+              20
+             ]
+            },
+            {
+             "t": "buttons",
+             "items": [
+              {
+               "label": "Read more",
+               "icon": {
+                "svg": "<svg version=\"1.1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" viewBox=\"0 0 512 545.5\"><path d=\"M145.5 108.5l168 168L325 288l-11.5 11.5-168 168-22.5-23L279.5 288 123 131.5zm112 0l168 168L437 288l-11.5 11.5-168 168-22.5-23L391.5 288 235 131.5z\"></path></svg>",
+                "size": 15,
+                "h": 16,
+                "color": "rgb(153, 153, 153)"
+               },
+               "iconAfter": true,
+               "href": "/the-most-tattoed-person",
+               "target": "_blank",
+               "s": {
+                "color": "rgb(153, 153, 153)",
+                "fontWeight": "600",
+                "lineHeight": "24px"
+               }
+              }
+             ],
+             "align": "normal",
+             "link": true,
+             "m": [
+              0,
+              0
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "t": "col",
+       "w": 33.3,
+       "s": {
+        "backgroundColor": "rgba(204, 204, 204, 0.2)",
+        "borderRadius": "6px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/04/FirstTattooDevice3-1.png",
+         "w": 809,
+         "h": 825,
+         "alt": "",
+         "dw": 344,
+         "radius": "6px",
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "row",
+         "justify": "center",
+         "items": "stretch",
+         "gap": 0,
+         "c": [
+          {
+           "t": "col",
+           "w": 100,
+           "s": {
+            "paddingTop": "30px",
+            "paddingBottom": "30px",
+            "paddingLeft": "30px",
+            "paddingRight": "30px"
+           },
+           "pad": 0,
+           "align": "left",
+           "c": [
+            {
+             "t": "h",
+             "l": 4,
+             "html": "The Worlds First Automatic Tattoo Device",
+             "s": {
+              "color": "rgb(13, 13, 13)",
+              "fontFamily": "Yeseva One",
+              "fontSize": "22.4px",
+              "fontWeight": "400",
+              "lineHeight": "31.36px"
+             },
+             "m": [
+              0,
+              20
+             ]
+            },
+            {
+             "t": "buttons",
+             "items": [
+              {
+               "label": "Read more",
+               "icon": {
+                "svg": "<svg version=\"1.1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" viewBox=\"0 0 512 545.5\"><path d=\"M145.5 108.5l168 168L325 288l-11.5 11.5-168 168-22.5-23L279.5 288 123 131.5zm112 0l168 168L437 288l-11.5 11.5-168 168-22.5-23L391.5 288 235 131.5z\"></path></svg>",
+                "size": 15,
+                "h": 16,
+                "color": "rgb(153, 153, 153)"
+               },
+               "iconAfter": true,
+               "href": "/first-tattoo-device",
+               "target": "_blank",
+               "s": {
+                "color": "rgb(153, 153, 153)",
+                "fontWeight": "600",
+                "lineHeight": "24px"
+               }
+              }
+             ],
+             "align": "normal",
+             "link": true,
+             "m": [
+              0,
+              0
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "t": "col",
+       "w": 33.3,
+       "s": {
+        "backgroundColor": "rgba(204, 204, 204, 0.2)",
+        "borderRadius": "6px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/03/greenscreen2.jpg",
+         "w": 959,
+         "h": 932,
+         "alt": "",
+         "dw": 344,
+         "radius": "6px",
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "row",
+         "justify": "center",
+         "items": "stretch",
+         "gap": 0,
+         "c": [
+          {
+           "t": "col",
+           "w": 100,
+           "s": {
+            "paddingTop": "30px",
+            "paddingBottom": "30px",
+            "paddingLeft": "30px",
+            "paddingRight": "30px"
+           },
+           "pad": 0,
+           "align": "left",
+           "c": [
+            {
+             "t": "h",
+             "l": 4,
+             "html": "Green Screen Tattoos",
+             "s": {
+              "color": "rgb(13, 13, 13)",
+              "fontFamily": "Yeseva One",
+              "fontSize": "22.4px",
+              "fontWeight": "400",
+              "lineHeight": "31.36px"
+             },
+             "m": [
+              0,
+              20
+             ]
+            },
+            {
+             "t": "buttons",
+             "items": [
+              {
+               "label": "Read more",
+               "icon": {
+                "svg": "<svg version=\"1.1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" viewBox=\"0 0 512 545.5\"><path d=\"M145.5 108.5l168 168L325 288l-11.5 11.5-168 168-22.5-23L279.5 288 123 131.5zm112 0l168 168L437 288l-11.5 11.5-168 168-22.5-23L391.5 288 235 131.5z\"></path></svg>",
+                "size": 15,
+                "h": 16,
+                "color": "rgb(153, 153, 153)"
+               },
+               "iconAfter": true,
+               "href": "/green-screen-tattoo",
+               "target": "_blank",
+               "s": {
+                "color": "rgb(153, 153, 153)",
+                "fontWeight": "600",
+                "lineHeight": "24px"
+               }
+              }
+             ],
+             "align": "normal",
+             "link": true,
+             "m": [
+              0,
+              0
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "t": "col",
+       "w": 33.3,
+       "s": {
+        "backgroundColor": "rgba(204, 204, 204, 0.2)",
+        "borderRadius": "6px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/07/TemporaryTattooB.jpg",
+         "w": 1207,
+         "h": 951,
+         "alt": "",
+         "dw": 344,
+         "radius": "6px",
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "row",
+         "justify": "center",
+         "items": "stretch",
+         "gap": 0,
+         "c": [
+          {
+           "t": "col",
+           "w": 100,
+           "s": {
+            "paddingTop": "30px",
+            "paddingBottom": "30px",
+            "paddingLeft": "30px",
+            "paddingRight": "30px"
+           },
+           "pad": 0,
+           "align": "left",
+           "c": [
+            {
+             "t": "h",
+             "l": 4,
+             "html": "Drug Detecting Tattoo",
+             "s": {
+              "color": "rgb(13, 13, 13)",
+              "fontFamily": "Yeseva One",
+              "fontSize": "22.4px",
+              "fontWeight": "400",
+              "lineHeight": "31.36px"
+             },
+             "m": [
+              0,
+              20
+             ]
+            },
+            {
+             "t": "buttons",
+             "items": [
+              {
+               "label": "Read more",
+               "icon": {
+                "svg": "<svg version=\"1.1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" viewBox=\"0 0 512 545.5\"><path d=\"M145.5 108.5l168 168L325 288l-11.5 11.5-168 168-22.5-23L279.5 288 123 131.5zm112 0l168 168L437 288l-11.5 11.5-168 168-22.5-23L391.5 288 235 131.5z\"></path></svg>",
+                "size": 15,
+                "h": 16,
+                "color": "rgb(153, 153, 153)"
+               },
+               "iconAfter": true,
+               "href": "/drug-detecting-tattoos",
+               "target": "_blank",
+               "s": {
+                "color": "rgb(153, 153, 153)",
+                "fontWeight": "600",
+                "lineHeight": "24px"
+               }
+              }
+             ],
+             "align": "normal",
+             "link": true,
+             "m": [
+              0,
+              0
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "t": "col",
+       "w": 33.3,
+       "s": {
+        "backgroundColor": "rgba(204, 204, 204, 0.2)",
+        "borderRadius": "6px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/03/inkCausingCancer1.png",
+         "w": 967,
+         "h": 935,
+         "alt": "",
+         "dw": 344,
+         "radius": "6px",
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "row",
+         "justify": "center",
+         "items": "stretch",
+         "gap": 0,
+         "c": [
+          {
+           "t": "col",
+           "w": 100,
+           "s": {
+            "paddingTop": "30px",
+            "paddingBottom": "30px",
+            "paddingLeft": "30px",
+            "paddingRight": "30px"
+           },
+           "pad": 0,
+           "align": "left",
+           "c": [
+            {
+             "t": "h",
+             "l": 4,
+             "html": "Do Tattoos Cause Cancer?",
+             "s": {
+              "color": "rgb(13, 13, 13)",
+              "fontFamily": "Yeseva One",
+              "fontSize": "22.4px",
+              "fontWeight": "400",
+              "lineHeight": "31.36px"
+             },
+             "m": [
+              0,
+              20
+             ]
+            },
+            {
+             "t": "buttons",
+             "items": [
+              {
+               "label": "Read more",
+               "icon": {
+                "svg": "<svg version=\"1.1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" viewBox=\"0 0 512 545.5\"><path d=\"M145.5 108.5l168 168L325 288l-11.5 11.5-168 168-22.5-23L279.5 288 123 131.5zm112 0l168 168L437 288l-11.5 11.5-168 168-22.5-23L391.5 288 235 131.5z\"></path></svg>",
+                "size": 15,
+                "h": 16,
+                "color": "rgb(153, 153, 153)"
+               },
+               "iconAfter": true,
+               "href": "/do-tattoos-cause-cancer",
+               "target": "_blank",
+               "s": {
+                "color": "rgb(153, 153, 153)",
+                "fontWeight": "600",
+                "lineHeight": "24px"
+               }
+              }
+             ],
+             "align": "normal",
+             "link": true,
+             "m": [
+              0,
+              0
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 80,
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "hr",
+         "color": "rgb(47, 124, 255)",
+         "thick": 3,
+         "widthPct": 50,
+         "icon": {
+          "svg": "<svg version=\"1.1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1500 1500\">\n\n<path d=\"M750 0c-414.209 0-750 335.791-750 750s335.791 750 750 750 750-335.791 750-750c-0.555-413.985-336.015-749.445-750-750zM1262.7 276.060c-53.010 22.125-107.67 40.036-163.485 53.596-33.404-96.541-89.596-183.615-163.815-253.815 125.64 34.92 239.010 104.265 327.3 200.221v0zM775.274 420.33c98.205-1.245 196.065-11.865 292.245-31.68 34.036 109.17 51.976 222.735 53.265 337.080h-345.51v-305.399zM775.274 369.779v-316.86c113.265 14.49 212.355 124.38 275.399 287.536-90.69 18.24-182.895 28.065-275.399 29.325zM724.726 52.92v316.86c-92.49-1.14-184.68-10.846-275.399-28.995 63.029-163.815 162.135-273.375 275.399-287.865zM724.726 420.33v303.375h-345.51c1.291-114.346 19.23-227.895 53.265-337.080 96.12 20.505 193.98 31.8 292.245 33.705zM328.32 723.705h-276.404c5.19-148.8 58.005-292.005 150.675-408.541 58.515 26.476 119.19 47.895 181.351 64.050-35.19 111.87-53.925 228.255-55.62 345.51v-1.020zM328.32 774.27c1.589 117.601 20.325 234.33 55.62 346.515-62.084 15.27-122.745 35.791-181.351 61.351-92.67-116.536-145.485-259.74-150.675-408.541l276.404 0.675zM379.214 774.27h345.51v303.375c-98.205 1.245-196.065 11.865-292.245 31.68-33.735-108.209-51.675-220.709-53.265-334.050v-1.005zM724.726 1130.221v316.86c-113.265-14.49-212.355-124.38-275.399-287.536 90.69-18.255 182.895-28.065 275.399-29.325zM775.274 1447.080v-316.86c92.49 1.14 184.68 10.846 275.399 28.995-63.029 163.815-162.135 273.375-275.399 287.865zM775.274 1079.67v-303.375h345.51c-1.291 114.346-19.23 227.895-53.265 337.080-96.12-20.505-193.98-31.8-292.245-33.705zM1171.68 776.295h276.404c-5.19 148.8-58.005 292.005-150.675 408.541-58.515-26.476-119.19-47.911-181.351-64.050 35.19-111.87 53.925-228.255 55.62-345.51v1.020zM1171.68 725.73c-1.529-117.825-20.265-234.795-55.62-347.19 62.084-15.27 122.745-35.791 181.351-61.351 92.67 116.536 145.485 259.74 150.675 408.541h-276.404zM564.601 75.839c-74.25 69.976-130.56 156.81-164.161 253.14-55.815-13.56-110.476-31.471-163.485-53.596 88.485-95.76 201.976-164.88 327.645-199.545zM236.971 1221.916c53.010-22.125 107.67-40.050 163.485-53.596 33.209 97.305 89.55 185.101 164.161 255.839-125.76-34.86-239.25-104.205-327.645-200.221v-2.024zM935.399 1424.161c74.295-70.080 130.605-157.020 164.161-253.485 55.815 13.545 110.476 31.471 163.485 53.596-88.44 95.895-201.93 165.135-327.645 199.89z\"></path>\n</svg>",
+          "size": 50,
+          "h": 50,
+          "color": "rgb(47, 124, 255)"
+         },
+         "gap": 10,
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "h",
+         "l": 2,
+         "html": "<span id=\"Tattoo-Community\" style=\"color:rgb(47, 124, 255);font-weight:600;font-family:Josefin Sans\">Tattoo Community</span>",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontFamily": "Yeseva One",
+          "fontSize": "48px",
+          "fontWeight": "400",
+          "lineHeight": "54.864px"
+         },
+         "id": "Tattoo-Community",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 33.3,
+       "s": {
+        "backgroundColor": "rgba(204, 204, 204, 0.2)",
+        "borderRadius": "6px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2026/05/TattooedEyeballs_ForkedTongue.png",
+         "w": 1535,
+         "h": 1024,
+         "alt": "",
+         "dw": 344,
+         "radius": "6px",
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "row",
+         "justify": "center",
+         "items": "stretch",
+         "gap": 0,
+         "c": [
+          {
+           "t": "col",
+           "w": 100,
+           "s": {
+            "paddingTop": "30px",
+            "paddingBottom": "30px",
+            "paddingLeft": "30px",
+            "paddingRight": "30px"
+           },
+           "pad": 0,
+           "align": "left",
+           "c": [
+            {
+             "t": "h",
+             "l": 4,
+             "html": "Eyeball Tattoos",
+             "s": {
+              "color": "rgb(13, 13, 13)",
+              "fontFamily": "Yeseva One",
+              "fontSize": "22.4px",
+              "fontWeight": "400",
+              "lineHeight": "31.36px"
+             },
+             "m": [
+              0,
+              20
+             ]
+            },
+            {
+             "t": "buttons",
+             "items": [
+              {
+               "label": "Read more",
+               "icon": {
+                "svg": "<svg version=\"1.1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" viewBox=\"0 0 512 545.5\"><path d=\"M145.5 108.5l168 168L325 288l-11.5 11.5-168 168-22.5-23L279.5 288 123 131.5zm112 0l168 168L437 288l-11.5 11.5-168 168-22.5-23L391.5 288 235 131.5z\"></path></svg>",
+                "size": 15,
+                "h": 16,
+                "color": "rgb(153, 153, 153)"
+               },
+               "iconAfter": true,
+               "href": "/eyeball-tattoos",
+               "target": "_blank",
+               "s": {
+                "color": "rgb(153, 153, 153)",
+                "fontWeight": "600",
+                "lineHeight": "24px"
+               }
+              }
+             ],
+             "align": "normal",
+             "link": true,
+             "m": [
+              0,
+              0
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "t": "col",
+       "w": 33.3,
+       "s": {
+        "backgroundColor": "rgba(204, 204, 204, 0.2)",
+        "borderRadius": "6px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/03/tattooJoke.jpg",
+         "w": 288,
+         "h": 372,
+         "alt": "",
+         "dw": 288,
+         "radius": "6px",
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "row",
+         "justify": "center",
+         "items": "stretch",
+         "gap": 0,
+         "c": [
+          {
+           "t": "col",
+           "w": 100,
+           "s": {
+            "paddingTop": "30px",
+            "paddingBottom": "30px",
+            "paddingLeft": "30px",
+            "paddingRight": "30px"
+           },
+           "pad": 0,
+           "align": "left",
+           "c": [
+            {
+             "t": "h",
+             "l": 4,
+             "html": "Tattoo Joke Forum",
+             "s": {
+              "color": "rgb(13, 13, 13)",
+              "fontFamily": "Yeseva One",
+              "fontSize": "22.4px",
+              "fontWeight": "400",
+              "lineHeight": "31.36px"
+             },
+             "m": [
+              0,
+              20
+             ]
+            },
+            {
+             "t": "buttons",
+             "items": [
+              {
+               "label": "Read more",
+               "icon": {
+                "svg": "<svg version=\"1.1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" viewBox=\"0 0 512 545.5\"><path d=\"M145.5 108.5l168 168L325 288l-11.5 11.5-168 168-22.5-23L279.5 288 123 131.5zm112 0l168 168L437 288l-11.5 11.5-168 168-22.5-23L391.5 288 235 131.5z\"></path></svg>",
+                "size": 15,
+                "h": 16,
+                "color": "rgb(153, 153, 153)"
+               },
+               "iconAfter": true,
+               "href": "/jokes",
+               "target": "_blank",
+               "s": {
+                "color": "rgb(153, 153, 153)",
+                "fontWeight": "600",
+                "lineHeight": "24px"
+               }
+              }
+             ],
+             "align": "normal",
+             "link": true,
+             "m": [
+              0,
+              0
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "t": "col",
+       "w": 33.3,
+       "s": {
+        "backgroundColor": "rgba(204, 204, 204, 0.2)",
+        "borderRadius": "6px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/03/tattoo_meaning_cover.jpg",
+         "w": 972,
+         "h": 927,
+         "alt": "",
+         "dw": 344,
+         "radius": "6px",
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "row",
+         "justify": "center",
+         "items": "stretch",
+         "gap": 0,
+         "c": [
+          {
+           "t": "col",
+           "w": 100,
+           "s": {
+            "paddingTop": "30px",
+            "paddingBottom": "30px",
+            "paddingLeft": "30px",
+            "paddingRight": "30px"
+           },
+           "pad": 0,
+           "align": "left",
+           "c": [
+            {
+             "t": "h",
+             "l": 4,
+             "html": "Guide To Tattoo Meanings",
+             "s": {
+              "color": "rgb(13, 13, 13)",
+              "fontFamily": "Yeseva One",
+              "fontSize": "22.4px",
+              "fontWeight": "400",
+              "lineHeight": "31.36px"
+             },
+             "m": [
+              0,
+              20
+             ]
+            },
+            {
+             "t": "buttons",
+             "items": [
+              {
+               "label": "Read more",
+               "icon": {
+                "svg": "<svg version=\"1.1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" viewBox=\"0 0 512 545.5\"><path d=\"M145.5 108.5l168 168L325 288l-11.5 11.5-168 168-22.5-23L279.5 288 123 131.5zm112 0l168 168L437 288l-11.5 11.5-168 168-22.5-23L391.5 288 235 131.5z\"></path></svg>",
+                "size": 15,
+                "h": 16,
+                "color": "rgb(153, 153, 153)"
+               },
+               "iconAfter": true,
+               "href": "/guide-to-tattoo-meanings",
+               "target": "_blank",
+               "s": {
+                "color": "rgb(153, 153, 153)",
+                "fontWeight": "600",
+                "lineHeight": "24px"
+               }
+              }
+             ],
+             "align": "normal",
+             "link": true,
+             "m": [
+              0,
+              0
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "t": "col",
+       "w": 33.3,
+       "s": {
+        "backgroundColor": "rgba(204, 204, 204, 0.2)",
+        "borderRadius": "6px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/07/CosmeticTattoos.png",
+         "w": 578,
+         "h": 391,
+         "alt": "",
+         "dw": 344,
+         "radius": "6px",
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "row",
+         "justify": "center",
+         "items": "stretch",
+         "gap": 0,
+         "c": [
+          {
+           "t": "col",
+           "w": 100,
+           "s": {
+            "paddingTop": "30px",
+            "paddingBottom": "30px",
+            "paddingLeft": "30px",
+            "paddingRight": "30px"
+           },
+           "pad": 0,
+           "align": "left",
+           "c": [
+            {
+             "t": "h",
+             "l": 4,
+             "html": "Cosmetic Tattoos",
+             "s": {
+              "color": "rgb(13, 13, 13)",
+              "fontFamily": "Yeseva One",
+              "fontSize": "22.4px",
+              "fontWeight": "400",
+              "lineHeight": "31.36px"
+             },
+             "m": [
+              0,
+              20
+             ]
+            },
+            {
+             "t": "buttons",
+             "items": [
+              {
+               "label": "Read more",
+               "icon": {
+                "svg": "<svg version=\"1.1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" viewBox=\"0 0 512 545.5\"><path d=\"M145.5 108.5l168 168L325 288l-11.5 11.5-168 168-22.5-23L279.5 288 123 131.5zm112 0l168 168L437 288l-11.5 11.5-168 168-22.5-23L391.5 288 235 131.5z\"></path></svg>",
+                "size": 15,
+                "h": 16,
+                "color": "rgb(153, 153, 153)"
+               },
+               "iconAfter": true,
+               "href": "/cosmetic-tattoos-for-beauty",
+               "target": "_blank",
+               "s": {
+                "color": "rgb(153, 153, 153)",
+                "fontWeight": "600",
+                "lineHeight": "24px"
+               }
+              }
+             ],
+             "align": "normal",
+             "link": true,
+             "m": [
+              0,
+              0
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 80,
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "hr",
+         "color": "rgb(47, 124, 255)",
+         "thick": 3,
+         "widthPct": 50,
+         "icon": {
+          "svg": "<svg version=\"1.1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" viewBox=\"0 0 1611.2499 1896.0833\"><path d=\"M1468 380q28 28 48 76t20 88v1152q0 40-28 68t-68 28H96q-40 0-68-28t-28-68V96q0-40 28-68T96 0h896q40 0 88 20t76 48zm-444-244v376h376q-10-29-22-41l-313-313q-12-12-41-22zm384 1528V640H992q-40 0-68-28t-28-68V128H128v1536h1280zM768 768q52 0 90 38t38 90v384q0 52-38 90t-90 38H384q-52 0-90-38t-38-90V896q0-52 38-90t90-38h384zm492 2q20 8 20 30v576q0 22-20 30-8 2-12 2-14 0-23-9l-265-266v-90l265-266q9-9 23-9 4 0 12 2z\"></path></svg>",
+          "size": 42,
+          "h": 50,
+          "color": "rgb(47, 124, 255)"
+         },
+         "gap": 10,
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "h",
+         "l": 2,
+         "html": "<span id=\"Celebrity\" style=\"color:rgb(47, 124, 255);font-weight:600;font-family:Josefin Sans\">Celebrity Tattoos</span>",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontFamily": "Yeseva One",
+          "fontSize": "48px",
+          "fontWeight": "400",
+          "lineHeight": "54.864px"
+         },
+         "id": "Celebrity",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "Removing Tattoo stigmas from our society is a long journey.  As well known celebrities adopt Tattoos the more common place and acceptable they will become.",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontSize": "19.2px",
+          "fontWeight": "400",
+          "lineHeight": "28.8px"
+         },
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 33.3,
+       "s": {
+        "backgroundColor": "rgba(204, 204, 204, 0.2)",
+        "borderRadius": "6px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/03/keanuReeves2.jpg",
+         "w": 952,
+         "h": 954,
+         "alt": "",
+         "dw": 344,
+         "radius": "6px",
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "row",
+         "justify": "center",
+         "items": "stretch",
+         "gap": 0,
+         "c": [
+          {
+           "t": "col",
+           "w": 100,
+           "s": {
+            "paddingTop": "30px",
+            "paddingBottom": "30px",
+            "paddingLeft": "30px",
+            "paddingRight": "30px"
+           },
+           "pad": 0,
+           "align": "left",
+           "c": [
+            {
+             "t": "h",
+             "l": 4,
+             "html": "Famous Actors",
+             "s": {
+              "color": "rgb(13, 13, 13)",
+              "fontFamily": "Yeseva One",
+              "fontSize": "22.4px",
+              "fontWeight": "400",
+              "lineHeight": "31.36px"
+             },
+             "m": [
+              0,
+              20
+             ]
+            },
+            {
+             "t": "buttons",
+             "items": [
+              {
+               "label": "Read more",
+               "icon": {
+                "svg": "<svg version=\"1.1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" viewBox=\"0 0 512 545.5\"><path d=\"M145.5 108.5l168 168L325 288l-11.5 11.5-168 168-22.5-23L279.5 288 123 131.5zm112 0l168 168L437 288l-11.5 11.5-168 168-22.5-23L391.5 288 235 131.5z\"></path></svg>",
+                "size": 15,
+                "h": 16,
+                "color": "rgb(153, 153, 153)"
+               },
+               "iconAfter": true,
+               "href": "/tattoos-on-famous-actors",
+               "target": "_blank",
+               "s": {
+                "color": "rgb(153, 153, 153)",
+                "fontWeight": "600",
+                "lineHeight": "24px"
+               }
+              }
+             ],
+             "align": "normal",
+             "link": true,
+             "m": [
+              0,
+              0
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "t": "col",
+       "w": 33.3,
+       "s": {
+        "backgroundColor": "rgba(204, 204, 204, 0.2)",
+        "borderRadius": "6px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/03/butterfly-michelle-williams2.jpg",
+         "w": 953,
+         "h": 950,
+         "alt": "",
+         "dw": 344,
+         "radius": "6px",
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "row",
+         "justify": "center",
+         "items": "stretch",
+         "gap": 0,
+         "c": [
+          {
+           "t": "col",
+           "w": 100,
+           "s": {
+            "paddingTop": "30px",
+            "paddingBottom": "30px",
+            "paddingLeft": "30px",
+            "paddingRight": "30px"
+           },
+           "pad": 0,
+           "align": "left",
+           "c": [
+            {
+             "t": "h",
+             "l": 4,
+             "html": "Michelle Williams",
+             "s": {
+              "color": "rgb(13, 13, 13)",
+              "fontFamily": "Yeseva One",
+              "fontSize": "22.4px",
+              "fontWeight": "400",
+              "lineHeight": "31.36px"
+             },
+             "m": [
+              0,
+              20
+             ]
+            },
+            {
+             "t": "buttons",
+             "items": [
+              {
+               "label": "Read more",
+               "icon": {
+                "svg": "<svg version=\"1.1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" viewBox=\"0 0 512 545.5\"><path d=\"M145.5 108.5l168 168L325 288l-11.5 11.5-168 168-22.5-23L279.5 288 123 131.5zm112 0l168 168L437 288l-11.5 11.5-168 168-22.5-23L391.5 288 235 131.5z\"></path></svg>",
+                "size": 15,
+                "h": 16,
+                "color": "rgb(153, 153, 153)"
+               },
+               "iconAfter": true,
+               "href": "/michelle-williams",
+               "target": "_blank",
+               "s": {
+                "color": "rgb(153, 153, 153)",
+                "fontWeight": "600",
+                "lineHeight": "24px"
+               }
+              }
+             ],
+             "align": "normal",
+             "link": true,
+             "m": [
+              0,
+              0
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "t": "col",
+       "w": 33.3,
+       "s": {
+        "backgroundColor": "rgba(204, 204, 204, 0.2)",
+        "borderRadius": "6px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/03/Endgame.jpg",
+         "w": 966,
+         "h": 965,
+         "alt": "",
+         "dw": 344,
+         "radius": "6px",
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "row",
+         "justify": "center",
+         "items": "stretch",
+         "gap": 0,
+         "c": [
+          {
+           "t": "col",
+           "w": 100,
+           "s": {
+            "paddingTop": "30px",
+            "paddingBottom": "30px",
+            "paddingLeft": "30px",
+            "paddingRight": "30px"
+           },
+           "pad": 0,
+           "align": "left",
+           "c": [
+            {
+             "t": "h",
+             "l": 4,
+             "html": "Tattoos on Avengers",
+             "s": {
+              "color": "rgb(13, 13, 13)",
+              "fontFamily": "Yeseva One",
+              "fontSize": "22.4px",
+              "fontWeight": "400",
+              "lineHeight": "31.36px"
+             },
+             "m": [
+              0,
+              20
+             ]
+            },
+            {
+             "t": "buttons",
+             "items": [
+              {
+               "label": "Read more",
+               "icon": {
+                "svg": "<svg version=\"1.1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" viewBox=\"0 0 512 545.5\"><path d=\"M145.5 108.5l168 168L325 288l-11.5 11.5-168 168-22.5-23L279.5 288 123 131.5zm112 0l168 168L437 288l-11.5 11.5-168 168-22.5-23L391.5 288 235 131.5z\"></path></svg>",
+                "size": 15,
+                "h": 16,
+                "color": "rgb(153, 153, 153)"
+               },
+               "iconAfter": true,
+               "href": "/avengers-cast-has-tattoos",
+               "target": "_blank",
+               "s": {
+                "color": "rgb(153, 153, 153)",
+                "fontWeight": "600",
+                "lineHeight": "24px"
+               }
+              }
+             ],
+             "align": "normal",
+             "link": true,
+             "m": [
+              0,
+              0
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 33.3,
+       "s": {
+        "backgroundColor": "rgba(204, 204, 204, 0.2)",
+        "borderRadius": "6px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/03/jasonm2.jpg",
+         "w": 956,
+         "h": 957,
+         "alt": "",
+         "dw": 344,
+         "radius": "6px",
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "row",
+         "justify": "center",
+         "items": "stretch",
+         "gap": 0,
+         "c": [
+          {
+           "t": "col",
+           "w": 100,
+           "s": {
+            "paddingTop": "30px",
+            "paddingBottom": "30px",
+            "paddingLeft": "30px",
+            "paddingRight": "30px"
+           },
+           "pad": 0,
+           "align": "left",
+           "c": [
+            {
+             "t": "h",
+             "l": 4,
+             "html": "Jason Momoa",
+             "s": {
+              "color": "rgb(13, 13, 13)",
+              "fontFamily": "Yeseva One",
+              "fontSize": "22.4px",
+              "fontWeight": "400",
+              "lineHeight": "31.36px"
+             },
+             "m": [
+              0,
+              20
+             ]
+            },
+            {
+             "t": "buttons",
+             "items": [
+              {
+               "label": "Read more",
+               "icon": {
+                "svg": "<svg version=\"1.1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" viewBox=\"0 0 512 545.5\"><path d=\"M145.5 108.5l168 168L325 288l-11.5 11.5-168 168-22.5-23L279.5 288 123 131.5zm112 0l168 168L437 288l-11.5 11.5-168 168-22.5-23L391.5 288 235 131.5z\"></path></svg>",
+                "size": 15,
+                "h": 16,
+                "color": "rgb(153, 153, 153)"
+               },
+               "iconAfter": true,
+               "href": "/tattoos-on-jason-momoa",
+               "target": "_blank",
+               "s": {
+                "color": "rgb(153, 153, 153)",
+                "fontWeight": "600",
+                "lineHeight": "24px"
+               }
+              }
+             ],
+             "align": "normal",
+             "link": true,
+             "m": [
+              0,
+              0
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "t": "col",
+       "w": 33.3,
+       "s": {
+        "backgroundColor": "rgba(204, 204, 204, 0.2)",
+        "borderRadius": "6px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/03/AaronCarter2.jpg",
+         "w": 957,
+         "h": 885,
+         "alt": "",
+         "dw": 344,
+         "radius": "6px",
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "row",
+         "justify": "center",
+         "items": "stretch",
+         "gap": 0,
+         "c": [
+          {
+           "t": "col",
+           "w": 100,
+           "s": {
+            "paddingTop": "30px",
+            "paddingBottom": "30px",
+            "paddingLeft": "30px",
+            "paddingRight": "30px"
+           },
+           "pad": 0,
+           "align": "left",
+           "c": [
+            {
+             "t": "h",
+             "l": 4,
+             "html": "Aaron Carter",
+             "s": {
+              "color": "rgb(13, 13, 13)",
+              "fontFamily": "Yeseva One",
+              "fontSize": "22.4px",
+              "fontWeight": "400",
+              "lineHeight": "31.36px"
+             },
+             "m": [
+              0,
+              20
+             ]
+            },
+            {
+             "t": "buttons",
+             "items": [
+              {
+               "label": "Read more",
+               "icon": {
+                "svg": "<svg version=\"1.1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" viewBox=\"0 0 512 545.5\"><path d=\"M145.5 108.5l168 168L325 288l-11.5 11.5-168 168-22.5-23L279.5 288 123 131.5zm112 0l168 168L437 288l-11.5 11.5-168 168-22.5-23L391.5 288 235 131.5z\"></path></svg>",
+                "size": 15,
+                "h": 16,
+                "color": "rgb(153, 153, 153)"
+               },
+               "iconAfter": true,
+               "href": "/aaron-carter",
+               "target": "_blank",
+               "s": {
+                "color": "rgb(153, 153, 153)",
+                "fontWeight": "600",
+                "lineHeight": "24px"
+               }
+              }
+             ],
+             "align": "normal",
+             "link": true,
+             "m": [
+              0,
+              0
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "t": "col",
+       "w": 33.3,
+       "s": {
+        "backgroundColor": "rgba(204, 204, 204, 0.2)",
+        "borderRadius": "6px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/03/CaneloAlvarez2.jpg",
+         "w": 964,
+         "h": 925,
+         "alt": "",
+         "dw": 344,
+         "radius": "6px",
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "row",
+         "justify": "center",
+         "items": "stretch",
+         "gap": 0,
+         "c": [
+          {
+           "t": "col",
+           "w": 100,
+           "s": {
+            "paddingTop": "30px",
+            "paddingBottom": "30px",
+            "paddingLeft": "30px",
+            "paddingRight": "30px"
+           },
+           "pad": 0,
+           "align": "left",
+           "c": [
+            {
+             "t": "h",
+             "l": 4,
+             "html": "Canelo Alvarez",
+             "s": {
+              "color": "rgb(13, 13, 13)",
+              "fontFamily": "Yeseva One",
+              "fontSize": "22.4px",
+              "fontWeight": "400",
+              "lineHeight": "31.36px"
+             },
+             "m": [
+              0,
+              20
+             ]
+            },
+            {
+             "t": "buttons",
+             "items": [
+              {
+               "label": "Read more",
+               "icon": {
+                "svg": "<svg version=\"1.1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" viewBox=\"0 0 512 545.5\"><path d=\"M145.5 108.5l168 168L325 288l-11.5 11.5-168 168-22.5-23L279.5 288 123 131.5zm112 0l168 168L437 288l-11.5 11.5-168 168-22.5-23L391.5 288 235 131.5z\"></path></svg>",
+                "size": 15,
+                "h": 16,
+                "color": "rgb(153, 153, 153)"
+               },
+               "iconAfter": true,
+               "href": "/canelo-alvarez",
+               "target": "_blank",
+               "s": {
+                "color": "rgb(153, 153, 153)",
+                "fontWeight": "600",
+                "lineHeight": "24px"
+               }
+              }
+             ],
+             "align": "normal",
+             "link": true,
+             "m": [
+              0,
+              0
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 33.3,
+       "s": {
+        "backgroundColor": "rgba(204, 204, 204, 0.2)",
+        "borderRadius": "6px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/03/sthings2.jpg",
+         "w": 964,
+         "h": 969,
+         "alt": "",
+         "dw": 344,
+         "radius": "6px",
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "row",
+         "justify": "center",
+         "items": "stretch",
+         "gap": 0,
+         "c": [
+          {
+           "t": "col",
+           "w": 100,
+           "s": {
+            "paddingTop": "30px",
+            "paddingBottom": "30px",
+            "paddingLeft": "30px",
+            "paddingRight": "30px"
+           },
+           "pad": 0,
+           "align": "left",
+           "c": [
+            {
+             "t": "h",
+             "l": 4,
+             "html": "Cast from Stranger Things",
+             "s": {
+              "color": "rgb(13, 13, 13)",
+              "fontFamily": "Yeseva One",
+              "fontSize": "22.4px",
+              "fontWeight": "400",
+              "lineHeight": "31.36px"
+             },
+             "m": [
+              0,
+              20
+             ]
+            },
+            {
+             "t": "buttons",
+             "items": [
+              {
+               "label": "Read more",
+               "icon": {
+                "svg": "<svg version=\"1.1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" viewBox=\"0 0 512 545.5\"><path d=\"M145.5 108.5l168 168L325 288l-11.5 11.5-168 168-22.5-23L279.5 288 123 131.5zm112 0l168 168L437 288l-11.5 11.5-168 168-22.5-23L391.5 288 235 131.5z\"></path></svg>",
+                "size": 15,
+                "h": 16,
+                "color": "rgb(153, 153, 153)"
+               },
+               "iconAfter": true,
+               "href": "/tattoos-on-stranger-things-cast",
+               "target": "_blank",
+               "s": {
+                "color": "rgb(153, 153, 153)",
+                "fontWeight": "600",
+                "lineHeight": "24px"
+               }
+              }
+             ],
+             "align": "normal",
+             "link": true,
+             "m": [
+              0,
+              0
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 100,
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 100,
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "hr",
+         "color": "rgb(47, 124, 255)",
+         "thick": 3,
+         "widthPct": 50,
+         "icon": {
+          "svg": "<svg version=\"1.1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1500 1500\">\n\n<path d=\"M462.891 916.992c0 0 2.93-84.961 20.508-111.328s38.086-46.875 64.453-61.523c26.367-11.719 43.945-17.578 64.453-29.297 0 0 5.859-2.93 11.719-5.859 17.578-11.719 49.805-32.227 52.734-52.734 0-20.508 0-20.508 0-32.227 0-8.789-5.859-32.227-8.789-38.086-8.789-17.578-20.508-5.859-26.367-29.297 0-5.859-2.93-38.086 0-41.016 0-5.859 5.859-8.789 5.859-8.789s0-17.578 0-26.367c0-5.859 0-41.016 14.648-61.523 17.578-20.508 23.438-35.156 84.961-35.156 58.594 2.93 67.383 20.508 79.102 35.156 11.719 20.508 14.648 58.594 14.648 84.961 0 5.859 5.859-5.859 5.859 11.719 2.93 8.789 0 29.297 0 41.016-2.93 23.438-17.578 8.789-26.367 32.227-2.93 11.719-2.93 26.367 0 43.945 0 17.578 0 23.438 11.719 38.086 8.789 14.648 23.438 26.367 49.805 38.086h2.93c29.297 11.719 55.664 20.508 79.102 38.086s29.297 23.438 38.086 41.016c5.859 17.578 11.719 61.523 11.719 76.172 2.93 17.578 5.859 38.086 5.859 38.086s5.859-35.156 26.367-49.805c20.508-17.578 23.438-20.508 49.805-32.227 23.438-11.719 20.508-5.859 46.875-20.508s35.156-20.508 41.016-29.297c5.859-8.789 8.789-23.438 2.93-32.227s-5.859-20.508-17.578-26.367c-14.648-11.719-11.719-32.227-20.508-38.086s-14.648-8.789-14.648-17.578c-2.93-11.719-5.859-23.438-2.93-46.875 2.93-20.508 2.93-11.719 5.859-20.508s5.859-32.227 8.789-43.945c5.859-8.789 8.789-23.438 17.578-32.227s29.297-32.227 73.242-38.086c26.367-2.93 43.945 0 64.453 5.859 23.438 8.789 49.805 41.016 55.664 58.594s5.859 26.367 5.859 41.016c0 2.93 0 8.789 0 23.438 0 5.859 5.859 11.719-2.93 55.664-5.859 14.648-5.859 20.508-20.508 32.227-8.789 5.859-11.719 20.508-20.508 26.367-11.719 8.789-8.789 23.438-5.859 38.086s11.719 14.648 26.367 23.438c14.648 8.789 87.891 41.016 108.398 70.313 17.578 29.297 43.945 43.945 49.805 128.906 5.859 29.297 2.93 35.156 2.93 67.383s2.93 38.086 2.93 67.383h-483.398c0 0-8.789-96.68-17.578-82.031-11.719 14.648-26.367 84.961-26.367 84.961h-477.539c0 0-14.648-70.313-20.508-84.961-5.859-8.789-11.719 84.961-11.719 84.961h-465.82c0 0 2.93-38.086 5.859-58.594 2.93-32.227 2.93-70.313 11.719-99.609 8.789-32.227 8.789-46.875 26.367-64.453 20.508-14.648 32.227-26.367 46.875-35.156 26.367-11.719 64.453-41.016 38.086-111.328-20.508-46.875 2.93-117.188 29.297-158.203 26.367-38.086 38.086-70.313 93.75-70.313s96.68 61.523 108.398 102.539c8.789 43.945 14.648 96.68 2.93 134.766-14.648 43.945 0 67.383 61.523 99.609 23.438 11.719 32.227 49.805 38.086 61.523z\"></path>\n</svg>",
+          "size": 50,
+          "h": 50,
+          "color": "rgb(47, 124, 255)"
+         },
+         "gap": 10,
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 80,
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "h",
+         "l": 2,
+         "html": "<span id=\"Cultural\" style=\"color:rgb(47, 124, 255);font-weight:600;font-family:Josefin Sans\">Cultural &amp; Spiritual Tattoos</span>",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontFamily": "Yeseva One",
+          "fontSize": "48px",
+          "fontWeight": "400",
+          "lineHeight": "54.864px"
+         },
+         "id": "Cultural",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "Tattoos have been around since 3300 BCE. The amazing history of tattoos and their cultural and spiritual influences continue to shape our culture.",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontSize": "19.2px",
+          "fontWeight": "400",
+          "lineHeight": "28.8px"
+         },
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 33.3,
+       "s": {
+        "backgroundColor": "rgba(204, 204, 204, 0.2)",
+        "borderRadius": "6px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/04/Cultural_SpiritualBuddahistTattoo.png",
+         "w": 540,
+         "h": 540,
+         "alt": "",
+         "dw": 344,
+         "radius": "6px",
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "row",
+         "justify": "center",
+         "items": "stretch",
+         "gap": 0,
+         "c": [
+          {
+           "t": "col",
+           "w": 100,
+           "s": {
+            "paddingTop": "30px",
+            "paddingBottom": "30px",
+            "paddingLeft": "30px",
+            "paddingRight": "30px"
+           },
+           "pad": 0,
+           "align": "left",
+           "c": [
+            {
+             "t": "h",
+             "l": 4,
+             "html": "The spiritual significance of Buddhist tattoos",
+             "s": {
+              "color": "rgb(13, 13, 13)",
+              "fontFamily": "Yeseva One",
+              "fontSize": "22.4px",
+              "fontWeight": "400",
+              "lineHeight": "31.36px"
+             },
+             "m": [
+              0,
+              20
+             ]
+            },
+            {
+             "t": "buttons",
+             "items": [
+              {
+               "label": "Read more",
+               "icon": {
+                "svg": "<svg version=\"1.1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" viewBox=\"0 0 512 545.5\"><path d=\"M145.5 108.5l168 168L325 288l-11.5 11.5-168 168-22.5-23L279.5 288 123 131.5zm112 0l168 168L437 288l-11.5 11.5-168 168-22.5-23L391.5 288 235 131.5z\"></path></svg>",
+                "size": 15,
+                "h": 16,
+                "color": "rgb(153, 153, 153)"
+               },
+               "iconAfter": true,
+               "href": "/the-spiritual-significance-of-buddhist-tattoos",
+               "target": "_blank",
+               "s": {
+                "color": "rgb(153, 153, 153)",
+                "fontWeight": "600",
+                "lineHeight": "24px"
+               }
+              }
+             ],
+             "align": "normal",
+             "link": true,
+             "m": [
+              0,
+              0
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "t": "col",
+       "w": 33.3,
+       "s": {
+        "backgroundColor": "rgba(204, 204, 204, 0.2)",
+        "borderRadius": "6px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/04/Cultural_ReligiousTattooAndTheirSignificance.png",
+         "w": 540,
+         "h": 540,
+         "alt": "",
+         "dw": 344,
+         "radius": "6px",
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "row",
+         "justify": "center",
+         "items": "stretch",
+         "gap": 0,
+         "c": [
+          {
+           "t": "col",
+           "w": 100,
+           "s": {
+            "paddingTop": "30px",
+            "paddingBottom": "30px",
+            "paddingLeft": "30px",
+            "paddingRight": "30px"
+           },
+           "pad": 0,
+           "align": "left",
+           "c": [
+            {
+             "t": "h",
+             "l": 4,
+             "html": "Religious tattoos and their significance",
+             "s": {
+              "color": "rgb(13, 13, 13)",
+              "fontFamily": "Yeseva One",
+              "fontSize": "22.4px",
+              "fontWeight": "400",
+              "lineHeight": "31.36px"
+             },
+             "m": [
+              0,
+              20
+             ]
+            },
+            {
+             "t": "buttons",
+             "items": [
+              {
+               "label": "Read more",
+               "icon": {
+                "svg": "<svg version=\"1.1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" viewBox=\"0 0 512 545.5\"><path d=\"M145.5 108.5l168 168L325 288l-11.5 11.5-168 168-22.5-23L279.5 288 123 131.5zm112 0l168 168L437 288l-11.5 11.5-168 168-22.5-23L391.5 288 235 131.5z\"></path></svg>",
+                "size": 15,
+                "h": 16,
+                "color": "rgb(153, 153, 153)"
+               },
+               "iconAfter": true,
+               "href": "/religious-tattoos-and-their-significance",
+               "target": "_blank",
+               "s": {
+                "color": "rgb(153, 153, 153)",
+                "fontWeight": "600",
+                "lineHeight": "24px"
+               }
+              }
+             ],
+             "align": "normal",
+             "link": true,
+             "m": [
+              0,
+              0
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "t": "col",
+       "w": 33.3,
+       "s": {
+        "backgroundColor": "rgba(204, 204, 204, 0.2)",
+        "borderRadius": "6px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/04/Cultural_HowTattoosAreViewedInDifferentReligions.png",
+         "w": 540,
+         "h": 540,
+         "alt": "",
+         "dw": 344,
+         "radius": "6px",
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "row",
+         "justify": "center",
+         "items": "stretch",
+         "gap": 0,
+         "c": [
+          {
+           "t": "col",
+           "w": 100,
+           "s": {
+            "paddingTop": "30px",
+            "paddingBottom": "30px",
+            "paddingLeft": "30px",
+            "paddingRight": "30px"
+           },
+           "pad": 0,
+           "align": "left",
+           "c": [
+            {
+             "t": "h",
+             "l": 4,
+             "html": "How tattoos are viewed in different religions",
+             "s": {
+              "color": "rgb(13, 13, 13)",
+              "fontFamily": "Yeseva One",
+              "fontSize": "22.4px",
+              "fontWeight": "400",
+              "lineHeight": "31.36px"
+             },
+             "m": [
+              0,
+              20
+             ]
+            },
+            {
+             "t": "buttons",
+             "items": [
+              {
+               "label": "Read more",
+               "icon": {
+                "svg": "<svg version=\"1.1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" viewBox=\"0 0 512 545.5\"><path d=\"M145.5 108.5l168 168L325 288l-11.5 11.5-168 168-22.5-23L279.5 288 123 131.5zm112 0l168 168L437 288l-11.5 11.5-168 168-22.5-23L391.5 288 235 131.5z\"></path></svg>",
+                "size": 15,
+                "h": 16,
+                "color": "rgb(153, 153, 153)"
+               },
+               "iconAfter": true,
+               "href": "/how-tattoos-are-viewed-in-different-religions",
+               "target": "_blank",
+               "s": {
+                "color": "rgb(153, 153, 153)",
+                "fontWeight": "600",
+                "lineHeight": "24px"
+               }
+              }
+             ],
+             "align": "normal",
+             "link": true,
+             "m": [
+              0,
+              0
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "t": "col",
+       "w": 33.3,
+       "s": {
+        "backgroundColor": "rgba(204, 204, 204, 0.2)",
+        "borderRadius": "6px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/06/Henna1.png",
+         "w": 586,
+         "h": 799,
+         "alt": "",
+         "dw": 344,
+         "radius": "6px",
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "row",
+         "justify": "center",
+         "items": "stretch",
+         "gap": 0,
+         "c": [
+          {
+           "t": "col",
+           "w": 100,
+           "s": {
+            "paddingTop": "30px",
+            "paddingBottom": "30px",
+            "paddingLeft": "30px",
+            "paddingRight": "30px"
+           },
+           "pad": 0,
+           "align": "left",
+           "c": [
+            {
+             "t": "h",
+             "l": 4,
+             "html": "Henna Tattoos and their signifcance",
+             "s": {
+              "color": "rgb(13, 13, 13)",
+              "fontFamily": "Yeseva One",
+              "fontSize": "22.4px",
+              "fontWeight": "400",
+              "lineHeight": "31.36px"
+             },
+             "m": [
+              0,
+              20
+             ]
+            },
+            {
+             "t": "buttons",
+             "items": [
+              {
+               "label": "Read more",
+               "icon": {
+                "svg": "<svg version=\"1.1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" viewBox=\"0 0 512 545.5\"><path d=\"M145.5 108.5l168 168L325 288l-11.5 11.5-168 168-22.5-23L279.5 288 123 131.5zm112 0l168 168L437 288l-11.5 11.5-168 168-22.5-23L391.5 288 235 131.5z\"></path></svg>",
+                "size": 15,
+                "h": 16,
+                "color": "rgb(153, 153, 153)"
+               },
+               "iconAfter": true,
+               "href": "/henna-tattoos",
+               "target": "_blank",
+               "s": {
+                "color": "rgb(153, 153, 153)",
+                "fontWeight": "600",
+                "lineHeight": "24px"
+               }
+              }
+             ],
+             "align": "normal",
+             "link": true,
+             "m": [
+              0,
+              0
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 80,
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "hr",
+         "color": "rgb(47, 124, 255)",
+         "thick": 3,
+         "widthPct": 50,
+         "icon": {
+          "svg": "<svg version=\"1.1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" viewBox=\"0 0 1920 1896.0833\"><path d=\"M896 1408l336-384H464l-336 384h768zM1909 331q15 34 9.5 71.5T1888 468L992 1492q-38 44-96 44H128q-38 0-69.5-20.5T11 1461q-15-34-9.5-71.5T32 1324L928 300q38-44 96-44h768q38 0 69.5 20.5T1909 331z\"></path></svg>",
+          "size": 50,
+          "h": 49,
+          "color": "rgb(47, 124, 255)"
+         },
+         "gap": 10,
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "h",
+         "l": 2,
+         "html": "<span id=\"Removal\" style=\"color:rgb(47, 124, 255);font-weight:600;font-family:Josefin Sans\">Tattoo Removal &amp; Cover-Ups</span>",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontFamily": "Yeseva One",
+          "fontSize": "48px",
+          "fontWeight": "400",
+          "lineHeight": "54.864px"
+         },
+         "id": "Removal",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "While we hope no one has to go through this procedure. We intend on providing you the necessary information to make an informed decision of the steps involved.",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontSize": "19.2px",
+          "fontWeight": "400",
+          "lineHeight": "28.8px"
+         },
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 33.3,
+       "s": {
+        "backgroundColor": "rgba(204, 204, 204, 0.2)",
+        "borderRadius": "6px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/04/Tat_removal_LaserTattooRemoval.png",
+         "w": 540,
+         "h": 540,
+         "alt": "",
+         "dw": 344,
+         "radius": "6px",
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "row",
+         "justify": "center",
+         "items": "stretch",
+         "gap": 0,
+         "c": [
+          {
+           "t": "col",
+           "w": 100,
+           "s": {
+            "paddingTop": "30px",
+            "paddingBottom": "30px",
+            "paddingLeft": "30px",
+            "paddingRight": "30px"
+           },
+           "pad": 0,
+           "align": "left",
+           "c": [
+            {
+             "t": "h",
+             "l": 4,
+             "html": "Everything you need to know about laser tattoo removal",
+             "s": {
+              "color": "rgb(13, 13, 13)",
+              "fontFamily": "Yeseva One",
+              "fontSize": "22.4px",
+              "fontWeight": "400",
+              "lineHeight": "31.36px"
+             },
+             "m": [
+              0,
+              20
+             ]
+            },
+            {
+             "t": "buttons",
+             "items": [
+              {
+               "label": "Read more",
+               "icon": {
+                "svg": "<svg version=\"1.1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" viewBox=\"0 0 512 545.5\"><path d=\"M145.5 108.5l168 168L325 288l-11.5 11.5-168 168-22.5-23L279.5 288 123 131.5zm112 0l168 168L437 288l-11.5 11.5-168 168-22.5-23L391.5 288 235 131.5z\"></path></svg>",
+                "size": 15,
+                "h": 16,
+                "color": "rgb(153, 153, 153)"
+               },
+               "iconAfter": true,
+               "href": "/everything-you-need-to-know-about-laser-tattoo-removal",
+               "target": "_blank",
+               "s": {
+                "color": "rgb(153, 153, 153)",
+                "fontWeight": "600",
+                "lineHeight": "24px"
+               }
+              }
+             ],
+             "align": "normal",
+             "link": true,
+             "m": [
+              0,
+              0
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "t": "col",
+       "w": 33.3,
+       "s": {
+        "backgroundColor": "rgba(204, 204, 204, 0.2)",
+        "borderRadius": "6px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/04/Tat_removal_CanATattooBeCompletelyRemoved.png",
+         "w": 540,
+         "h": 540,
+         "alt": "",
+         "dw": 344,
+         "radius": "6px",
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "row",
+         "justify": "center",
+         "items": "stretch",
+         "gap": 0,
+         "c": [
+          {
+           "t": "col",
+           "w": 100,
+           "s": {
+            "paddingTop": "30px",
+            "paddingBottom": "30px",
+            "paddingLeft": "30px",
+            "paddingRight": "30px"
+           },
+           "pad": 0,
+           "align": "left",
+           "c": [
+            {
+             "t": "h",
+             "l": 4,
+             "html": "Can a tattoo be completely removed?",
+             "s": {
+              "color": "rgb(13, 13, 13)",
+              "fontFamily": "Yeseva One",
+              "fontSize": "22.4px",
+              "fontWeight": "400",
+              "lineHeight": "31.36px"
+             },
+             "m": [
+              0,
+              20
+             ]
+            },
+            {
+             "t": "buttons",
+             "items": [
+              {
+               "label": "Read more",
+               "icon": {
+                "svg": "<svg version=\"1.1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" viewBox=\"0 0 512 545.5\"><path d=\"M145.5 108.5l168 168L325 288l-11.5 11.5-168 168-22.5-23L279.5 288 123 131.5zm112 0l168 168L437 288l-11.5 11.5-168 168-22.5-23L391.5 288 235 131.5z\"></path></svg>",
+                "size": 15,
+                "h": 16,
+                "color": "rgb(153, 153, 153)"
+               },
+               "iconAfter": true,
+               "href": "/can-a-tattoo-be-completely-removed",
+               "target": "_blank",
+               "s": {
+                "color": "rgb(153, 153, 153)",
+                "fontWeight": "600",
+                "lineHeight": "24px"
+               }
+              }
+             ],
+             "align": "normal",
+             "link": true,
+             "m": [
+              0,
+              0
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "t": "col",
+       "w": 33.3,
+       "s": {
+        "backgroundColor": "rgba(204, 204, 204, 0.2)",
+        "borderRadius": "6px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/04/Tat_removal_HowLongDoesTattooRemovalTake.png",
+         "w": 540,
+         "h": 540,
+         "alt": "",
+         "dw": 344,
+         "radius": "6px",
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "row",
+         "justify": "center",
+         "items": "stretch",
+         "gap": 0,
+         "c": [
+          {
+           "t": "col",
+           "w": 100,
+           "s": {
+            "paddingTop": "30px",
+            "paddingBottom": "30px",
+            "paddingLeft": "30px",
+            "paddingRight": "30px"
+           },
+           "pad": 0,
+           "align": "left",
+           "c": [
+            {
+             "t": "h",
+             "l": 4,
+             "html": "How long does tattoo removal take?",
+             "s": {
+              "color": "rgb(13, 13, 13)",
+              "fontFamily": "Yeseva One",
+              "fontSize": "22.4px",
+              "fontWeight": "400",
+              "lineHeight": "31.36px"
+             },
+             "m": [
+              0,
+              20
+             ]
+            },
+            {
+             "t": "buttons",
+             "items": [
+              {
+               "label": "Read more",
+               "icon": {
+                "svg": "<svg version=\"1.1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" viewBox=\"0 0 512 545.5\"><path d=\"M145.5 108.5l168 168L325 288l-11.5 11.5-168 168-22.5-23L279.5 288 123 131.5zm112 0l168 168L437 288l-11.5 11.5-168 168-22.5-23L391.5 288 235 131.5z\"></path></svg>",
+                "size": 15,
+                "h": 16,
+                "color": "rgb(153, 153, 153)"
+               },
+               "iconAfter": true,
+               "href": "/how-long-does-tattoo-removal-take",
+               "target": "_blank",
+               "s": {
+                "color": "rgb(153, 153, 153)",
+                "fontWeight": "600",
+                "lineHeight": "24px"
+               }
+              }
+             ],
+             "align": "normal",
+             "link": true,
+             "m": [
+              0,
+              0
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "t": "col",
+       "w": 33.3,
+       "s": {
+        "backgroundColor": "rgba(204, 204, 204, 0.2)",
+        "borderRadius": "6px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/04/Tat_removal_PainLevelOfLaserTattooRemoval.png",
+         "w": 540,
+         "h": 540,
+         "alt": "",
+         "dw": 344,
+         "radius": "6px",
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "row",
+         "justify": "center",
+         "items": "stretch",
+         "gap": 0,
+         "c": [
+          {
+           "t": "col",
+           "w": 100,
+           "s": {
+            "paddingTop": "30px",
+            "paddingBottom": "30px",
+            "paddingLeft": "30px",
+            "paddingRight": "30px"
+           },
+           "pad": 0,
+           "align": "left",
+           "c": [
+            {
+             "t": "h",
+             "l": 4,
+             "html": "The pain level of laser tattoo removal vs. getting a tattoo",
+             "s": {
+              "color": "rgb(13, 13, 13)",
+              "fontFamily": "Yeseva One",
+              "fontSize": "22.4px",
+              "fontWeight": "400",
+              "lineHeight": "31.36px"
+             },
+             "m": [
+              0,
+              20
+             ]
+            },
+            {
+             "t": "buttons",
+             "items": [
+              {
+               "label": "Read more",
+               "icon": {
+                "svg": "<svg version=\"1.1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" viewBox=\"0 0 512 545.5\"><path d=\"M145.5 108.5l168 168L325 288l-11.5 11.5-168 168-22.5-23L279.5 288 123 131.5zm112 0l168 168L437 288l-11.5 11.5-168 168-22.5-23L391.5 288 235 131.5z\"></path></svg>",
+                "size": 15,
+                "h": 16,
+                "color": "rgb(153, 153, 153)"
+               },
+               "iconAfter": true,
+               "href": "/the-pain-level-of-laser-tattoo-removal-vs-getting-a-tattoo",
+               "target": "_blank",
+               "s": {
+                "color": "rgb(153, 153, 153)",
+                "fontWeight": "600",
+                "lineHeight": "24px"
+               }
+              }
+             ],
+             "align": "normal",
+             "link": true,
+             "m": [
+              0,
+              0
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "t": "col",
+       "w": 33.3,
+       "s": {
+        "backgroundColor": "rgba(204, 204, 204, 0.2)",
+        "borderRadius": "6px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/04/Tat_removal_CostOfTattooRemoval.png",
+         "w": 540,
+         "h": 540,
+         "alt": "",
+         "dw": 344,
+         "radius": "6px",
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "row",
+         "justify": "center",
+         "items": "stretch",
+         "gap": 0,
+         "c": [
+          {
+           "t": "col",
+           "w": 100,
+           "s": {
+            "paddingTop": "30px",
+            "paddingBottom": "30px",
+            "paddingLeft": "30px",
+            "paddingRight": "30px"
+           },
+           "pad": 0,
+           "align": "left",
+           "c": [
+            {
+             "t": "h",
+             "l": 4,
+             "html": "The cost of tattoo removal",
+             "s": {
+              "color": "rgb(13, 13, 13)",
+              "fontFamily": "Yeseva One",
+              "fontSize": "22.4px",
+              "fontWeight": "400",
+              "lineHeight": "31.36px"
+             },
+             "m": [
+              0,
+              20
+             ]
+            },
+            {
+             "t": "buttons",
+             "items": [
+              {
+               "label": "Read more",
+               "icon": {
+                "svg": "<svg version=\"1.1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" viewBox=\"0 0 512 545.5\"><path d=\"M145.5 108.5l168 168L325 288l-11.5 11.5-168 168-22.5-23L279.5 288 123 131.5zm112 0l168 168L437 288l-11.5 11.5-168 168-22.5-23L391.5 288 235 131.5z\"></path></svg>",
+                "size": 15,
+                "h": 16,
+                "color": "rgb(153, 153, 153)"
+               },
+               "iconAfter": true,
+               "href": "/the-cost-of-tattoo-removal",
+               "target": "_blank",
+               "s": {
+                "color": "rgb(153, 153, 153)",
+                "fontWeight": "600",
+                "lineHeight": "24px"
+               }
+              }
+             ],
+             "align": "normal",
+             "link": true,
+             "m": [
+              0,
+              0
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "t": "col",
+       "w": 33.3,
+       "s": {
+        "backgroundColor": "rgba(204, 204, 204, 0.2)",
+        "borderRadius": "6px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/04/Tat_removal_TattooCoverUps.png",
+         "w": 540,
+         "h": 540,
+         "alt": "",
+         "dw": 344,
+         "radius": "6px",
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "row",
+         "justify": "center",
+         "items": "stretch",
+         "gap": 0,
+         "c": [
+          {
+           "t": "col",
+           "w": 100,
+           "s": {
+            "paddingTop": "30px",
+            "paddingBottom": "30px",
+            "paddingLeft": "30px",
+            "paddingRight": "30px"
+           },
+           "pad": 0,
+           "align": "left",
+           "c": [
+            {
+             "t": "h",
+             "l": 4,
+             "html": "Tattoo cover-ups",
+             "s": {
+              "color": "rgb(13, 13, 13)",
+              "fontFamily": "Yeseva One",
+              "fontSize": "22.4px",
+              "fontWeight": "400",
+              "lineHeight": "31.36px"
+             },
+             "m": [
+              0,
+              20
+             ]
+            },
+            {
+             "t": "buttons",
+             "items": [
+              {
+               "label": "Read more",
+               "icon": {
+                "svg": "<svg version=\"1.1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" viewBox=\"0 0 512 545.5\"><path d=\"M145.5 108.5l168 168L325 288l-11.5 11.5-168 168-22.5-23L279.5 288 123 131.5zm112 0l168 168L437 288l-11.5 11.5-168 168-22.5-23L391.5 288 235 131.5z\"></path></svg>",
+                "size": 15,
+                "h": 16,
+                "color": "rgb(153, 153, 153)"
+               },
+               "iconAfter": true,
+               "href": "/tattoo-cover-ups",
+               "target": "_blank",
+               "s": {
+                "color": "rgb(153, 153, 153)",
+                "fontWeight": "600",
+                "lineHeight": "24px"
+               }
+              }
+             ],
+             "align": "normal",
+             "link": true,
+             "m": [
+              0,
+              0
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "t": "col",
+       "w": 33.3,
+       "s": {
+        "backgroundColor": "rgba(204, 204, 204, 0.2)",
+        "borderRadius": "6px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/04/Tat_removal_BestTypesOfStylesForCoverUps.png",
+         "w": 540,
+         "h": 540,
+         "alt": "",
+         "dw": 344,
+         "radius": "6px",
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "row",
+         "justify": "center",
+         "items": "stretch",
+         "gap": 0,
+         "c": [
+          {
+           "t": "col",
+           "w": 100,
+           "s": {
+            "paddingTop": "30px",
+            "paddingBottom": "30px",
+            "paddingLeft": "30px",
+            "paddingRight": "30px"
+           },
+           "pad": 0,
+           "align": "left",
+           "c": [
+            {
+             "t": "h",
+             "l": 4,
+             "html": "The best types of tattoos for covering up old ink",
+             "s": {
+              "color": "rgb(13, 13, 13)",
+              "fontFamily": "Yeseva One",
+              "fontSize": "22.4px",
+              "fontWeight": "400",
+              "lineHeight": "31.36px"
+             },
+             "m": [
+              0,
+              20
+             ]
+            },
+            {
+             "t": "buttons",
+             "items": [
+              {
+               "label": "Read more",
+               "icon": {
+                "svg": "<svg version=\"1.1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" viewBox=\"0 0 512 545.5\"><path d=\"M145.5 108.5l168 168L325 288l-11.5 11.5-168 168-22.5-23L279.5 288 123 131.5zm112 0l168 168L437 288l-11.5 11.5-168 168-22.5-23L391.5 288 235 131.5z\"></path></svg>",
+                "size": 15,
+                "h": 16,
+                "color": "rgb(153, 153, 153)"
+               },
+               "iconAfter": true,
+               "href": "/the-best-types-of-tattoos-for-covering-up-old-ink",
+               "target": "_blank",
+               "s": {
+                "color": "rgb(153, 153, 153)",
+                "fontWeight": "600",
+                "lineHeight": "24px"
+               }
+              }
+             ],
+             "align": "normal",
+             "link": true,
+             "m": [
+              0,
+              0
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "t": "col",
+       "w": 33.3,
+       "s": {
+        "backgroundColor": "rgba(204, 204, 204, 0.2)",
+        "borderRadius": "6px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/04/Tat_removal_HowToChooseATattooArtist.png",
+         "w": 540,
+         "h": 540,
+         "alt": "",
+         "dw": 344,
+         "radius": "6px",
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "row",
+         "justify": "center",
+         "items": "stretch",
+         "gap": 0,
+         "c": [
+          {
+           "t": "col",
+           "w": 100,
+           "s": {
+            "paddingTop": "30px",
+            "paddingBottom": "30px",
+            "paddingLeft": "30px",
+            "paddingRight": "30px"
+           },
+           "pad": 0,
+           "align": "left",
+           "c": [
+            {
+             "t": "h",
+             "l": 4,
+             "html": "How to choose an artist for a cover-up tattoo",
+             "s": {
+              "color": "rgb(13, 13, 13)",
+              "fontFamily": "Yeseva One",
+              "fontSize": "22.4px",
+              "fontWeight": "400",
+              "lineHeight": "31.36px"
+             },
+             "m": [
+              0,
+              20
+             ]
+            },
+            {
+             "t": "buttons",
+             "items": [
+              {
+               "label": "Read more",
+               "icon": {
+                "svg": "<svg version=\"1.1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" viewBox=\"0 0 512 545.5\"><path d=\"M145.5 108.5l168 168L325 288l-11.5 11.5-168 168-22.5-23L279.5 288 123 131.5zm112 0l168 168L437 288l-11.5 11.5-168 168-22.5-23L391.5 288 235 131.5z\"></path></svg>",
+                "size": 15,
+                "h": 16,
+                "color": "rgb(153, 153, 153)"
+               },
+               "iconAfter": true,
+               "href": "/how-to-choose-an-artist-for-a-cover-up-tattoo",
+               "target": "_blank",
+               "s": {
+                "color": "rgb(153, 153, 153)",
+                "fontWeight": "600",
+                "lineHeight": "24px"
+               }
+              }
+             ],
+             "align": "normal",
+             "link": true,
+             "m": [
+              0,
+              0
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "t": "col",
+       "w": 33.3,
+       "s": {
+        "backgroundColor": "rgba(204, 204, 204, 0.2)",
+        "borderRadius": "6px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/04/DosDoTat_removal_ntCoveringUpTattooNames.png",
+         "w": 540,
+         "h": 540,
+         "alt": "",
+         "dw": 344,
+         "radius": "6px",
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "row",
+         "justify": "center",
+         "items": "stretch",
+         "gap": 0,
+         "c": [
+          {
+           "t": "col",
+           "w": 100,
+           "s": {
+            "paddingTop": "30px",
+            "paddingBottom": "30px",
+            "paddingLeft": "30px",
+            "paddingRight": "30px"
+           },
+           "pad": 0,
+           "align": "left",
+           "c": [
+            {
+             "t": "h",
+             "l": 4,
+             "html": "The do’s and don’ts of covering up names in tattoos",
+             "s": {
+              "color": "rgb(13, 13, 13)",
+              "fontFamily": "Yeseva One",
+              "fontSize": "22.4px",
+              "fontWeight": "400",
+              "lineHeight": "31.36px"
+             },
+             "m": [
+              0,
+              20
+             ]
+            },
+            {
+             "t": "buttons",
+             "items": [
+              {
+               "label": "Read more",
+               "icon": {
+                "svg": "<svg version=\"1.1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" viewBox=\"0 0 512 545.5\"><path d=\"M145.5 108.5l168 168L325 288l-11.5 11.5-168 168-22.5-23L279.5 288 123 131.5zm112 0l168 168L437 288l-11.5 11.5-168 168-22.5-23L391.5 288 235 131.5z\"></path></svg>",
+                "size": 15,
+                "h": 16,
+                "color": "rgb(153, 153, 153)"
+               },
+               "iconAfter": true,
+               "href": "/the-dos-and-donts-of-covering-up-names-in-tattoos",
+               "target": "_blank",
+               "s": {
+                "color": "rgb(153, 153, 153)",
+                "fontWeight": "600",
+                "lineHeight": "24px"
+               }
+              }
+             ],
+             "align": "normal",
+             "link": true,
+             "m": [
+              0,
+              0
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "t": "col",
+       "w": 33.3,
+       "s": {
+        "backgroundColor": "rgba(204, 204, 204, 0.2)",
+        "borderRadius": "6px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/04/Tat_removal_TattooingOverScars.png",
+         "w": 540,
+         "h": 540,
+         "alt": "",
+         "dw": 344,
+         "radius": "6px",
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "row",
+         "justify": "center",
+         "items": "stretch",
+         "gap": 0,
+         "c": [
+          {
+           "t": "col",
+           "w": 100,
+           "s": {
+            "paddingTop": "30px",
+            "paddingBottom": "30px",
+            "paddingLeft": "30px",
+            "paddingRight": "30px"
+           },
+           "pad": 0,
+           "align": "left",
+           "c": [
+            {
+             "t": "h",
+             "l": 4,
+             "html": "Can you tattoo over scars?",
+             "s": {
+              "color": "rgb(13, 13, 13)",
+              "fontFamily": "Yeseva One",
+              "fontSize": "22.4px",
+              "fontWeight": "400",
+              "lineHeight": "31.36px"
+             },
+             "m": [
+              0,
+              20
+             ]
+            },
+            {
+             "t": "buttons",
+             "items": [
+              {
+               "label": "Read more",
+               "icon": {
+                "svg": "<svg version=\"1.1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" viewBox=\"0 0 512 545.5\"><path d=\"M145.5 108.5l168 168L325 288l-11.5 11.5-168 168-22.5-23L279.5 288 123 131.5zm112 0l168 168L437 288l-11.5 11.5-168 168-22.5-23L391.5 288 235 131.5z\"></path></svg>",
+                "size": 15,
+                "h": 16,
+                "color": "rgb(153, 153, 153)"
+               },
+               "iconAfter": true,
+               "href": "/can-you-tattoo-over-scars",
+               "target": "_blank",
+               "s": {
+                "color": "rgb(153, 153, 153)",
+                "fontWeight": "600",
+                "lineHeight": "24px"
+               }
+              }
+             ],
+             "align": "normal",
+             "link": true,
+             "m": [
+              0,
+              0
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "unknown": []
+}

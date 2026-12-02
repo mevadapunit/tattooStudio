@@ -1,0 +1,98 @@
+{
+ "path": "/handpoke",
+ "title": "Handpoke",
+ "docTitle": "Handpoke – Find Your Inspiration",
+ "hero": {
+  "title": "Handpoke",
+  "s": {
+   "backgroundColor": "rgb(103, 83, 233)",
+   "backgroundImage": "/wp-content/uploads/2025/02/Dark-Art-Photography.jpg",
+   "backgroundSize": "cover",
+   "backgroundPosition": "67% 31%",
+   "paddingTop": "100px",
+   "paddingLeft": "20px",
+   "paddingRight": "20px",
+   "color": "rgb(255, 255, 255)",
+   "overlay": "rgb(0, 0, 0)/0.6"
+  },
+  "ts": {
+   "color": "rgb(255, 255, 255)",
+   "fontFamily": "Yeseva One",
+   "fontSize": "60.8px",
+   "fontWeight": "400",
+   "lineHeight": "76.608px"
+  },
+  "h": 327
+ },
+ "blocks": [
+  {
+   "t": "p",
+   "html": "Handpoke tattoos, also known as “stick-and-poke” tattoos, involve the application of ink using a single needle without the use of an electric tattoo machine. This method has ancient roots, with indigenous cultures practicing various handpoke techniques for centuries, predating the electric tattoo machine. The Polynesians, for instance, used a tool called a moli, while the Japanese employed traditional tebori tattoos with a nomi tool.",
+   "m": [
+    0,
+    16
+   ]
+  },
+  {
+   "t": "img",
+   "src": "/wp-content/uploads/2025/01/styles_Handpoked1.png",
+   "w": 750,
+   "h": 750,
+   "alt": "",
+   "dw": 750,
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "In modern times, the resurgence of handpoke tattoos can be traced back to prison and DIY punk subcultures, where individuals lacked access to advanced tattoo technology. Although the DIY aesthetic of handpoked tattoos gained popularity during the COVID-19 pandemic, the practice itself is not new, as tattooing has been present for thousands of years.",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "The appeal of handpoke tattoos lies in their rustic and organic appearance, with enthusiasts appreciating the imperfections akin to the Japanese concept of wabi-sabi. However, despite the DIY charm, it is recommended to consult a professional tattoo artist for such work. While the application method differs, the importance of expertise, hygiene, and safety remains crucial. Professional artists understand factors like pressure and depth to prevent issues like blowouts or ink fallout.",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "img",
+   "src": "/wp-content/uploads/2025/01/styles_Handpoked2.png",
+   "w": 750,
+   "h": 750,
+   "alt": "",
+   "dw": 750,
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "In conclusion, the unique appeal of handpoke tattoos, coupled with their historical significance, has led to a resurgence in popularity. Yet, seeking the services of a trained professional ensures not only the desired aesthetic but also a safe and hygienic tattooing experience. So, while contemplating a handpoke tattoo at home, it’s advisable to explore platforms connecting individuals with skilled handpoke tattoo artists.",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "img",
+   "src": "/wp-content/uploads/2025/01/styles_Handpoked3.png",
+   "w": 750,
+   "h": 750,
+   "alt": "",
+   "dw": 750,
+   "m": [
+    16,
+    0
+   ]
+  }
+ ],
+ "unknown": []
+}

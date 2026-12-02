@@ -1,0 +1,47 @@
+/vendor/
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Laravel 4 specific
+bootstrap/compiled.php
+app/storage/
+
+# Laravel 5 & Lumen specific
+public/storage
+public/hot
+
+# Laravel 5 & Lumen specific with changed public path
+public_html/storage
+public_html/hot
+
+storage/*.key
+/storage/logs/*.log
+.env
+Homestead.yaml
+Homestead.json
+/.vagrant
+.phpunit.result.cache
+
+# Local-only files (secrets, dumps, archives, reference copy)
+/tattoome-next/
+credentials.txt
+env_backup
+db_backup.sql
+*.sql
+*.zip
+error_log
+.DS_Store
+/cronlog/
+"= []"
+"erviceProviders = config('app.providers')"
+/public/__build
+.env.remote.bak
+
+# Uploaded media (Admin › Site pages) and the imported WordPress media library (see README)
+/public/uploads/
+/public/spa/site/wp-content/
+!/database/schema/mysql-schema.sql
+
+# Built by `npm run build` (CI builds it too)
+/public/build/

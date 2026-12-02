@@ -1,0 +1,90 @@
+{
+ "path": "/dark-art",
+ "title": "Dark Art",
+ "docTitle": "Dark Art – Find Your Inspiration",
+ "hero": {
+  "title": "Dark Art",
+  "s": {
+   "backgroundColor": "rgb(103, 83, 233)",
+   "backgroundImage": "/wp-content/uploads/2025/02/Dark-Art-Photography.jpg",
+   "backgroundSize": "cover",
+   "backgroundPosition": "67% 31%",
+   "paddingTop": "100px",
+   "paddingLeft": "20px",
+   "paddingRight": "20px",
+   "color": "rgb(255, 255, 255)",
+   "overlay": "rgb(0, 0, 0)/0.6"
+  },
+  "ts": {
+   "color": "rgb(255, 255, 255)",
+   "fontFamily": "Yeseva One",
+   "fontSize": "60.8px",
+   "fontWeight": "400",
+   "lineHeight": "76.608px"
+  },
+  "h": 327
+ },
+ "blocks": [
+  {
+   "t": "p",
+   "html": "This guide explores Dark Art and Horror tattoos, which feature supernatural and spooky imagery in black and gray. Key points include:",
+   "m": [
+    0,
+    16
+   ]
+  },
+  {
+   "t": "img",
+   "src": "/wp-content/uploads/2025/01/styles_Darkart1.png",
+   "w": 750,
+   "h": 750,
+   "alt": "",
+   "dw": 750,
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "list",
+   "html": "<ul><li>Dark Art or Horror tattoos showcase surreal and supernatural themes, emphasizing high contrast and surreal composition.</li><li>They serve as a means for the wearer to express complex, dark emotions without using words.</li><li>Many artists draw inspiration from classic horror films and figures like HR Giger.</li><li>Common elements in these tattoos include demons, witches, skulls, bats, and symbolic alchemical sigils.</li><li>The color palette is predominantly black and gray, though some artists incorporate color, and the composition often follows the organic shape of the body part.</li><li>Paul Booth, a prominent figure in Dark Art tattooing, pioneered the style and gained popularity for his freestyle approach, tattooing directly onto the skin without an outline.</li><li>Dark Art tattoos may not appeal to everyone, and their creation often stems from a place of catharsis for both artists and enthusiasts.</li><li>Paul Booth, in particular, expressed the intimate connection between the darkness in his art and his mental state, using the creative process to channel aggression.</li><li>The tattoos allow wearers to communicate their emotions to the world without words, but this openness comes with the challenge of no longer being able to conceal those emotions.</li><li>Some clients seek extreme designs, such as depictions of violence, reflecting a desire to embrace the unconventional and defy societal norms.</li><li>The decision to wear a Dark Art tattoo is personal, with motivations ranging from a love for horror to a means of self-expression.</li><li>Artists like Paul Acker cater to horror fans worldwide, creating vibrant, hyper-realistic portraits of iconic slasher film characters.</li></ul>",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "img",
+   "src": "/wp-content/uploads/2025/01/styles_Darkart2-1024x1024.png",
+   "w": 1024,
+   "h": 1024,
+   "alt": "",
+   "dw": 840,
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "Ultimately, choosing a Dark Art tattoo is an individual decision, and its impact on others may be more striking compared to conventional tattoo styles.",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "img",
+   "src": "/wp-content/uploads/2025/01/styles_Darkart3.png",
+   "w": 750,
+   "h": 750,
+   "alt": "",
+   "dw": 750,
+   "m": [
+    16,
+    0
+   ]
+  }
+ ],
+ "unknown": []
+}

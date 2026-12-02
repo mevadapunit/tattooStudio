@@ -1,0 +1,114 @@
+{
+ "path": "/paint-tattoo-style",
+ "title": "Paint Tattoo Style",
+ "docTitle": "Paint Tattoo Style – Find Your Inspiration",
+ "hero": {
+  "title": "Paint Tattoo Style",
+  "s": {
+   "backgroundColor": "rgb(103, 83, 233)",
+   "backgroundImage": "/wp-content/uploads/2025/02/Dark-Art-Photography.jpg",
+   "backgroundSize": "cover",
+   "backgroundPosition": "67% 31%",
+   "paddingTop": "100px",
+   "paddingLeft": "20px",
+   "paddingRight": "20px",
+   "color": "rgb(255, 255, 255)",
+   "overlay": "rgb(0, 0, 0)/0.6"
+  },
+  "ts": {
+   "color": "rgb(255, 255, 255)",
+   "fontFamily": "Yeseva One",
+   "fontSize": "60.8px",
+   "fontWeight": "400",
+   "lineHeight": "76.608px"
+  },
+  "h": 327
+ },
+ "blocks": [
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 100,
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "p",
+         "html": "Paint tattoo style is where the canvas meets the skin. Inspired by traditional brushwork, fine art, and contemporary painting techniques, this style transforms the body into a living artwork. With expressive strokes, splashes of color, and free-flowing movement, paint tattoos feel spontaneous, emotional, and deeply artistic.<br>Unlike traditional tattoo styles that rely on outlines and strict shading, paint tattoos often mimic the look of watercolor washes, oil brushstrokes, ink drips, or abstract expressionist textures. The result is a tattoo that looks like it was painted directly onto the skin with brush and palette, rather than needle and machine.",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/06/Paint-2.png",
+         "w": 432,
+         "h": 432,
+         "alt": "",
+         "dw": 432,
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br><br>Paint tattoos come in many forms. Some feature bold color streaks layered over realistic subjects. Others are purely abstract, capturing mood and energy without clear shapes. Many designs play with contrast — blending fine line illustration with loose, expressive color or splatter effects that feel wild and uncontained.<br>Color is central to this style. Artists use rich pigments, delicate gradients, and unexpected combinations to create movement and emotional impact. Whether it’s soft pastels, vivid neons, or moody earth tones, the goal is to replicate the feeling of real paint, ink, or watercolor on a canvas.<br><br>Technique is everything in paint tattooing. Artists must understand how to layer color, control flow, and suggest texture using tools designed for precision — all while simulating the chaos and beauty of traditional painting. It requires both technical skill and an artistic eye for balance, color theory, and emotion.<br>This style works beautifully across all areas of the body, but it shines on larger surfaces where the artwork can truly breathe — such as the back, upper arm, thigh, or ribcage. The placement often follows the natural movement of the body, allowing the tattoo to shift and flow like a brushstroke in motion.",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/06/Paint-3.png",
+         "w": 432,
+         "h": 432,
+         "alt": "",
+         "dw": 432,
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br><br>Paint tattoos are perfect for those who see their body as a creative canvas. They appeal to artists, free spirits, and individuals who are drawn to color, energy, and emotional expression. Whether bold or subtle, these tattoos are never static — they feel alive.<br><br>A paint tattoo is more than a design. It is a moment of creativity frozen in time, a raw expression of soul and color permanently woven into skin.",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "unknown": []
+}

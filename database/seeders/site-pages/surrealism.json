@@ -1,0 +1,126 @@
+{
+ "path": "/surrealism",
+ "title": "Surrealism",
+ "docTitle": "Surrealism – Find Your Inspiration",
+ "hero": {
+  "title": "Surrealism",
+  "s": {
+   "backgroundColor": "rgb(103, 83, 233)",
+   "backgroundImage": "/wp-content/uploads/2025/02/Dark-Art-Photography.jpg",
+   "backgroundSize": "cover",
+   "backgroundPosition": "67% 31%",
+   "paddingTop": "100px",
+   "paddingLeft": "20px",
+   "paddingRight": "20px",
+   "color": "rgb(255, 255, 255)",
+   "overlay": "rgb(0, 0, 0)/0.6"
+  },
+  "ts": {
+   "color": "rgb(255, 255, 255)",
+   "fontFamily": "Yeseva One",
+   "fontSize": "60.8px",
+   "fontWeight": "400",
+   "lineHeight": "76.608px"
+  },
+  "h": 327
+ },
+ "blocks": [
+  {
+   "t": "p",
+   "html": "Surrealism",
+   "m": [
+    0,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "Surrealism has had a significant influence on various art forms, including the tattoo industry. Here’s a brief background and history of Surrealism in relation to tattoo art:",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "img",
+   "src": "/wp-content/uploads/2025/01/styles_Surrealism1.png",
+   "w": 750,
+   "h": 750,
+   "alt": "",
+   "dw": 750,
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "<strong>Background of Surrealism:</strong> Surrealism emerged as an artistic movement in the early 20th century, primarily in Europe, as a response to the aftermath of World War I and the burgeoning psychological theories of Sigmund Freud. Led by figures like André Breton, Salvador Dalí, and Max Ernst, Surrealism sought to unlock the creative potential of the unconscious mind. The movement aimed to challenge conventional artistic techniques and societal norms, emphasizing the power of dreams, the subconscious, and irrationality.",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "<strong>Influence on Tattoo Art:</strong> Surrealist imagery, characterized by its dreamlike, bizarre, and often symbolic elements, has become a popular theme in tattoo art. Tattoo artists draw inspiration from Surrealism’s unconventional approach to reality, incorporating elements such as distorted figures, fantastical creatures, symbolic motifs, and juxtapositions of unrelated objects.",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "<strong>History within the Tattoo Industry:</strong> While tattooing itself has a rich and ancient history, the incorporation of Surrealist motifs into tattoo art gained prominence in the latter half of the 20th century and continues to be relevant in the contemporary tattoo industry. Tattoo artists have drawn inspiration from Surrealist painters like Salvador Dalí, René Magritte, and Max Ernst, adapting their iconic works into unique tattoo designs.",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "<strong>Key Characteristics in Surrealist Tattoo Art:</strong>",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "list",
+   "html": "<ul><li>Dreamlike Imagery: Surrealist tattoos often feature dream-inspired scenes or elements, blurring the lines between reality and fantasy.</li><li>Symbolism: Many Surrealist tattoos incorporate symbolic imagery that carries personal or universal meanings, often drawn from the subconscious.</li><li>Distorted Figures: Surrealist art frequently distorts or exaggerates the human form, creating visually striking and thought-provoking compositions.</li><li>Unexpected Juxtapositions: Surrealist tattoos may combine seemingly unrelated objects or concepts, inviting viewers to interpret their meaning in a subjective manner.</li></ul>",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "img",
+   "src": "/wp-content/uploads/2025/01/styles_Surrealism3.png",
+   "w": 750,
+   "h": 750,
+   "alt": "",
+   "dw": 750,
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "<strong>Contemporary Surrealist Tattoo Artists:</strong> Numerous tattoo artists specialize in Surrealist tattoo art, each bringing their unique style and interpretation to the genre. These artists often blend Surrealist motifs with other tattooing techniques, such as realism or neo-traditionalism, to create visually stunning and conceptually rich designs.",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "In summary, Surrealism’s influence on the tattoo industry is significant, with its emphasis on the subconscious, symbolism, and unconventional imagery providing fertile ground for creative expression within tattoo art.",
+   "m": [
+    16,
+    0
+   ]
+  }
+ ],
+ "unknown": []
+}

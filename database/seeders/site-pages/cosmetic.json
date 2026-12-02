@@ -1,0 +1,362 @@
+{
+ "path": "/cosmetic",
+ "title": "Cosmetic",
+ "docTitle": "Cosmetic – Find Your Inspiration",
+ "hero": {
+  "title": "Cosmetic",
+  "s": {
+   "backgroundColor": "rgb(103, 83, 233)",
+   "backgroundImage": "/wp-content/uploads/2025/02/Dark-Art-Photography.jpg",
+   "backgroundSize": "cover",
+   "backgroundPosition": "67% 31%",
+   "paddingTop": "100px",
+   "paddingLeft": "20px",
+   "paddingRight": "20px",
+   "color": "rgb(255, 255, 255)",
+   "overlay": "rgb(0, 0, 0)/0.6"
+  },
+  "ts": {
+   "color": "rgb(255, 255, 255)",
+   "fontFamily": "Yeseva One",
+   "fontSize": "60.8px",
+   "fontWeight": "400",
+   "lineHeight": "76.608px"
+  },
+  "h": 327
+ },
+ "blocks": [
+  {
+   "t": "p",
+   "html": "The tattoo style known as “cosmetic tattooing,” also referred to as “permanent makeup,” “micropigmentation,” or “semi-permanent makeup,” has its roots in ancient body modification practices and has evolved over centuries into a specialized form of artistry and cosmetic enhancement. Below is a detailed exploration of its history, development, and current significance.",
+   "m": [
+    0,
+    16
+   ]
+  },
+  {
+   "t": "hr",
+   "color": "rgb(128, 128, 128)",
+   "thick": 2,
+   "widthPct": 100,
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "html": "<strong>Origins and Ancient Practices</strong>",
+   "s": {
+    "color": "rgb(13, 13, 13)",
+    "fontFamily": "Yeseva One",
+    "fontSize": "48px",
+    "fontWeight": "400",
+    "lineHeight": "54.864px"
+   },
+   "m": [
+    24,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "Tattooing for decorative and ritualistic purposes dates back thousands of years, with evidence of its practice in cultures around the globe, such as:",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "list",
+   "html": "<ul><li><strong>Egypt (circa 2000 BCE):</strong> Tattoos found on mummies suggest the use of pigmentation for ritual or status purposes. Ancient Egyptians used natural pigments to enhance their appearance and for spiritual protection, a precursor to modern cosmetic tattooing.</li><li><strong>Asia (China and Japan):</strong> Cosmetic tattooing may have links to ancient Chinese and Japanese body art, where tattooing evolved into detailed forms of personal and spiritual expression. Eyebrow and facial decoration were common for beauty enhancement and status.</li><li><strong>Polynesia and Indigenous Tribes:</strong> These cultures have long histories of tattooing, including facial markings that accentuate natural features. Such practices foreshadowed the cosmetic enhancements of later eras.</li></ul>",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "hr",
+   "color": "rgb(128, 128, 128)",
+   "thick": 2,
+   "widthPct": 100,
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "html": "<strong>Early Modern Developments (19th-20th Century)</strong>",
+   "s": {
+    "color": "rgb(13, 13, 13)",
+    "fontFamily": "Yeseva One",
+    "fontSize": "48px",
+    "fontWeight": "400",
+    "lineHeight": "54.864px"
+   },
+   "m": [
+    24,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "The modern form of cosmetic tattooing began to take shape with advancements in tattoo technology and the demand for practical, permanent beauty solutions.",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "list",
+   "html": "<ul><li><strong>Early 20th Century:</strong> In the 1930s, women sought long-lasting beauty solutions such as permanent eyeliner or lip color, often referred to as “tattooed makeup.” These procedures were initially conducted by tattoo artists using traditional tattooing equipment and inks.</li><li><strong>1950s-1960s:</strong> Cosmetic tattooing gained popularity as a discreet way to enhance features like eyebrows, lips, and eyelashes. The stigma of tattoos began to diminish, and beauty salons started offering cosmetic tattooing services. However, the pigments used were often the same as body art tattoos, leading to unnatural-looking results.</li><li><strong>1970s-1980s:</strong> A breakthrough occurred when pigments were specifically formulated for facial use. This led to a more natural aesthetic and better skin compatibility. Micropigmentation began evolving as a specialized field within tattooing, with a focus on precision and artistry.</li></ul>",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "hr",
+   "color": "rgb(128, 128, 128)",
+   "thick": 2,
+   "widthPct": 100,
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "html": "<strong>Modern Cosmetic Tattooing</strong>",
+   "s": {
+    "color": "rgb(13, 13, 13)",
+    "fontFamily": "Yeseva One",
+    "fontSize": "48px",
+    "fontWeight": "400",
+    "lineHeight": "54.864px"
+   },
+   "m": [
+    24,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "By the late 20th century and into the 21st, cosmetic tattooing had transformed into a widely recognized and specialized industry with a focus on advanced techniques, safety, and natural aesthetics.",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "h",
+   "l": 3,
+   "html": "<strong>Technological Advancements</strong>",
+   "s": {
+    "color": "rgb(13, 13, 13)",
+    "fontFamily": "Yeseva One",
+    "fontSize": "28.8px",
+    "fontWeight": "400",
+    "lineHeight": "36px"
+   },
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "list",
+   "html": "<ul><li><strong>Machines and Needles:</strong> Modern cosmetic tattooing utilizes digital machines that allow for finer control, enabling precise application suited to delicate facial areas.</li><li><strong>Pigments:</strong> Contemporary pigments are created specifically for cosmetic use. They are designed to fade naturally over time, allowing for adjustments as personal styles or preferences change.</li><li><strong>Techniques:</strong> Methods such as microblading, nanoblading, and ombré shading were developed to replicate the natural appearance of hair strokes and soft gradients for brows, lips, and eyeliner.</li></ul>",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "h",
+   "l": 3,
+   "html": "<strong>Applications</strong>",
+   "s": {
+    "color": "rgb(13, 13, 13)",
+    "fontFamily": "Yeseva One",
+    "fontSize": "28.8px",
+    "fontWeight": "400",
+    "lineHeight": "36px"
+   },
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "list",
+   "html": "<ol><li><strong>Eyebrows:</strong> Microblading mimics natural hair strokes, creating a fuller appearance for sparse or uneven brows.</li><li><strong>Eyeliner:</strong> Permanent eyeliner enhances the lash line for a defined or subtle look.</li><li><strong>Lips:</strong> Lip blushing adds a natural tint and definition to lips.</li><li><strong>Areola Restoration:</strong> Post-surgical areola pigmentation for breast cancer survivors, blending artistry with medical application.</li><li><strong>Scalp Micropigmentation:</strong> Helps individuals with hair loss by simulating the appearance of hair follicles.</li><li><strong>Scar Camouflage:</strong> Neutralizes discoloration in scars or vitiligo-affected areas.</li></ol>",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "hr",
+   "color": "rgb(128, 128, 128)",
+   "thick": 2,
+   "widthPct": 100,
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "html": "<strong>Cultural and Aesthetic Evolution</strong>",
+   "s": {
+    "color": "rgb(13, 13, 13)",
+    "fontFamily": "Yeseva One",
+    "fontSize": "48px",
+    "fontWeight": "400",
+    "lineHeight": "54.864px"
+   },
+   "m": [
+    24,
+    16
+   ]
+  },
+  {
+   "t": "h",
+   "l": 3,
+   "html": "<strong>Popularity Surge</strong>",
+   "s": {
+    "color": "rgb(13, 13, 13)",
+    "fontFamily": "Yeseva One",
+    "fontSize": "28.8px",
+    "fontWeight": "400",
+    "lineHeight": "36px"
+   },
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "list",
+   "html": "<ul><li><strong>Global Trend:</strong> In the 2010s, social media platforms popularized microblading and lip blushing, showcasing the artistry and transformative results of cosmetic tattooing.</li><li><strong>Inclusivity:</strong> Techniques are now tailored to various skin tones and hair types, making cosmetic tattooing accessible and inclusive.</li></ul>",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "h",
+   "l": 3,
+   "html": "<strong>Medical Applications</strong>",
+   "s": {
+    "color": "rgb(13, 13, 13)",
+    "fontFamily": "Yeseva One",
+    "fontSize": "28.8px",
+    "fontWeight": "400",
+    "lineHeight": "36px"
+   },
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "Beyond aesthetics, cosmetic tattooing plays a significant role in medical and paramedical fields, offering confidence-restoring procedures for individuals with alopecia, burn scars, or post-surgical scarring.",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "hr",
+   "color": "rgb(128, 128, 128)",
+   "thick": 2,
+   "widthPct": 100,
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "html": "<strong>Safety and Regulation</strong>",
+   "s": {
+    "color": "rgb(13, 13, 13)",
+    "fontFamily": "Yeseva One",
+    "fontSize": "48px",
+    "fontWeight": "400",
+    "lineHeight": "54.864px"
+   },
+   "m": [
+    24,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "The growing popularity of cosmetic tattooing has brought attention to safety and training. Professionals undergo extensive training in:",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "list",
+   "html": "<ul><li><strong>Skin Anatomy:</strong> Understanding different skin types and layers for safe pigment application.</li><li><strong>Sanitation and Hygiene:</strong> Adherence to health regulations to prevent infections.</li><li><strong>Color Theory:</strong> Ensuring pigments match natural tones and complement individual features.</li></ul>",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "Governments in many countries have established regulations for licensing and standards to ensure safe practice.",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "hr",
+   "color": "rgb(128, 128, 128)",
+   "thick": 2,
+   "widthPct": 100,
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "h",
+   "l": 2,
+   "html": "<strong>Conclusion</strong>",
+   "s": {
+    "color": "rgb(13, 13, 13)",
+    "fontFamily": "Yeseva One",
+    "fontSize": "48px",
+    "fontWeight": "400",
+    "lineHeight": "54.864px"
+   },
+   "m": [
+    24,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "Cosmetic tattooing represents a fusion of ancient body art traditions and modern technology, blending aesthetics with functionality. Its history reflects humanity’s enduring desire for beauty, self-expression, and identity. Today, cosmetic tattooing continues to evolve, offering innovative solutions for both enhancement and restoration, and cementing its role as an integral part of the beauty and medical industries.",
+   "m": [
+    16,
+    0
+   ]
+  }
+ ],
+ "unknown": []
+}

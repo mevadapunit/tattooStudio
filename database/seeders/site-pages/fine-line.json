@@ -1,0 +1,122 @@
+{
+ "path": "/fine-line",
+ "title": "Fine Line",
+ "docTitle": "Fine Line – Find Your Inspiration",
+ "hero": {
+  "title": "Fine Line",
+  "s": {
+   "backgroundColor": "rgb(103, 83, 233)",
+   "backgroundImage": "/wp-content/uploads/2025/02/Dark-Art-Photography.jpg",
+   "backgroundSize": "cover",
+   "backgroundPosition": "67% 31%",
+   "paddingTop": "100px",
+   "paddingLeft": "20px",
+   "paddingRight": "20px",
+   "color": "rgb(255, 255, 255)",
+   "overlay": "rgb(0, 0, 0)/0.6"
+  },
+  "ts": {
+   "color": "rgb(255, 255, 255)",
+   "fontFamily": "Yeseva One",
+   "fontSize": "60.8px",
+   "fontWeight": "400",
+   "lineHeight": "76.608px"
+  },
+  "h": 327
+ },
+ "blocks": [
+  {
+   "t": "p",
+   "html": "Explore the current trend of thin-as-thread linework in tattooing, known as the Fine Line genre. This style emphasizes execution and application over a specific artistic style, providing virtually limitless subject matter possibilities. Fine Line tattoos have gained popularity for their subtlety, delicacy, and flexibility in size.",
+   "m": [
+    0,
+    16
+   ]
+  },
+  {
+   "t": "img",
+   "src": "/wp-content/uploads/2025/01/styles_Fineline1.png",
+   "w": 750,
+   "h": 750,
+   "alt": "",
+   "dw": 750,
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "The key characteristic of Fine Line tattoos is the use of thin needles, such as round liner needles or single needles, creating a hair-like aesthetic. Although predominantly executed in black and grey ink, Fine Line tattoos can be diverse in style. Some common styles that incorporate fine line techniques include Chicano, Illustrative, Minimalism, and Micro-Realism.",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "Chicano style, rooted in Mexican culture and born in California prisons, often relies on single-needle execution. Iconography includes depictions of women, heina, payasa, roses, intricate lettering, neighborhood scenes, and religious imagery.",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "Illustrative Fine Line tattoos reimagine traditional art forms, allowing for greater flexibility in design details. Techniques like stippling, dotwork, linework, and cross-hatching enable the recreation of masterwork sketches or illustrations with crisp, clean results.",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "img",
+   "src": "/wp-content/uploads/2025/01/styles_Fineline2.png",
+   "w": 750,
+   "h": 750,
+   "alt": "",
+   "dw": 750,
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "Fine Line Minimalism simplifies iconography, making it a high-trend style for tiny, subtle tattoos. Celebrities like Ariana Grande and Miley Cyrus have embraced this style, with Dr. Woo being a notable pioneer. Minimalist Fine Line tattoos allow individuals to convey meaningful images without adopting a heavily tattooed aesthetic.",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "Micro-Realism, a newer trend within realism and photo-realism tattoos, involves intricate details in a smaller scale. Fine Line application is utilized for both foundation and texture, appearing in color and black and grey. These tattoos stand out for their tiny size and lifelike details.",
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "img",
+   "src": "/wp-content/uploads/2025/01/styles_Fineline3.png",
+   "w": 750,
+   "h": 750,
+   "alt": "",
+   "dw": 750,
+   "m": [
+    16,
+    16
+   ]
+  },
+  {
+   "t": "p",
+   "html": "Whether you’re interested in Chicano, Illustrative, Minimalism, or Micro-Realism Fine Line tattoos, the trend offers a wide range of options for those seeking subtle, detailed, and versatile ink.",
+   "m": [
+    16,
+    0
+   ]
+  }
+ ],
+ "unknown": []
+}

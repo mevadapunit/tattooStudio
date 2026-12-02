@@ -1,0 +1,114 @@
+{
+ "path": "/engraving-tattoo-style",
+ "title": "Engraving Tattoo Style",
+ "docTitle": "Engraving Tattoo Style – Find Your Inspiration",
+ "hero": {
+  "title": "Engraving Tattoo Style",
+  "s": {
+   "backgroundColor": "rgb(103, 83, 233)",
+   "backgroundImage": "/wp-content/uploads/2025/02/Dark-Art-Photography.jpg",
+   "backgroundSize": "cover",
+   "backgroundPosition": "67% 31%",
+   "paddingTop": "100px",
+   "paddingLeft": "20px",
+   "paddingRight": "20px",
+   "color": "rgb(255, 255, 255)",
+   "overlay": "rgb(0, 0, 0)/0.6"
+  },
+  "ts": {
+   "color": "rgb(255, 255, 255)",
+   "fontFamily": "Yeseva One",
+   "fontSize": "60.8px",
+   "fontWeight": "400",
+   "lineHeight": "76.608px"
+  },
+  "h": 327
+ },
+ "blocks": [
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 100,
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "p",
+         "html": "Engraving tattoos are a striking fusion of classical art and modern technique. Inspired by the meticulous linework of antique engravings and etchings, this style brings the look of vintage printmaking directly onto the skin. It is refined, detailed, and timeless — like wearing an old masterpiece in living form.",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/06/Engraving-1.png",
+         "w": 432,
+         "h": 432,
+         "alt": "",
+         "dw": 432,
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br>This style is rooted in traditional methods of art reproduction, where metal plates were carved by hand to create illustrations for books, currency, and scientific diagrams. Artists in this tattoo genre take the same disciplined approach, using fine lines, cross-hatching, and stippling to simulate the textures and depth of engraved art.<br><br>The visual impact of engraving tattoos comes from their precision. Each line is deliberate. There are no soft gradients or painterly blends. Instead, depth is created through carefully layered lines, shadowed by cross-hatching and dotwork. This gives the artwork a sharp, high-contrast look that mimics the texture of hand-pressed ink on parchment or aged paper.<br>Subjects in this style often include historical figures, anatomical studies, mythological scenes, animals, botanical illustrations, celestial maps, and ornamental motifs. Some designs directly replicate old engravings from the Renaissance or Enlightenment eras, while others remix the aesthetic with modern subjects or surreal compositions.<br><br>Engraving tattoos are almost always done in black and gray, with little to no color. The absence of color draws attention to the technical mastery of the lines and allows the complexity of the artwork to speak for itself. In many ways, the style feels both ancient and futuristic — it reaches back to classical knowledge while still feeling cutting-edge in the tattoo world.<br>Because of their level of detail, these tattoos often work best on flat, larger areas of the body such as the upper arm, thigh, back, or chest. The scale allows the linework to breathe and the textures to fully develop without crowding the skin.",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/06/Engraving-2.png",
+         "w": 432,
+         "h": 432,
+         "alt": "",
+         "dw": 432,
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br><br>This style is ideal for clients who appreciate precision, symbolism, and artistic heritage. It speaks to those with a love for old-world craftsmanship, literature, architecture, and scientific illustration. Engraving tattoos do not just decorate the body — they tell stories with depth, structure, and reverence for the past.<br><br>Engraving tattoos are a testament to patience and precision. They are not simply ink on skin, but a celebration of knowledge, beauty, and the quiet power of lines carved with purpose.",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "unknown": []
+}

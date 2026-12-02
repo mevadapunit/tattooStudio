@@ -1,0 +1,114 @@
+{
+ "path": "/horror-tattoo-style",
+ "title": "Horror Tattoo Style",
+ "docTitle": "Horror Tattoo Style – Find Your Inspiration",
+ "hero": {
+  "title": "Horror Tattoo Style",
+  "s": {
+   "backgroundColor": "rgb(103, 83, 233)",
+   "backgroundImage": "/wp-content/uploads/2025/02/Dark-Art-Photography.jpg",
+   "backgroundSize": "cover",
+   "backgroundPosition": "67% 31%",
+   "paddingTop": "100px",
+   "paddingLeft": "20px",
+   "paddingRight": "20px",
+   "color": "rgb(255, 255, 255)",
+   "overlay": "rgb(0, 0, 0)/0.6"
+  },
+  "ts": {
+   "color": "rgb(255, 255, 255)",
+   "fontFamily": "Yeseva One",
+   "fontSize": "60.8px",
+   "fontWeight": "400",
+   "lineHeight": "76.608px"
+  },
+  "h": 327
+ },
+ "blocks": [
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 100,
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "p",
+         "html": "Horror tattoos are a fearless dive into the strange, the dark, and the macabre. This style embraces the eerie, the grotesque, and the unsettling — turning fear into art and nightmares into living imagery. Whether inspired by horror films, folklore, dark fantasy, or original visions, horror tattoos are designed to shock, captivate, and provoke emotion.<br>This style is not just about gore or shock value. It is about storytelling. Every horror tattoo tells a tale — of transformation, terror, survival, or obsession. Some pieces are dramatic and cinematic, while others are subtle and haunting. From classic monsters to surreal body horror, this style gives form to the shadows we carry and the fears we face.",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/06/Horror-1.png",
+         "w": 432,
+         "h": 432,
+         "alt": "",
+         "dw": 432,
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br><br>Common subjects in horror tattoos include skulls, zombies, vampires, witches, stitched flesh, demonic creatures, cursed dolls, haunted landscapes, or dripping, deformed figures. Some designs pay tribute to horror icons from film and literature, while others are entirely original, born from the artist’s own twisted imagination.<br>Artists working in this style use heavy contrast, deep shadows, and dramatic highlights to create a moody, atmospheric effect. Black and gray is a popular choice for its dark tone and depth, but horror tattoos can also be rendered in vivid color — glowing reds, sickly greens, bruised purples, or pale skin tones that add to the unsettling feeling.<br><br>Texture is essential in horror tattooing. Smooth shading, realistic wrinkles, oozing liquids, or cracked bone textures all help bring the grotesque details to life. Many horror pieces feature extreme realism, aiming for disturbing accuracy. Others lean into surrealism or comic-book style, amplifying the emotion and exaggeration.<br>Placement depends on the scale and theme of the design. Full sleeves, back pieces, and thigh panels are ideal for larger horror compositions that unfold like a scene. Smaller tattoos can focus on isolated elements — a severed hand, a staring eye, or a broken doll face — each one delivering a chilling punch on its own.",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/06/Horror-3.png",
+         "w": 432,
+         "h": 432,
+         "alt": "",
+         "dw": 432,
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br><br>Horror tattoos are for those who embrace the darker side of art. They attract fans of horror media, Halloween culture, the paranormal, and those who find beauty in the grotesque. For many, horror tattoos are not just a celebration of fear — they are a way of confronting it, owning it, and wearing it like armor.<br><br>A horror tattoo is not just a decoration. It is a story carved in shadow, a reflection of the unknown, and a reminder that even fear can be transformed into something beautiful.",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "unknown": []
+}

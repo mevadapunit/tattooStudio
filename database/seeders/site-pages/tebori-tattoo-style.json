@@ -1,0 +1,122 @@
+{
+ "path": "/tebori-tattoo-style",
+ "title": "Tebori Tattoo Style",
+ "docTitle": "Tebori Tattoo Style – Find Your Inspiration",
+ "hero": {
+  "title": "Tebori Tattoo Style",
+  "s": {
+   "backgroundColor": "rgb(103, 83, 233)",
+   "backgroundImage": "/wp-content/uploads/2025/02/Dark-Art-Photography.jpg",
+   "backgroundSize": "cover",
+   "backgroundPosition": "67% 31%",
+   "paddingTop": "100px",
+   "paddingLeft": "20px",
+   "paddingRight": "20px",
+   "color": "rgb(255, 255, 255)",
+   "overlay": "rgb(0, 0, 0)/0.6"
+  },
+  "ts": {
+   "color": "rgb(255, 255, 255)",
+   "fontFamily": "Yeseva One",
+   "fontSize": "60.8px",
+   "fontWeight": "400",
+   "lineHeight": "76.608px"
+  },
+  "h": 327
+ },
+ "blocks": [
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 100,
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "p",
+         "html": "Tebori is a traditional Japanese tattooing technique that dates back centuries — a sacred craft where each design is hand-carved into the skin using a specialized tool, not a machine. The word <em>tebori</em> means “to carve by hand,” and that’s exactly what this style represents: dedication, ritual, and a profound connection between artist and wearer.<br>Unlike machine tattooing, tebori uses a set of long needles attached to a bamboo or metal rod. The artist rhythmically taps or pushes the ink into the skin by hand, creating a unique texture and depth that cannot be replicated by machines. The process is slow and meditative, allowing for an almost ceremonial experience with each stroke.",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/06/Tabori-1.png",
+         "w": 432,
+         "h": 432,
+         "alt": "",
+         "dw": 432,
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br><br>Visually, Tebori tattoos are known for their bold outlines, vibrant colors, and intricate composition. The designs often follow the classic imagery of <strong>irezumi</strong>, such as koi fish, dragons, tigers, cherry blossoms, oni (demons), geisha, and waves — all deeply symbolic and layered with cultural meaning. These pieces are not random decorations. They are stories, told in ink and myth.<br>The flow of a tebori tattoo is highly intentional. Artists design each piece to move with the body’s natural curves — wrapping across the back, arms, or legs like a living mural. Background elements like wind bars, clouds, and waves help unify large pieces, often forming full sleeves or full-body suits that unfold over years of work.<br><br>Tebori is almost always done in <strong>black and gray with bold color fills</strong>, especially deep reds, rich blues, and earthy greens. The hand-pushed technique gives the colors a softer fade and organic texture, making the tattoo appear as though it’s part of the skin itself.<br>Because of its intensity and scale, this style is typically done in large sections. Backpieces, sleeves, chest panels, and leg sleeves are common placements. Each session focuses on a section, and full completion can take months or even",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "years — a true test of devotion, endurance, and discipline.",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/06/Tabori-2.png",
+         "w": 432,
+         "h": 432,
+         "alt": "",
+         "dw": 432,
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br>Tebori tattoos are ideal for clients seeking not just art, but experience. It is chosen by those who respect tradition, understand symbolism, and want to participate in a living legacy of Japanese craftsmanship. It is less about speed or flash, and more about presence, meaning, and mastery.<br><br>A tebori tattoo is not just worn. It is earned. Each mark is placed with intention, guided by centuries of tradition and the hands of a true master.",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "unknown": []
+}

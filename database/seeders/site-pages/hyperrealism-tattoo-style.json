@@ -1,0 +1,114 @@
+{
+ "path": "/hyperrealism-tattoo-style",
+ "title": "Hyperrealism Tattoo Style",
+ "docTitle": "Hyperrealism Tattoo Style – Find Your Inspiration",
+ "hero": {
+  "title": "Hyperrealism Tattoo Style",
+  "s": {
+   "backgroundColor": "rgb(103, 83, 233)",
+   "backgroundImage": "/wp-content/uploads/2025/02/Dark-Art-Photography.jpg",
+   "backgroundSize": "cover",
+   "backgroundPosition": "67% 31%",
+   "paddingTop": "100px",
+   "paddingLeft": "20px",
+   "paddingRight": "20px",
+   "color": "rgb(255, 255, 255)",
+   "overlay": "rgb(0, 0, 0)/0.6"
+  },
+  "ts": {
+   "color": "rgb(255, 255, 255)",
+   "fontFamily": "Yeseva One",
+   "fontSize": "60.8px",
+   "fontWeight": "400",
+   "lineHeight": "76.608px"
+  },
+  "h": 327
+ },
+ "blocks": [
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 100,
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "p",
+         "html": "Hyperrealism tattoos blur the line between ink and reality. This style is defined by its astonishing detail, photographic precision, and ability to capture life exactly as it is — sometimes even more vividly. Every pore, shadow, reflection, and emotion is rendered with the highest level of technical mastery, creating tattoos that feel almost three-dimensional.<br>The goal of hyperrealism is not simply to copy a photograph, but to elevate it. These tattoos often look like they have been printed or projected onto the skin. They evoke strong emotional responses because they are so visually convincing — whether it is the subtle texture of a tear, the gleam in an animal’s eye, or the delicate shading of a rose petal.",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/06/HyperRealism-2.png",
+         "w": 432,
+         "h": 432,
+         "alt": "",
+         "dw": 432,
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br><br>Artists who specialize in hyperrealism must possess exceptional skill in shading, contrast, light source control, and composition. There is no room for error. Every micro-detail matters, and the artist must fully understand human anatomy, light behavior, and tonal balance to execute the design correctly.<br>Most hyperrealistic tattoos are done in either black and gray or full color. Black and gray versions emphasize depth, dimension, and contrast, while color work brings vibrancy and emotion. The choice depends on the subject and the tone the client wants to convey.<br><br>Common subjects for hyperrealism tattoos include portraits of loved ones, celebrities, animals, eyes, skulls, flowers, statues, or surreal elements layered over realistic textures. Some pieces focus on photorealistic nature scenes, others on highly detailed objects like clocks, jewels, or water droplets. The design possibilities are limitless, as long as the execution stays faithful to reality.<br>Due to the intense precision required, hyperrealistic tattoos often take longer to complete and may span multiple sessions. The process is meticulous, and healing must be carefully managed to ensure the fine details hold their clarity over time.<br><br>This style is best suited for larger areas of the body where the artist has enough space to build detail — such as the forearm, thigh, back, or upper arm. The more space the artist has, the more lifelike the result will be.",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/06/HyperRealism-3.png",
+         "w": 432,
+         "h": 432,
+         "alt": "",
+         "dw": 432,
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br><br>Hyperrealism tattoos are ideal for clients who want more than decoration. They want meaning, memory, and emotion captured in exact form. These tattoos are deeply personal, whether commemorating someone special, celebrating a passion, or telling a story with undeniable clarity.<br><br>A hyperrealism tattoo is not just ink on skin. It is a portrait of reality itself, permanently preserved and delivered with breathtaking precision.",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "unknown": []
+}

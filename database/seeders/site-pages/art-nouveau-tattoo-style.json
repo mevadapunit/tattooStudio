@@ -1,0 +1,114 @@
+{
+ "path": "/art-nouveau-tattoo-style",
+ "title": "Art Nouveau Tattoo Style",
+ "docTitle": "Art Nouveau Tattoo Style – Find Your Inspiration",
+ "hero": {
+  "title": "Art Nouveau Tattoo Style",
+  "s": {
+   "backgroundColor": "rgb(103, 83, 233)",
+   "backgroundImage": "/wp-content/uploads/2025/02/Dark-Art-Photography.jpg",
+   "backgroundSize": "cover",
+   "backgroundPosition": "67% 31%",
+   "paddingTop": "100px",
+   "paddingLeft": "20px",
+   "paddingRight": "20px",
+   "color": "rgb(255, 255, 255)",
+   "overlay": "rgb(0, 0, 0)/0.6"
+  },
+  "ts": {
+   "color": "rgb(255, 255, 255)",
+   "fontFamily": "Yeseva One",
+   "fontSize": "60.8px",
+   "fontWeight": "400",
+   "lineHeight": "76.608px"
+  },
+  "h": 327
+ },
+ "blocks": [
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 100,
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "p",
+         "html": "Art Nouveau tattoos are where fine art and body art meet in graceful harmony. Inspired by the decorative movement of the late 19th and early 20th centuries, this style is known for its flowing lines, organic forms, and romantic elegance. It takes cues from nature, mythology, architecture, and the human figure, weaving them into designs that feel both classical and dreamlike.<br>This style is instantly recognizable by its soft curves, floral patterns, and ornamental composition. Rather than sharp angles or harsh contrast, Art Nouveau tattoos favor rhythm and movement. Lines are long, sweeping, and sensual, often curling like vines or drifting like water. The result is artwork that feels alive, fluid, and effortlessly beautiful.",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/06/ArtNouveau-1.png",
+         "w": 432,
+         "h": 432,
+         "alt": "",
+         "dw": 432,
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br><br>Artists working in this style often draw inspiration from historic masters such as Alphonse Mucha, Aubrey Beardsley, and Gustav Klimt. Their work celebrated feminine beauty, natural forms, and intricate design. In the tattoo world, these influences translate into pieces that evoke a similar sense of elegance and refinement.<br>Common subjects include women with flowing hair, blooming flowers, birds, moons, and natural elements like wind and water. Frames and borders are often used to give structure to the design, while detailed patterns add a sense of craftsmanship and richness.<br><br>Color palettes in Art Nouveau tattoos vary, but they often lean toward soft pastels, muted jewel tones, and natural hues. Some artists choose to work entirely in black and gray, using delicate line work and light shading to achieve a similar ethereal effect. Whether in color or monochrome, the defining feature remains the same — graceful movement and ornamental balance.<br>This style is often placed on parts of the body where the natural shape enhances the design. Shoulders, backs, hips, thighs, and ribcages are popular placements, as they allow the lines to flow with the body’s curves. The result is a tattoo that feels integrated, as though it was always meant to be there.",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/06/ArtNouveau-3.png",
+         "w": 432,
+         "h": 432,
+         "alt": "",
+         "dw": 432,
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br><br>Art Nouveau tattoos speak to those who appreciate beauty, elegance, and timeless art. They carry a softness that is powerful in its own right — less about bold impact and more about enchantment, harmony, and emotional resonance.<br>For anyone drawn to classic art, vintage aesthetics, or nature’s quiet magic, the Art Nouveau style offers a perfect balance of visual poetry and personal meaning.",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "unknown": []
+}

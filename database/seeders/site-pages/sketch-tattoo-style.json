@@ -1,0 +1,114 @@
+{
+ "path": "/sketch-tattoo-style",
+ "title": "Sketch Tattoo Style",
+ "docTitle": "Sketch Tattoo Style – Find Your Inspiration",
+ "hero": {
+  "title": "Sketch Tattoo Style",
+  "s": {
+   "backgroundColor": "rgb(103, 83, 233)",
+   "backgroundImage": "/wp-content/uploads/2025/02/Dark-Art-Photography.jpg",
+   "backgroundSize": "cover",
+   "backgroundPosition": "67% 31%",
+   "paddingTop": "100px",
+   "paddingLeft": "20px",
+   "paddingRight": "20px",
+   "color": "rgb(255, 255, 255)",
+   "overlay": "rgb(0, 0, 0)/0.6"
+  },
+  "ts": {
+   "color": "rgb(255, 255, 255)",
+   "fontFamily": "Yeseva One",
+   "fontSize": "60.8px",
+   "fontWeight": "400",
+   "lineHeight": "76.608px"
+  },
+  "h": 327
+ },
+ "blocks": [
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 100,
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "p",
+         "html": "Sketch tattoos are where the raw process becomes the finished product. Inspired by the look of pencil drawings, pen studies, and sketchbook pages, this style embraces spontaneity, movement, and imperfection. It feels alive, as if the design is still in motion — rough lines, layered strokes, and hand-drawn charm left fully visible by design.<br>Rather than hiding construction lines or shading guides, sketch tattoos celebrate them. You’ll often see overlapping outlines, dynamic marks, scribbles, or intentional asymmetry. The tattoo looks like an illustration pulled straight from an artist’s sketchpad — expressive, emotional, and creatively free.",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/06/Sketch-2.png",
+         "w": 432,
+         "h": 432,
+         "alt": "",
+         "dw": 432,
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br><br>This style pulls from fine art, fashion illustration, and street sketching. Common subjects include animals, faces, flowers, objects, and abstract forms. Some sketch tattoos focus on realism with a raw edge, while others lean into surrealism or minimalism, letting linework do the talking. What they all share is an emphasis on gesture over perfection.<br>Most sketch tattoos are done in black ink, sometimes with soft gray shading to mimic pencil smudging or charcoal depth. Color is occasionally used, but typically in small bursts — like a splash of watercolor, a single red line, or a painted brushstroke. These pops of color often serve to emphasize mood, not dominate the composition.<br><br>Technique is key. Even though the style looks loose, it takes precision to make chaos look intentional. Artists must know how to balance bold and light strokes, keep energy in the design, and understand negative space. When done well, a sketch tattoo feels effortlessly cool and unmistakably artistic.<br>These tattoos look great on almost any part of the body but tend to shine on flatter or longer surfaces where the lines can stretch naturally — forearms, ribs, thighs, and shoulders are common placements. Because the style is fluid, it can be scaled up or down, and even layered into larger compositions.",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/06/Sketch-1.png",
+         "w": 432,
+         "h": 432,
+         "alt": "",
+         "dw": 432,
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br><br>Sketch tattoo style is perfect for artists, creatives, and those who appreciate raw expression. It’s ideal for clients who want something unique, emotionally charged, and visually unconventional. These tattoos are not about polish — they are about presence and process.<br><br>A sketch tattoo is not unfinished. It’s unfiltered. It captures the spark of creation and freezes it in time — a living piece of the artist’s hand and the wearer’s soul.",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "unknown": []
+}

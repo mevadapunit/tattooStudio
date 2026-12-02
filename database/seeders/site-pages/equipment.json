@@ -1,0 +1,5243 @@
+{
+ "path": "/equipment",
+ "title": "Equipment",
+ "docTitle": "Equipment – Find Your Inspiration",
+ "hero": {
+  "title": "Equipment",
+  "s": {
+   "backgroundColor": "rgb(103, 83, 233)",
+   "backgroundImage": "/wp-content/uploads/2025/02/Dark-Art-Photography.jpg",
+   "backgroundSize": "cover",
+   "backgroundPosition": "67% 31%",
+   "paddingTop": "100px",
+   "paddingLeft": "20px",
+   "paddingRight": "20px",
+   "color": "rgb(255, 255, 255)",
+   "overlay": "rgb(0, 0, 0)/0.6"
+  },
+  "ts": {
+   "color": "rgb(255, 255, 255)",
+   "fontFamily": "Yeseva One",
+   "fontSize": "60.8px",
+   "fontWeight": "400",
+   "lineHeight": "76.608px"
+  },
+  "h": 327
+ },
+ "blocks": [
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 100,
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "p",
+         "html": "<strong>Whether you are a Professional Tattoo Artist or just starting out, the tools and equipment you use can make your job easier or harder.  We have compiled a list of the best products on the market to facilitate a professional experience for your clients.  If you believe we should add or change anything on the list – Please reach out and tell us.  We are always listening to our community! </strong>",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "row",
+         "justify": "center",
+         "items": "stretch",
+         "gap": 0,
+         "s": {
+          "paddingTop": "15px",
+          "paddingBottom": "15px",
+          "paddingLeft": "15px",
+          "paddingRight": "15px"
+         },
+         "c": [
+          {
+           "t": "col",
+           "w": 50,
+           "s": {
+            "paddingTop": "15px",
+            "paddingBottom": "15px",
+            "paddingLeft": "15px",
+            "paddingRight": "15px"
+           },
+           "pad": 15,
+           "align": "center",
+           "c": []
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "30px",
+      "paddingBottom": "30px",
+      "paddingLeft": "30px",
+      "paddingRight": "30px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 60,
+       "v": "center",
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 30,
+       "align": "left",
+       "c": [
+        {
+         "t": "h",
+         "l": 2,
+         "html": "Ink Beetle™",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontFamily": "Yeseva One",
+          "fontSize": "48px",
+          "fontWeight": "400",
+          "lineHeight": "54.864px"
+         },
+         "m": [
+          0,
+          40
+         ]
+        },
+        {
+         "t": "row",
+         "justify": "center",
+         "items": "stretch",
+         "gap": 0,
+         "c": [
+          {
+           "t": "col",
+           "w": 83.9,
+           "s": {
+            "paddingLeft": "40px",
+            "paddingRight": "15px"
+           },
+           "pad": 0,
+           "align": "left",
+           "c": [
+            {
+             "t": "p",
+             "html": "Ink Beetle forms a protective Derm barrier that prevents dirt and bacteria from contaminating your fresh tattoo. It helps prevent infection all while soothing your tattoo with natural organic ingredients. its Vegan friendly and contains no adhesives.",
+             "s": {
+              "color": "rgb(13, 13, 13)",
+              "fontSize": "19.2px",
+              "fontWeight": "400",
+              "lineHeight": "28.8px"
+             },
+             "m": [
+              0,
+              30
+             ]
+            },
+            {
+             "t": "buttons",
+             "items": [
+              {
+               "label": "Read more",
+               "href": "https://inkbeetle.net/collections/ink-beetle-gel",
+               "target": "_blank",
+               "s": {
+                "color": "rgb(255, 255, 255)",
+                "fontSize": "14px",
+                "fontWeight": "600",
+                "lineHeight": "21px",
+                "textAlign": "center",
+                "backgroundColor": "rgb(47, 124, 255)",
+                "borderRadius": "6px",
+                "padding": "15px 30px"
+               }
+              }
+             ],
+             "align": "normal",
+             "m": [
+              0,
+              0
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "t": "col",
+       "w": 40,
+       "v": "center",
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 30,
+       "align": "center",
+       "c": [
+        {
+         "t": "video",
+         "dw": 323,
+         "dh": 561,
+         "src": "/wp-content/uploads/2025/04/inkbeetle.mp4",
+         "controls": true,
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 100,
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "hr",
+         "color": "rgb(47, 124, 255)",
+         "thick": 3,
+         "widthPct": 50,
+         "icon": {
+          "svg": "<svg version=\"1.1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" viewBox=\"0 0 512 545.5\"><path d=\"M256 80c9.983 0 19.968 3.405 28.5 9.5L311 108l30 4h.5c21.032 2.554 37.638 19.561 40.5 40.5.053.387.457.61.5 1h-.5l6 30 18.5 26.5c12.19 17.064 11.676 39.618.5 57.5v.5l-.5.5L388 295l-4 30 50 76 16.5 24.5H374l-18.5 43L344 496l-16.5-25-50.5-76c-13.095 6.064-28.457 5.585-42 0l-50.5 76-16.5 25-11.5-27.5-18.5-43H61.5L78 401l51.5-78.5-5-27.5-19-26.5c-12.19-17.064-11.676-40.118-.5-58v-.5l.5-.5 18.5-24 4-31v-.5l.5-.5c4.534-20.402 20.598-36.466 41-41l.5-.5h.5l30.5-4 26.5-18.5c8.532-6.095 18.517-9.5 28.5-9.5zm0 32.5c-3.666 0-7.332 1.095-10 3L217.5 136l-3.5 2.5-4 .5-33.5 4.5c-.247.055-.257.438-.5.5-7.79 2.005-13.995 8.21-16 16-.063.243-.445.253-.5.5L155 194l-.5 4.5-2.5 3-20 26c-4.824 7.72-4.31 17.165-.5 22.5l20.5 28.5 2.5 3 .5 4 6.5 36.5v1c.246 2.212 1.006 4.255 2 6 2.224 3.903 6.053 6.45 11 7h.5l35 5 4.5.5 3 2.5 26 20c7.72 4.824 17.165 4.31 22.5.5l28.5-20.5 3-2.5 4-.5 36.5-6.5h1c4.002-.444 7.192-2.272 9.5-5v-.5l1-.5c1.337-1.955 2.207-4.365 2.5-7v-.5l5-35 .5-4 2.5-3.5 20-28c4.824-7.72 4.31-16.665.5-22L360 200l-2.5-3-.5-3.5-6.5-35.5v-1c-.796-7.16-5.84-12.204-13-13h-.5l-35-5-4-.5-3.5-2.5-28.5-20.5c-2.668-1.905-6.334-3-10-3zM366.5 356c-6.544 5.165-14.402 8.824-23 10-.387.053-.61.457-1 .5v-.5l-31.5 5.5-7.5 5.5 34 52 11-25.5 4-10H391zm-221 .5l-24.5 37h38.5l4 10 11 25.5 34-51.5-7-5.5-30.5-4c-.157-.018-.343.02-.5 0-9.517-1.155-18.16-5.4-25-11.5z\"></path></svg>",
+          "size": 47,
+          "h": 50,
+          "color": "rgb(47, 124, 255)"
+         },
+         "gap": 10,
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "30px",
+      "paddingBottom": "30px",
+      "paddingLeft": "30px",
+      "paddingRight": "30px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 40,
+       "v": "center",
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 30,
+       "align": "center",
+       "c": [
+        {
+         "t": "video",
+         "dw": 323,
+         "dh": 561,
+         "src": "/wp-content/uploads/2025/04/tntattoo.mp4",
+         "controls": true,
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "t": "col",
+       "w": 60,
+       "v": "center",
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 30,
+       "align": "left",
+       "c": [
+        {
+         "t": "h",
+         "l": 2,
+         "html": "A Major Breakthrough in Tattoo Needles",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontFamily": "Yeseva One",
+          "fontSize": "48px",
+          "fontWeight": "400",
+          "lineHeight": "54.864px"
+         },
+         "m": [
+          0,
+          40
+         ]
+        },
+        {
+         "t": "video",
+         "dw": 569,
+         "dh": 320,
+         "src": "/wp-content/uploads/2025/04/tntTattoo.mp4",
+         "controls": true,
+         "m": [
+          0,
+          40
+         ]
+        },
+        {
+         "t": "row",
+         "justify": "center",
+         "items": "stretch",
+         "gap": 0,
+         "c": [
+          {
+           "t": "col",
+           "w": 83.9,
+           "s": {
+            "paddingLeft": "40px",
+            "paddingRight": "15px"
+           },
+           "pad": 0,
+           "align": "left",
+           "c": [
+            {
+             "t": "buttons",
+             "items": [
+              {
+               "label": "Read more",
+               "href": "https://t-ttattoo.com/?utm_source=Kitty-facebook&utm_medium=post&utm_campaign=kitty-homepage",
+               "target": "_blank",
+               "s": {
+                "color": "rgb(255, 255, 255)",
+                "fontSize": "14px",
+                "fontWeight": "600",
+                "lineHeight": "21px",
+                "textAlign": "center",
+                "backgroundColor": "rgb(47, 124, 255)",
+                "borderRadius": "6px",
+                "padding": "15px 30px"
+               }
+              }
+             ],
+             "align": "normal",
+             "m": [
+              0,
+              0
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 100,
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "hr",
+         "color": "rgb(47, 124, 255)",
+         "thick": 3,
+         "widthPct": 50,
+         "icon": {
+          "svg": "<svg version=\"1.1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" viewBox=\"0 0 1664 1896.0833\"><path d=\"M1664 647q0 22-26 48l-363 354 86 500q1 7 1 20 0 21-10.5 35.5T1321 1619q-19 0-40-12l-449-236-449 236q-22 12-40 12-21 0-31.5-14.5T301 1569q0-6 2-20l86-500L25 695Q0 668 0 647q0-37 56-46l502-73L783 73q19-41 49-41t49 41l225 455 502 73q56 9 56 46z\"></path></svg>",
+          "size": 44,
+          "h": 50,
+          "color": "rgb(47, 124, 255)"
+         },
+         "gap": 10,
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "30px",
+      "paddingBottom": "30px",
+      "paddingLeft": "30px",
+      "paddingRight": "30px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 40,
+       "v": "center",
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 30,
+       "align": "center",
+       "c": [
+        {
+         "t": "video",
+         "dw": 323,
+         "dh": 561,
+         "src": "/wp-content/uploads/2025/04/unkownInk.mp4",
+         "controls": true,
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "t": "col",
+       "w": 60,
+       "v": "center",
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 30,
+       "align": "left",
+       "c": [
+        {
+         "t": "h",
+         "l": 2,
+         "html": "Special Lighting Tool",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontFamily": "Yeseva One",
+          "fontSize": "48px",
+          "fontWeight": "400",
+          "lineHeight": "54.864px"
+         },
+         "m": [
+          0,
+          40
+         ]
+        },
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/04/unknown.png",
+         "w": 1439,
+         "h": 642,
+         "alt": "",
+         "dw": 649,
+         "align": "center",
+         "m": [
+          0,
+          40
+         ]
+        },
+        {
+         "t": "row",
+         "justify": "center",
+         "items": "stretch",
+         "gap": 0,
+         "c": [
+          {
+           "t": "col",
+           "w": 83.9,
+           "s": {
+            "paddingLeft": "40px",
+            "paddingRight": "15px"
+           },
+           "pad": 0,
+           "align": "left",
+           "c": [
+            {
+             "t": "buttons",
+             "items": [
+              {
+               "label": "Read more",
+               "href": "https://unknownink-supplies.com/products/unknown-ink-lightset",
+               "target": "_blank",
+               "s": {
+                "color": "rgb(255, 255, 255)",
+                "fontSize": "14px",
+                "fontWeight": "600",
+                "lineHeight": "21px",
+                "textAlign": "center",
+                "backgroundColor": "rgb(47, 124, 255)",
+                "borderRadius": "6px",
+                "padding": "15px 30px"
+               }
+              }
+             ],
+             "align": "normal",
+             "m": [
+              0,
+              0
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 100,
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "hr",
+         "color": "rgb(47, 124, 255)",
+         "thick": 3,
+         "widthPct": 50,
+         "icon": {
+          "svg": "<svg version=\"1.1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" viewBox=\"0 0 1664 1896.0833\"><path d=\"M1664 647q0 22-26 48l-363 354 86 500q1 7 1 20 0 21-10.5 35.5T1321 1619q-19 0-40-12l-449-236-449 236q-22 12-40 12-21 0-31.5-14.5T301 1569q0-6 2-20l86-500L25 695Q0 668 0 647q0-37 56-46l502-73L783 73q19-41 49-41t49 41l225 455 502 73q56 9 56 46z\"></path></svg>",
+          "size": 44,
+          "h": 50,
+          "color": "rgb(47, 124, 255)"
+         },
+         "gap": 10,
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 50,
+       "v": "center",
+       "s": {
+        "border": "5px solid rgb(63, 63, 63)",
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "right",
+       "c": [
+        {
+         "t": "h",
+         "l": 3,
+         "html": "Tattoo Machine – Bishop Power Wand – Packer/Shader/Liner",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontFamily": "Yeseva One",
+          "fontSize": "28.8px",
+          "fontWeight": "400",
+          "lineHeight": "36px"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "Experience a legendary collaboration between Bishop and Critical Tattoo with the Power Wand Full Set.",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontSize": "19.2px",
+          "fontWeight": "400",
+          "lineHeight": "28.8px",
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "space",
+         "h": 26
+        },
+        {
+         "t": "p",
+         "html": "Finesse meets power in this industry-first line of pen machines that can be used both corded and wirelessly, with batteries powered by reliable Critical Core Technology.",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontSize": "19.2px",
+          "fontWeight": "400",
+          "lineHeight": "28.8px",
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "space",
+         "h": 19
+        },
+        {
+         "t": "p",
+         "html": "Combine the Power Wand with Shorty to create the smallest, most lightweight wireless pen machine on the market standing at 4.4 inches tall and weighing 5.2 oz.",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontSize": "19.2px",
+          "fontWeight": "400",
+          "lineHeight": "28.8px",
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "space",
+         "h": 26
+        },
+        {
+         "t": "p",
+         "html": "The Full Set has everything artists need for an ultimate tattooing experience, in-house or on-the-go!",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontSize": "19.2px",
+          "fontWeight": "400",
+          "lineHeight": "28.8px",
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "buttons",
+         "items": [
+          {
+           "label": "Link to Supplier",
+           "href": "https://www.tatsoul.com/products/bishop-power-wand-full-set",
+           "target": "_blank",
+           "s": {
+            "color": "rgb(255, 255, 255)",
+            "fontFamily": "Open Sans",
+            "fontSize": "12px",
+            "fontWeight": "600",
+            "lineHeight": "12px",
+            "letterSpacing": "1px",
+            "textAlign": "center",
+            "textTransform": "uppercase",
+            "backgroundColor": "rgb(241, 124, 32)",
+            "border": "2px solid rgb(241, 124, 32)",
+            "borderRadius": "6px",
+            "padding": "12px 24px"
+           }
+          }
+         ],
+         "align": "normal",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "t": "col",
+       "w": 50,
+       "v": "center",
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/03/Equip1.BishopWand.png",
+         "w": 1080,
+         "h": 1080,
+         "alt": "",
+         "dw": 556,
+         "radius": "6px",
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "section",
+   "boxed": true,
+   "c": []
+  },
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 50,
+       "v": "center",
+       "s": {
+        "border": "5px solid rgb(63, 63, 63)",
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "right",
+       "c": [
+        {
+         "t": "h",
+         "l": 3,
+         "html": "Tattoo Machine – Cheyenne Sol Nova",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontFamily": "Yeseva One",
+          "fontSize": "28.8px",
+          "fontWeight": "400",
+          "lineHeight": "36px"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "Introducing the Cheyenne Sol Nova Unlimited Tattoo Pen Machine: Where Artistry Meets Freedom! Unlock a new realm of artistic possibilities with the Sol Nova Unlimited, thoughtfully crafted to empower tattoo artists with unparalleled flexibility and precision.",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontSize": "19.2px",
+          "fontWeight": "400",
+          "lineHeight": "28.8px",
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "space",
+         "h": 24
+        },
+        {
+         "t": "p",
+         "html": "Building upon the acclaimed foundation of the standard Sol Nova, this revolutionary machine boasts cutting-edge features that set it apart.",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontSize": "19.2px",
+          "fontWeight": "400",
+          "lineHeight": "28.8px",
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "buttons",
+         "items": [
+          {
+           "label": "Link to Supplier",
+           "href": "https://www.tatsoul.com/products/cheyenne-sol-nova-pen-unlimited",
+           "target": "_blank",
+           "s": {
+            "color": "rgb(255, 255, 255)",
+            "fontFamily": "Open Sans",
+            "fontSize": "12px",
+            "fontWeight": "600",
+            "lineHeight": "12px",
+            "letterSpacing": "1px",
+            "textAlign": "center",
+            "textTransform": "uppercase",
+            "backgroundColor": "rgb(241, 124, 32)",
+            "border": "2px solid rgb(241, 124, 32)",
+            "borderRadius": "6px",
+            "padding": "12px 24px"
+           }
+          }
+         ],
+         "align": "normal",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "t": "col",
+       "w": 50,
+       "v": "center",
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/03/Equip2.CheyenneSolNova.png",
+         "w": 1080,
+         "h": 1080,
+         "alt": "",
+         "dw": 556,
+         "radius": "6px",
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 50,
+       "v": "center",
+       "s": {
+        "border": "5px solid rgb(63, 63, 63)",
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "right",
+       "c": [
+        {
+         "t": "h",
+         "l": 3,
+         "html": "Tattoo Machine – FK Irons Spektra Flux",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontFamily": "Yeseva One",
+          "fontSize": "28.8px",
+          "fontWeight": "400",
+          "lineHeight": "36px"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "The FK Irons Spektra Flux offers completely unrestricted movement through its completely wireless design. This lightweight, 4mm stroke direct drive rotary is ideal for both lining and shading, providing steady power output for up to 10 hours.",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontSize": "19.2px",
+          "fontWeight": "400",
+          "lineHeight": "28.8px",
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "space",
+         "h": 25
+        },
+        {
+         "t": "p",
+         "html": "Its simple 3-button user interface allows for quick voltage adjustments in increments of .5v. Pair an iOS or Android device to the Spektra Flux via Bluetooth to adjust voltage with voice commands, check session time, and install firmware updates through the DarkLab mobile app.",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontSize": "19.2px",
+          "fontWeight": "400",
+          "lineHeight": "28.8px",
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "buttons",
+         "items": [
+          {
+           "label": "Link to Supplier",
+           "href": "https://www.tatsoul.com/products/fk-irons-spektra-flux-with-additional-powerbolt",
+           "target": "_blank",
+           "s": {
+            "color": "rgb(255, 255, 255)",
+            "fontFamily": "Open Sans",
+            "fontSize": "12px",
+            "fontWeight": "600",
+            "lineHeight": "12px",
+            "letterSpacing": "1px",
+            "textAlign": "center",
+            "textTransform": "uppercase",
+            "backgroundColor": "rgb(241, 124, 32)",
+            "border": "2px solid rgb(241, 124, 32)",
+            "borderRadius": "6px",
+            "padding": "12px 24px"
+           }
+          }
+         ],
+         "align": "normal",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "t": "col",
+       "w": 50,
+       "v": "center",
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/03/Equip3.FKIronsSpektraFlux.png",
+         "w": 1080,
+         "h": 1080,
+         "alt": "",
+         "dw": 556,
+         "radius": "6px",
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 50,
+       "v": "center",
+       "s": {
+        "border": "5px solid rgb(63, 63, 63)",
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "right",
+       "c": [
+        {
+         "t": "h",
+         "l": 3,
+         "html": "Cartridges – Bishop Da Vinci V2",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontFamily": "Yeseva One",
+          "fontSize": "28.8px",
+          "fontWeight": "400",
+          "lineHeight": "36px"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "Bishop Da Vinci V2 Cartridges, designed by Carlos Torres and Franco Vescovi, feature a medium tension safety membrane, unique vent hole that provides superior ink flow, and are compatible with all cartridge grip types and pen machine styles.",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontSize": "19.2px",
+          "fontWeight": "400",
+          "lineHeight": "28.8px",
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "buttons",
+         "items": [
+          {
+           "label": "Link to Supplier",
+           "href": "https://www.kingpintattoosupply.com/collections/bishop-da-vinci-v2",
+           "target": "_blank",
+           "s": {
+            "color": "rgb(255, 255, 255)",
+            "fontFamily": "Open Sans",
+            "fontSize": "12px",
+            "fontWeight": "600",
+            "lineHeight": "12px",
+            "letterSpacing": "1px",
+            "textAlign": "center",
+            "textTransform": "uppercase",
+            "backgroundColor": "rgb(241, 124, 32)",
+            "border": "2px solid rgb(241, 124, 32)",
+            "borderRadius": "6px",
+            "padding": "12px 24px"
+           }
+          }
+         ],
+         "align": "normal",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "t": "col",
+       "w": 50,
+       "v": "center",
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/03/Equip4.BishopDaVinciV2.png",
+         "w": 1080,
+         "h": 1080,
+         "alt": "",
+         "dw": 556,
+         "radius": "6px",
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 50,
+       "v": "center",
+       "s": {
+        "border": "5px solid rgb(63, 63, 63)",
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "right",
+       "c": [
+        {
+         "t": "h",
+         "l": 3,
+         "html": "Cartridges – Cheyenne Safety Cartridges",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontFamily": "Yeseva One",
+          "fontSize": "28.8px",
+          "fontWeight": "400",
+          "lineHeight": "36px"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "Cheyenne Safety Cartridges are German-Engineered, premium needle cartridges from one of the forerunners in removable needle modules.",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontSize": "19.2px",
+          "fontWeight": "400",
+          "lineHeight": "28.8px",
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "space",
+         "h": 24
+        },
+        {
+         "t": "p",
+         "html": "Aptly named for its sterilization and design, the Cheyenne Safety Cartridge features a shelf-life of up to 5 years and an internal membrane system that prevents ink back flow.",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontSize": "19.2px",
+          "fontWeight": "400",
+          "lineHeight": "28.8px",
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "space",
+         "h": 23
+        },
+        {
+         "t": "p",
+         "html": "Each Cheyenne Safety Cartridge is inspected after assembly to ensure quality and performance that artists can rely on.",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontSize": "19.2px",
+          "fontWeight": "400",
+          "lineHeight": "28.8px",
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "buttons",
+         "items": [
+          {
+           "label": "Link to Supplier",
+           "href": "https://www.kingpintattoosupply.com/collections/cheyenne-1",
+           "target": "_blank",
+           "s": {
+            "color": "rgb(255, 255, 255)",
+            "fontFamily": "Open Sans",
+            "fontSize": "12px",
+            "fontWeight": "600",
+            "lineHeight": "12px",
+            "letterSpacing": "1px",
+            "textAlign": "center",
+            "textTransform": "uppercase",
+            "backgroundColor": "rgb(241, 124, 32)",
+            "border": "2px solid rgb(241, 124, 32)",
+            "borderRadius": "6px",
+            "padding": "12px 24px"
+           }
+          }
+         ],
+         "align": "normal",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "t": "col",
+       "w": 50,
+       "v": "center",
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/03/Equip5.CheyenneSafetyCartridges.png",
+         "w": 1080,
+         "h": 1080,
+         "alt": "",
+         "dw": 556,
+         "radius": "6px",
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 50,
+       "v": "center",
+       "s": {
+        "border": "5px solid rgb(63, 63, 63)",
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "right",
+       "c": [
+        {
+         "t": "h",
+         "l": 3,
+         "html": "Cartridges – Kwadron Cartridge System",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontFamily": "Yeseva One",
+          "fontSize": "28.8px",
+          "fontWeight": "400",
+          "lineHeight": "36px"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "KWADRON® cartridges were created by a team of professionals with a desire to provide the highest quality and usability that other brands couldn’t match. They used their professional knowledge and customer feedback to create a perfect product.",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontSize": "19.2px",
+          "fontWeight": "400",
+          "lineHeight": "28.8px",
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "space",
+         "h": 24
+        },
+        {
+         "t": "p",
+         "html": "The advanced production process ensures that each cartridge is flawless with a unique needle stabilization system that guarantees durability and optimal performance.",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontSize": "19.2px",
+          "fontWeight": "400",
+          "lineHeight": "28.8px",
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "space",
+         "h": 24
+        },
+        {
+         "t": "p",
+         "html": "The cartridges are made of medical plastic, reducing friction and maintaining sharpness. Tattoo artists have trusted and used KWADRON® for years, showcasing the brand’s quality through their work.",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontSize": "19.2px",
+          "fontWeight": "400",
+          "lineHeight": "28.8px",
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "buttons",
+         "items": [
+          {
+           "label": "Link to Supplier",
+           "href": "https://www.kingpintattoosupply.com/collections/kwadron",
+           "target": "_blank",
+           "s": {
+            "color": "rgb(255, 255, 255)",
+            "fontFamily": "Open Sans",
+            "fontSize": "12px",
+            "fontWeight": "600",
+            "lineHeight": "12px",
+            "letterSpacing": "1px",
+            "textAlign": "center",
+            "textTransform": "uppercase",
+            "backgroundColor": "rgb(241, 124, 32)",
+            "border": "2px solid rgb(241, 124, 32)",
+            "borderRadius": "6px",
+            "padding": "12px 24px"
+           }
+          }
+         ],
+         "align": "normal",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "t": "col",
+       "w": 50,
+       "v": "center",
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/03/Equip6.KwadronCartridgeSystem.png",
+         "w": 1080,
+         "h": 1080,
+         "alt": "",
+         "dw": 556,
+         "radius": "6px",
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 50,
+       "v": "center",
+       "s": {
+        "border": "5px solid rgb(63, 63, 63)",
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "right",
+       "c": [
+        {
+         "t": "h",
+         "l": 3,
+         "html": "Ink – Dynamic Black",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontFamily": "Yeseva One",
+          "fontSize": "28.8px",
+          "fontWeight": "400",
+          "lineHeight": "36px"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "Hailed by many artists<a href=\"https://www.tatsoul.com/pages/artists\" style=\"color:rgb(47, 124, 255);text-decoration:none;font-weight:600\"> </a>as the richest black they have ever used, Dynamic Black Ink has a reputation for going into the skin very easily and staying dark after healing.",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontSize": "19.2px",
+          "fontWeight": "400",
+          "lineHeight": "28.8px",
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "space",
+         "h": 24
+        },
+        {
+         "t": "p",
+         "html": "Perfect for people who like thinner blended ink, this versatile ink is suitable for lining, tribal work, and shading. Blends well with other pre-made washes.",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontSize": "19.2px",
+          "fontWeight": "400",
+          "lineHeight": "28.8px",
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "buttons",
+         "items": [
+          {
+           "label": "Link to Supplier",
+           "href": "https://www.tatsoul.com/products/dynamic-ink-8-oz-dynamic-black",
+           "target": "_blank",
+           "s": {
+            "color": "rgb(255, 255, 255)",
+            "fontFamily": "Open Sans",
+            "fontSize": "12px",
+            "fontWeight": "600",
+            "lineHeight": "12px",
+            "letterSpacing": "1px",
+            "textAlign": "center",
+            "textTransform": "uppercase",
+            "backgroundColor": "rgb(241, 124, 32)",
+            "border": "2px solid rgb(241, 124, 32)",
+            "borderRadius": "6px",
+            "padding": "12px 24px"
+           }
+          }
+         ],
+         "align": "normal",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "t": "col",
+       "w": 50,
+       "v": "center",
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/03/Equip7.DynamicBlack.png",
+         "w": 1080,
+         "h": 1080,
+         "alt": "",
+         "dw": 556,
+         "radius": "6px",
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 50,
+       "v": "center",
+       "s": {
+        "border": "5px solid rgb(63, 63, 63)",
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "right",
+       "c": [
+        {
+         "t": "h",
+         "l": 3,
+         "html": "Ink – Allegory Black",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontFamily": "Yeseva One",
+          "fontSize": "28.8px",
+          "fontWeight": "400",
+          "lineHeight": "36px"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "Allegory Ink – BLAK – 8oz. Allegory BLAK is a smooth, consistent blend of liquid dispersed pigment for Lining &amp; Shading.",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontSize": "19.2px",
+          "fontWeight": "400",
+          "lineHeight": "28.8px",
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "space",
+         "h": 24
+        },
+        {
+         "t": "p",
+         "html": "This rich black ink comes in an 8oz PET clear Squat Boston round bottle. Bottles are heat sealed with tamper resistant twist-dispensing tops. Each bottle comes with a glass marble agitator to ensure consistency.",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontSize": "19.2px",
+          "fontWeight": "400",
+          "lineHeight": "28.8px",
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "buttons",
+         "items": [
+          {
+           "label": "Link to Supplier",
+           "href": "https://ultimatetattoosupply.com/collections/tattoo-ink/products/allegory-blak-ink-pick-size?variant=43293684498583",
+           "target": "_blank",
+           "s": {
+            "color": "rgb(255, 255, 255)",
+            "fontFamily": "Open Sans",
+            "fontSize": "12px",
+            "fontWeight": "600",
+            "lineHeight": "12px",
+            "letterSpacing": "1px",
+            "textAlign": "center",
+            "textTransform": "uppercase",
+            "backgroundColor": "rgb(241, 124, 32)",
+            "border": "2px solid rgb(241, 124, 32)",
+            "borderRadius": "6px",
+            "padding": "12px 24px"
+           }
+          }
+         ],
+         "align": "normal",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "t": "col",
+       "w": 50,
+       "v": "center",
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/03/Equip8.AllegoryBlack.png",
+         "w": 1080,
+         "h": 1080,
+         "alt": "",
+         "dw": 556,
+         "radius": "6px",
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 50,
+       "v": "center",
+       "s": {
+        "border": "5px solid rgb(63, 63, 63)",
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "right",
+       "c": [
+        {
+         "t": "h",
+         "l": 3,
+         "html": "Ink – Eternal Tattoo Ink – Top 25 Color Set",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontFamily": "Yeseva One",
+          "fontSize": "28.8px",
+          "fontWeight": "400",
+          "lineHeight": "36px"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "This listing is for the Top 25 Color Bottle Set. It contains 25 top selling inks, which are also featured in the 50 color full set.",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontSize": "19.2px",
+          "fontWeight": "400",
+          "lineHeight": "28.8px",
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "buttons",
+         "items": [
+          {
+           "label": "Link to Supplier",
+           "href": "https://ultimatetattoosupply.com/collections/tattoo-ink/products/eternal-tattoo-ink-top-25-color-set?variant=37559130488983",
+           "target": "_blank",
+           "s": {
+            "color": "rgb(255, 255, 255)",
+            "fontFamily": "Open Sans",
+            "fontSize": "12px",
+            "fontWeight": "600",
+            "lineHeight": "12px",
+            "letterSpacing": "1px",
+            "textAlign": "center",
+            "textTransform": "uppercase",
+            "backgroundColor": "rgb(241, 124, 32)",
+            "border": "2px solid rgb(241, 124, 32)",
+            "borderRadius": "6px",
+            "padding": "12px 24px"
+           }
+          }
+         ],
+         "align": "normal",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "t": "col",
+       "w": 50,
+       "v": "center",
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/03/Equip9.EternalTattooInk.png",
+         "w": 1080,
+         "h": 1080,
+         "alt": "",
+         "dw": 556,
+         "radius": "6px",
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 50,
+       "v": "center",
+       "s": {
+        "border": "5px solid rgb(63, 63, 63)",
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "right",
+       "c": [
+        {
+         "t": "h",
+         "l": 3,
+         "html": "Ink Caps – Stable Bottom Ink Caps",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontFamily": "Yeseva One",
+          "fontSize": "28.8px",
+          "fontWeight": "400",
+          "lineHeight": "36px"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "The new style offers a larger base for increased stability<br>Made of durable, high quality plastic",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontSize": "19.2px",
+          "fontWeight": "400",
+          "lineHeight": "28.8px",
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br>Sizes #9 1000/bag<br>Size #16 1000/bag<br>Size #22 500/bag",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontSize": "19.2px",
+          "fontWeight": "400",
+          "lineHeight": "28.8px",
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "buttons",
+         "items": [
+          {
+           "label": "Link to Supplier",
+           "href": "https://www.kingpintattoosupply.com/collections/ink-accessories/products/stable-bottom-ink-caps?variant=45802614489370",
+           "target": "_blank",
+           "s": {
+            "color": "rgb(255, 255, 255)",
+            "fontFamily": "Open Sans",
+            "fontSize": "12px",
+            "fontWeight": "600",
+            "lineHeight": "12px",
+            "letterSpacing": "1px",
+            "textAlign": "center",
+            "textTransform": "uppercase",
+            "backgroundColor": "rgb(241, 124, 32)",
+            "border": "2px solid rgb(241, 124, 32)",
+            "borderRadius": "6px",
+            "padding": "12px 24px"
+           }
+          }
+         ],
+         "align": "normal",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "t": "col",
+       "w": 50,
+       "v": "center",
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/03/Equip10.InkCaps.png",
+         "w": 1080,
+         "h": 1080,
+         "alt": "",
+         "dw": 556,
+         "radius": "6px",
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 50,
+       "v": "center",
+       "s": {
+        "border": "5px solid rgb(63, 63, 63)",
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "right",
+       "c": [
+        {
+         "t": "h",
+         "l": 3,
+         "html": "Tattoo Machine Covers – Safety Big Boss Pen Machine Bag",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontFamily": "Yeseva One",
+          "fontSize": "28.8px",
+          "fontWeight": "400",
+          "lineHeight": "36px"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "Keep your gear clean, your clients safe, and your workflow smooth with the BIG BOSS Pen Machine Bags. These eco-friendly disposable bags are tailor-made to fit both your pen-style tattoo machines AND their batteries.",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontSize": "19.2px",
+          "fontWeight": "400",
+          "lineHeight": "28.8px",
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "space",
+         "h": 23
+        },
+        {
+         "t": "p",
+         "html": "No matter your setup, these bags have got you covered—literally. Streamline your setup in no time! These bags secure effortlessly with a convenient sticker (sold separately), ensuring they stay firmly in place so you can focus on what matters most—your work. Protect your machine, protect your vibe.",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontSize": "19.2px",
+          "fontWeight": "400",
+          "lineHeight": "28.8px",
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "space",
+         "h": 25
+        },
+        {
+         "t": "p",
+         "html": "By shielding your tattoo pen from ink splatter, fluids, and dust, these bags not only keep things hygienic but also extend the life of your gear. Stay eco-conscious while staying clean. These disposable bags let you swap out after every session with zero guilt—because keeping it clean doesn’t have to mean being wasteful.",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontSize": "19.2px",
+          "fontWeight": "400",
+          "lineHeight": "28.8px",
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "buttons",
+         "items": [
+          {
+           "label": "Link to Supplier",
+           "href": "https://www.painfulpleasures.com/products/saferly-big-boss-pen-machine-bags-box-of-200?variant=43343072460854",
+           "target": "_blank",
+           "s": {
+            "color": "rgb(255, 255, 255)",
+            "fontFamily": "Open Sans",
+            "fontSize": "12px",
+            "fontWeight": "600",
+            "lineHeight": "12px",
+            "letterSpacing": "1px",
+            "textAlign": "center",
+            "textTransform": "uppercase",
+            "backgroundColor": "rgb(241, 124, 32)",
+            "border": "2px solid rgb(241, 124, 32)",
+            "borderRadius": "6px",
+            "padding": "12px 24px"
+           }
+          }
+         ],
+         "align": "normal",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "t": "col",
+       "w": 50,
+       "v": "center",
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/03/Equip11.PenMachineBags.png",
+         "w": 1080,
+         "h": 1080,
+         "alt": "",
+         "dw": 556,
+         "radius": "6px",
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 50,
+       "v": "center",
+       "s": {
+        "border": "5px solid rgb(63, 63, 63)",
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "right",
+       "c": [
+        {
+         "t": "h",
+         "l": 3,
+         "html": "Gloves – Adenna Night Angel Black Nitrile Gloves",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontFamily": "Yeseva One",
+          "fontSize": "28.8px",
+          "fontWeight": "400",
+          "lineHeight": "36px"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "These textured gloves are 100% nitrile, with the fit and feel of latex gloves. They are excellent for safe, precise tattooing.",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontSize": "19.2px",
+          "fontWeight": "400",
+          "lineHeight": "28.8px",
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "buttons",
+         "items": [
+          {
+           "label": "Link to Supplier",
+           "href": "https://www.kingpintattoosupply.com/collections/gloves/products/adenna-night-angel-black-nitrile-powder-free-exam-gloves?variant=45802700767514",
+           "target": "_blank",
+           "s": {
+            "color": "rgb(255, 255, 255)",
+            "fontFamily": "Open Sans",
+            "fontSize": "12px",
+            "fontWeight": "600",
+            "lineHeight": "12px",
+            "letterSpacing": "1px",
+            "textAlign": "center",
+            "textTransform": "uppercase",
+            "backgroundColor": "rgb(241, 124, 32)",
+            "border": "2px solid rgb(241, 124, 32)",
+            "borderRadius": "6px",
+            "padding": "12px 24px"
+           }
+          }
+         ],
+         "align": "normal",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "t": "col",
+       "w": 50,
+       "v": "center",
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/03/Equip12.Gloves.png",
+         "w": 1080,
+         "h": 1080,
+         "alt": "",
+         "dw": 556,
+         "radius": "6px",
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 50,
+       "v": "center",
+       "s": {
+        "border": "5px solid rgb(63, 63, 63)",
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "right",
+       "c": [
+        {
+         "t": "h",
+         "l": 3,
+         "html": "Stencil Paper – Spirit Thermal Paper",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontFamily": "Yeseva One",
+          "fontSize": "28.8px",
+          "fontWeight": "400",
+          "lineHeight": "36px"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "100 sheets of 8 1/2″ x 11″ Spirit Thermal Paper per box. Thermal paper works with any normal therma<a href=\"https://www.tatsoul.com/products/s8-stencil-printer-usb-kit\" style=\"color:rgb(47, 124, 255);text-decoration:none;font-weight:600\">l</a>/stencil copy/fax machine. Consists of four layers per sheet.<br> <br>We carry REAL authentic Spirit Thermal Paper. Please be wary of counterfeit Spirit Thermal Paper – if the price seems too good to be true, it probably is!<br> <br>Layer 1: Top layer is where image will be transferred onto<br>Layer 2: Second layer is disposed<br>Layer 3: Carbon paper. The pressure on this layer is transferred to the top layer<br>Layer 4: Bottom yellow sheet holds the original image in place during use in the stencil copy machine<br>Genuine Spirit Thermal Paper made in the USA",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontSize": "19.2px",
+          "fontWeight": "400",
+          "lineHeight": "28.8px",
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "buttons",
+         "items": [
+          {
+           "label": "Link to Supplier",
+           "href": "https://www.tatsoul.com/products/spirit-thermal-paper-8-5-x-11",
+           "target": "_blank",
+           "s": {
+            "color": "rgb(255, 255, 255)",
+            "fontFamily": "Open Sans",
+            "fontSize": "12px",
+            "fontWeight": "600",
+            "lineHeight": "12px",
+            "letterSpacing": "1px",
+            "textAlign": "center",
+            "textTransform": "uppercase",
+            "backgroundColor": "rgb(241, 124, 32)",
+            "border": "2px solid rgb(241, 124, 32)",
+            "borderRadius": "6px",
+            "padding": "12px 24px"
+           }
+          }
+         ],
+         "align": "normal",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "t": "col",
+       "w": 50,
+       "v": "center",
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/03/Equip13.StencilPaper.png",
+         "w": 1080,
+         "h": 1080,
+         "alt": "",
+         "dw": 556,
+         "radius": "6px",
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 50,
+       "v": "center",
+       "s": {
+        "border": "5px solid rgb(63, 63, 63)",
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "right",
+       "c": [
+        {
+         "t": "h",
+         "l": 3,
+         "html": "Stencil Transfer Solution – Stencil Stuff",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontFamily": "Yeseva One",
+          "fontSize": "28.8px",
+          "fontWeight": "400",
+          "lineHeight": "36px"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "Stencil Stuff* was developed in 2005 by Professional Tattoo Artists who knew there had to be a better way to apply detailed, precision stencils and achieve longer lasting stencil artwork.<br>Features:for crisp, <br>clean and sharper transfer<br>reapply stencil image as many times as needed<br>✔no need to outline or blood line<br>✔no cross contamination<br>✔worry free<br>✔lab tested, safe and non toxic!<br>Contains:<br>4 fl oz (125ml) or 8 fl oz. (250ml) Stencil Stuff Bottle",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontSize": "19.2px",
+          "fontWeight": "400",
+          "lineHeight": "28.8px",
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "buttons",
+         "items": [
+          {
+           "label": "Link to Supplier",
+           "href": "https://www.tatsoul.com/products/stencil-stuff",
+           "target": "_blank",
+           "s": {
+            "color": "rgb(255, 255, 255)",
+            "fontFamily": "Open Sans",
+            "fontSize": "12px",
+            "fontWeight": "600",
+            "lineHeight": "12px",
+            "letterSpacing": "1px",
+            "textAlign": "center",
+            "textTransform": "uppercase",
+            "backgroundColor": "rgb(241, 124, 32)",
+            "border": "2px solid rgb(241, 124, 32)",
+            "borderRadius": "6px",
+            "padding": "12px 24px"
+           }
+          }
+         ],
+         "align": "normal",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "t": "col",
+       "w": 50,
+       "v": "center",
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/03/Equip14.StencilStuff.png",
+         "w": 1080,
+         "h": 1080,
+         "alt": "",
+         "dw": 556,
+         "radius": "6px",
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 50,
+       "v": "center",
+       "s": {
+        "border": "5px solid rgb(63, 63, 63)",
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "right",
+       "c": [
+        {
+         "t": "h",
+         "l": 3,
+         "html": "Thermal Printer – A4 Thermal Imager",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontFamily": "Yeseva One",
+          "fontSize": "28.8px",
+          "fontWeight": "400",
+          "lineHeight": "36px"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "The A4 Thermal Imager is German-engineered and manufactured to provide the utmost performance, reliability, and safety. It has a brand-new and streamlined interior featuring an additional temperature sensor that operates both the light and cooling phase.",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontSize": "19.2px",
+          "fontWeight": "400",
+          "lineHeight": "28.8px",
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "space",
+         "h": 24
+        },
+        {
+         "t": "p",
+         "html": "The functionality and safety have been improved with additional overheating and over-voltage protection. The easy-to-use dial regulates speed and intensity of stencil transfers.",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontSize": "19.2px",
+          "fontWeight": "400",
+          "lineHeight": "28.8px",
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "buttons",
+         "items": [
+          {
+           "label": "Link to Supplier",
+           "href": "https://www.tatsoul.com/products/a4-thermal-imager",
+           "target": "_blank",
+           "s": {
+            "color": "rgb(255, 255, 255)",
+            "fontFamily": "Open Sans",
+            "fontSize": "12px",
+            "fontWeight": "600",
+            "lineHeight": "12px",
+            "letterSpacing": "1px",
+            "textAlign": "center",
+            "textTransform": "uppercase",
+            "backgroundColor": "rgb(241, 124, 32)",
+            "border": "2px solid rgb(241, 124, 32)",
+            "borderRadius": "6px",
+            "padding": "12px 24px"
+           }
+          }
+         ],
+         "align": "normal",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "t": "col",
+       "w": 50,
+       "v": "center",
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/03/Equip15.ImagerStencils.png",
+         "w": 1080,
+         "h": 1080,
+         "alt": "",
+         "dw": 556,
+         "radius": "6px",
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 50,
+       "v": "center",
+       "s": {
+        "border": "5px solid rgb(63, 63, 63)",
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "right",
+       "c": [
+        {
+         "t": "h",
+         "l": 3,
+         "html": "Razors",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontFamily": "Yeseva One",
+          "fontSize": "28.8px",
+          "fontWeight": "400",
+          "lineHeight": "36px"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "Jet Black brings their sleek design and reliable quality to a sustainable razor. Built with eco-friendly wheat straw handle and steel dual blades for a close, clean shave, being eco-friendly never felt so good. Each razor is EO sterilized and individually packaged for a safe, hygienic experience.",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontSize": "19.2px",
+          "fontWeight": "400",
+          "lineHeight": "28.8px",
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "buttons",
+         "items": [
+          {
+           "label": "Link to Supplier",
+           "href": "https://www.tatsoul.com/products/jet-black-eco-friendly-razors-50-pieces",
+           "target": "_blank",
+           "s": {
+            "color": "rgb(255, 255, 255)",
+            "fontFamily": "Open Sans",
+            "fontSize": "12px",
+            "fontWeight": "600",
+            "lineHeight": "12px",
+            "letterSpacing": "1px",
+            "textAlign": "center",
+            "textTransform": "uppercase",
+            "backgroundColor": "rgb(241, 124, 32)",
+            "border": "2px solid rgb(241, 124, 32)",
+            "borderRadius": "6px",
+            "padding": "12px 24px"
+           }
+          }
+         ],
+         "align": "normal",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "t": "col",
+       "w": 50,
+       "v": "center",
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/03/Equip16.Razors.png",
+         "w": 1080,
+         "h": 1080,
+         "alt": "",
+         "dw": 556,
+         "radius": "6px",
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 50,
+       "v": "center",
+       "s": {
+        "border": "5px solid rgb(63, 63, 63)",
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "right",
+       "c": [
+        {
+         "t": "h",
+         "l": 3,
+         "html": "Tongue Decompressors",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontFamily": "Yeseva One",
+          "fontSize": "28.8px",
+          "fontWeight": "400",
+          "lineHeight": "36px"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "A Jet Black x Inkeeze collab introduces eco-friendly, sterile, tongue depressors. These depressors are made using eco-friendly bamboo material, and are perfect for transferring ointment from large containers without contamination.",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontSize": "19.2px",
+          "fontWeight": "400",
+          "lineHeight": "28.8px",
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "space",
+         "h": 24
+        },
+        {
+         "t": "p",
+         "html": "Using bamboo is more sustainable than traditional hardwoods due to its regeneration rate of 3-5 years (compared to 40-50 years with traditional hardwoods). Even the packaging is made of recycled material! Each tongue depressor is individually packaged and EO sterilized with dual debossed logos to aid in gripping.",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontSize": "19.2px",
+          "fontWeight": "400",
+          "lineHeight": "28.8px",
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "buttons",
+         "items": [
+          {
+           "label": "Link to Supplier",
+           "href": "https://www.tatsoul.com/products/jet-black-supply-x-inkeeze-tongue-depressors-sterile-black-100-pieces",
+           "target": "_blank",
+           "s": {
+            "color": "rgb(255, 255, 255)",
+            "fontFamily": "Open Sans",
+            "fontSize": "12px",
+            "fontWeight": "600",
+            "lineHeight": "12px",
+            "letterSpacing": "1px",
+            "textAlign": "center",
+            "textTransform": "uppercase",
+            "backgroundColor": "rgb(241, 124, 32)",
+            "border": "2px solid rgb(241, 124, 32)",
+            "borderRadius": "6px",
+            "padding": "12px 24px"
+           }
+          }
+         ],
+         "align": "normal",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "t": "col",
+       "w": 50,
+       "v": "center",
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/03/Equip17.TongueDecompressors.png",
+         "w": 1080,
+         "h": 1080,
+         "alt": "",
+         "dw": 556,
+         "radius": "6px",
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 50,
+       "v": "center",
+       "s": {
+        "border": "5px solid rgb(63, 63, 63)",
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "right",
+       "c": [
+        {
+         "t": "h",
+         "l": 3,
+         "html": "Rinse Cups",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontFamily": "Yeseva One",
+          "fontSize": "28.8px",
+          "fontWeight": "400",
+          "lineHeight": "36px"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "Jet Black Sustainable Rinse Cups feature a short, wide design that increases stability while making everyone’s life a little easier.<br>Cream colored due to natural ingredients used, these rinse cups are available in 50 count and features 4.3 ounce dimensions.",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontSize": "19.2px",
+          "fontWeight": "400",
+          "lineHeight": "28.8px",
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "buttons",
+         "items": [
+          {
+           "label": "Link to Supplier",
+           "href": "https://www.tatsoul.com/products/jet-black-supply-sustainable-rinse-cups-4-3oz-pack-of-50",
+           "target": "_blank",
+           "s": {
+            "color": "rgb(255, 255, 255)",
+            "fontFamily": "Open Sans",
+            "fontSize": "12px",
+            "fontWeight": "600",
+            "lineHeight": "12px",
+            "letterSpacing": "1px",
+            "textAlign": "center",
+            "textTransform": "uppercase",
+            "backgroundColor": "rgb(241, 124, 32)",
+            "border": "2px solid rgb(241, 124, 32)",
+            "borderRadius": "6px",
+            "padding": "12px 24px"
+           }
+          }
+         ],
+         "align": "normal",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "t": "col",
+       "w": 50,
+       "v": "center",
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/03/Equip18.RinseCups.png",
+         "w": 1080,
+         "h": 1080,
+         "alt": "",
+         "dw": 556,
+         "radius": "6px",
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 50,
+       "v": "center",
+       "s": {
+        "border": "5px solid rgb(63, 63, 63)",
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "right",
+       "c": [
+        {
+         "t": "h",
+         "l": 3,
+         "html": "COSCO Biodegradable Green Soap",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontFamily": "Yeseva One",
+          "fontSize": "28.8px",
+          "fontWeight": "400",
+          "lineHeight": "36px"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "Tincture of Green Soap is a natural soap made from pure vegetable oils and glycerin that is completely biodegradable and environmentally safe. A safe and effective cleaner for the removal of dried blood and protein soils from skin after tattooing.",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontSize": "19.2px",
+          "fontWeight": "400",
+          "lineHeight": "28.8px",
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "buttons",
+         "items": [
+          {
+           "label": "Link to Supplier",
+           "href": "https://www.tatsoul.com/products/cosco-green-soap",
+           "target": "_blank",
+           "s": {
+            "color": "rgb(255, 255, 255)",
+            "fontFamily": "Open Sans",
+            "fontSize": "12px",
+            "fontWeight": "600",
+            "lineHeight": "12px",
+            "letterSpacing": "1px",
+            "textAlign": "center",
+            "textTransform": "uppercase",
+            "backgroundColor": "rgb(241, 124, 32)",
+            "border": "2px solid rgb(241, 124, 32)",
+            "borderRadius": "6px",
+            "padding": "12px 24px"
+           }
+          }
+         ],
+         "align": "normal",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "t": "col",
+       "w": 50,
+       "v": "center",
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/03/Equip19.GreenSoap.png",
+         "w": 1080,
+         "h": 1080,
+         "alt": "",
+         "dw": 556,
+         "radius": "6px",
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 50,
+       "v": "center",
+       "s": {
+        "border": "5px solid rgb(63, 63, 63)",
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "right",
+       "c": [
+        {
+         "t": "h",
+         "l": 3,
+         "html": "Alcohol Prep Pads",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontFamily": "Yeseva One",
+          "fontSize": "28.8px",
+          "fontWeight": "400",
+          "lineHeight": "36px"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "Prep skin like a pro with these Alcohol Prep Pads. With a 70 percent alcohol solution that quickly evaporates, these 2-ply wipes effectively disinfect and cleanse skin. Ideal for prepping skin before tattooing or as part of a first-aid kit for on-the-go wound care. Perfect for cleansing cuts, scratches, and prepping for injections or blood tests.",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontSize": "19.2px",
+          "fontWeight": "400",
+          "lineHeight": "28.8px",
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "buttons",
+         "items": [
+          {
+           "label": "Link to Supplier",
+           "href": "https://www.tatsoul.com/products/alcohol-prep-pads",
+           "target": "_blank",
+           "s": {
+            "color": "rgb(255, 255, 255)",
+            "fontFamily": "Open Sans",
+            "fontSize": "12px",
+            "fontWeight": "600",
+            "lineHeight": "12px",
+            "letterSpacing": "1px",
+            "textAlign": "center",
+            "textTransform": "uppercase",
+            "backgroundColor": "rgb(241, 124, 32)",
+            "border": "2px solid rgb(241, 124, 32)",
+            "borderRadius": "6px",
+            "padding": "12px 24px"
+           }
+          }
+         ],
+         "align": "normal",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "t": "col",
+       "w": 50,
+       "v": "center",
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/03/Equip20.AlcoholPrepPads.png",
+         "w": 1080,
+         "h": 1080,
+         "alt": "",
+         "dw": 556,
+         "radius": "6px",
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 50,
+       "v": "center",
+       "s": {
+        "border": "5px solid rgb(63, 63, 63)",
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "right",
+       "c": [
+        {
+         "t": "h",
+         "l": 3,
+         "html": "Recovery Derm Shield",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontFamily": "Yeseva One",
+          "fontSize": "28.8px",
+          "fontWeight": "400",
+          "lineHeight": "36px"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "Effortlessly protect your new tattoos with Recovery Derm Shield, a latex-free, transparent matte film adhesive bandage. Derm Shield offers maximum breathability and flexibility, providing optimal conditions for flawless, gentle healing and skin renewal.",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontSize": "19.2px",
+          "fontWeight": "400",
+          "lineHeight": "28.8px",
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "space",
+         "h": 24
+        },
+        {
+         "t": "p",
+         "html": "It eliminates scabbing and reduces the risk of scarring, while preventing exposure to bacteria, dirt, and abrasion. Derm Shield is waterproof, but permeable to allow skin perspiration, and it is durable enough to keep up with your everyday activities with a peace of mind and body. Allow your skin to breathe and heal for a tattoo recovery your skin desires.",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontSize": "19.2px",
+          "fontWeight": "400",
+          "lineHeight": "28.8px",
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "buttons",
+         "items": [
+          {
+           "label": "Link to Supplier",
+           "href": "https://www.tatsoul.com/products/recovery-derm-roll",
+           "target": "_blank",
+           "s": {
+            "color": "rgb(255, 255, 255)",
+            "fontFamily": "Open Sans",
+            "fontSize": "12px",
+            "fontWeight": "600",
+            "lineHeight": "12px",
+            "letterSpacing": "1px",
+            "textAlign": "center",
+            "textTransform": "uppercase",
+            "backgroundColor": "rgb(241, 124, 32)",
+            "border": "2px solid rgb(241, 124, 32)",
+            "borderRadius": "6px",
+            "padding": "12px 24px"
+           }
+          }
+         ],
+         "align": "normal",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "t": "col",
+       "w": 50,
+       "v": "center",
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/03/Equip21.RecoveryDermShields.png",
+         "w": 1080,
+         "h": 1080,
+         "alt": "",
+         "dw": 556,
+         "radius": "6px",
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 50,
+       "v": "center",
+       "s": {
+        "border": "5px solid rgb(63, 63, 63)",
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "right",
+       "c": [
+        {
+         "t": "h",
+         "l": 3,
+         "html": "Saniderm Transparent Adhesive Bandage",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontFamily": "Yeseva One",
+          "fontSize": "28.8px",
+          "fontWeight": "400",
+          "lineHeight": "36px"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "Effortlessly protect your new tattoo with Saniderm Tattoo Gloss Transparent Adhesive Bandage! This flexible and breathable layer shields your tattoo from harmful environmental contaminants, eliminating the need for constant lotion application. Available in various roll sizes for easy use.",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontSize": "19.2px",
+          "fontWeight": "400",
+          "lineHeight": "28.8px",
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "buttons",
+         "items": [
+          {
+           "label": "Link to Supplier",
+           "href": "https://www.tatsoul.com/products/saniderm-rolls",
+           "target": "_blank",
+           "s": {
+            "color": "rgb(255, 255, 255)",
+            "fontFamily": "Open Sans",
+            "fontSize": "12px",
+            "fontWeight": "600",
+            "lineHeight": "12px",
+            "letterSpacing": "1px",
+            "textAlign": "center",
+            "textTransform": "uppercase",
+            "backgroundColor": "rgb(241, 124, 32)",
+            "border": "2px solid rgb(241, 124, 32)",
+            "borderRadius": "6px",
+            "padding": "12px 24px"
+           }
+          }
+         ],
+         "align": "normal",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "t": "col",
+       "w": 50,
+       "v": "center",
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/03/Equip22.Saniderm.png",
+         "w": 1080,
+         "h": 1080,
+         "alt": "",
+         "dw": 556,
+         "radius": "6px",
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 50,
+       "v": "center",
+       "s": {
+        "border": "5px solid rgb(63, 63, 63)",
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "right",
+       "c": [
+        {
+         "t": "h",
+         "l": 3,
+         "html": "Tattoo Aftercare Ointment",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontFamily": "Yeseva One",
+          "fontSize": "28.8px",
+          "fontWeight": "400",
+          "lineHeight": "36px"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "Inkeeze Green tattoo ointment is specifically designed with vitamins A,C,D and E along with botanical extracts for use during the application of your new tattoo and as an aftercare product. Does not contain lanolin.",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontSize": "19.2px",
+          "fontWeight": "400",
+          "lineHeight": "28.8px",
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "space",
+         "h": 24
+        },
+        {
+         "t": "p",
+         "html": "DIRECTIONS: FOR THE <a href=\"https://www.tatsoul.com/pages/artists\" style=\"color:rgb(47, 124, 255);text-decoration:none;font-weight:600\">ARTIST</a> – Apply as needed during the tattoo application. FOR AFTERCARE – Use sparingly as needed post-tattoo.WARNINGS: Keep out of reach of children. Avoid contact with eyes. In case of accidental contact with eyes rinse with cold water.",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontSize": "19.2px",
+          "fontWeight": "400",
+          "lineHeight": "28.8px",
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "buttons",
+         "items": [
+          {
+           "label": "Link to Supplier",
+           "href": "https://www.tatsoul.com/products/inkeeze-green-tattoo-ointment-16oz",
+           "target": "_blank",
+           "s": {
+            "color": "rgb(255, 255, 255)",
+            "fontFamily": "Open Sans",
+            "fontSize": "12px",
+            "fontWeight": "600",
+            "lineHeight": "12px",
+            "letterSpacing": "1px",
+            "textAlign": "center",
+            "textTransform": "uppercase",
+            "backgroundColor": "rgb(241, 124, 32)",
+            "border": "2px solid rgb(241, 124, 32)",
+            "borderRadius": "6px",
+            "padding": "12px 24px"
+           }
+          }
+         ],
+         "align": "normal",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "t": "col",
+       "w": 50,
+       "v": "center",
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/03/Equip23.TattooAftercaeOintment.png",
+         "w": 1080,
+         "h": 1080,
+         "alt": "",
+         "dw": 556,
+         "radius": "6px",
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 50,
+       "v": "center",
+       "s": {
+        "border": "5px solid rgb(63, 63, 63)",
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "right",
+       "c": [
+        {
+         "t": "h",
+         "l": 3,
+         "html": "Madicide",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontFamily": "Yeseva One",
+          "fontSize": "28.8px",
+          "fontWeight": "400",
+          "lineHeight": "36px"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "Madacide FD is a hospital-level disinfectant with a 6 minute kill time. It is most commonly used to clean hard, non-porous surfaces and equipment.",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontSize": "19.2px",
+          "fontWeight": "400",
+          "lineHeight": "28.8px",
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "buttons",
+         "items": [
+          {
+           "label": "Link to Supplier",
+           "href": "https://www.kingpintattoosupply.com/collections/disinfectants-and-cleaners/products/madacide?variant=45802707091738",
+           "target": "_blank",
+           "s": {
+            "color": "rgb(255, 255, 255)",
+            "fontFamily": "Open Sans",
+            "fontSize": "12px",
+            "fontWeight": "600",
+            "lineHeight": "12px",
+            "letterSpacing": "1px",
+            "textAlign": "center",
+            "textTransform": "uppercase",
+            "backgroundColor": "rgb(241, 124, 32)",
+            "border": "2px solid rgb(241, 124, 32)",
+            "borderRadius": "6px",
+            "padding": "12px 24px"
+           }
+          }
+         ],
+         "align": "normal",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "t": "col",
+       "w": 50,
+       "v": "center",
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/03/Equip24.Madicide.png",
+         "w": 1080,
+         "h": 1080,
+         "alt": "",
+         "dw": 556,
+         "radius": "6px",
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 50,
+       "v": "center",
+       "s": {
+        "border": "5px solid rgb(63, 63, 63)",
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "right",
+       "c": [
+        {
+         "t": "h",
+         "l": 3,
+         "html": "Squeeze Bottle",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontFamily": "Yeseva One",
+          "fontSize": "28.8px",
+          "fontWeight": "400",
+          "lineHeight": "36px"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "Flexible plastic squeeze bottle that is perfect for topical skin cleansers.",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontSize": "19.2px",
+          "fontWeight": "400",
+          "lineHeight": "28.8px",
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "buttons",
+         "items": [
+          {
+           "label": "Link to Supplier",
+           "href": "https://www.kingpintattoosupply.com/collections/infection-control/products/squeeze-bottle-16oz?variant=45802684023066",
+           "target": "_blank",
+           "s": {
+            "color": "rgb(255, 255, 255)",
+            "fontFamily": "Open Sans",
+            "fontSize": "12px",
+            "fontWeight": "600",
+            "lineHeight": "12px",
+            "letterSpacing": "1px",
+            "textAlign": "center",
+            "textTransform": "uppercase",
+            "backgroundColor": "rgb(241, 124, 32)",
+            "border": "2px solid rgb(241, 124, 32)",
+            "borderRadius": "6px",
+            "padding": "12px 24px"
+           }
+          }
+         ],
+         "align": "normal",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "t": "col",
+       "w": 50,
+       "v": "center",
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/03/Equip25.SqueezeBottle.png",
+         "w": 1080,
+         "h": 1080,
+         "alt": "",
+         "dw": 556,
+         "radius": "6px",
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 50,
+       "v": "center",
+       "s": {
+        "border": "5px solid rgb(63, 63, 63)",
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "right",
+       "c": [
+        {
+         "t": "h",
+         "l": 3,
+         "html": "Liquid Solidifier",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontFamily": "Yeseva One",
+          "fontSize": "28.8px",
+          "fontWeight": "400",
+          "lineHeight": "36px"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "Experience superior liquid waste management with After Inked Premium SafeSorb Liquid Solidifier. This remarkable product is formulated with Acrylic Acid Polymer Sodium Salt, making it incredibly super absorbent.",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontSize": "19.2px",
+          "fontWeight": "400",
+          "lineHeight": "28.8px",
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "space",
+         "h": 24
+        },
+        {
+         "t": "p",
+         "html": "A single 6 oz bottle can solidify up to 6 liters of liquid waste, ensuring a clean and efficient tattooing or permanent makeup procedure. Elevate your workspace hygiene with this premium solution from After Inked.",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontSize": "19.2px",
+          "fontWeight": "400",
+          "lineHeight": "28.8px",
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "buttons",
+         "items": [
+          {
+           "label": "Link to Supplier",
+           "href": "https://www.kingpintattoosupply.com/collections/infection-control/products/after-inked-premium-safesorb-liquid-solidifier-up-to-6l",
+           "target": "_blank",
+           "s": {
+            "color": "rgb(255, 255, 255)",
+            "fontFamily": "Open Sans",
+            "fontSize": "12px",
+            "fontWeight": "600",
+            "lineHeight": "12px",
+            "letterSpacing": "1px",
+            "textAlign": "center",
+            "textTransform": "uppercase",
+            "backgroundColor": "rgb(241, 124, 32)",
+            "border": "2px solid rgb(241, 124, 32)",
+            "borderRadius": "6px",
+            "padding": "12px 24px"
+           }
+          }
+         ],
+         "align": "normal",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "t": "col",
+       "w": 50,
+       "v": "center",
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/03/Equip26.LiquidSolidifier.png",
+         "w": 1080,
+         "h": 1080,
+         "alt": "",
+         "dw": 556,
+         "radius": "6px",
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 50,
+       "v": "center",
+       "s": {
+        "border": "5px solid rgb(63, 63, 63)",
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "right",
+       "c": [
+        {
+         "t": "h",
+         "l": 3,
+         "html": "Aluminum Spray Bottle",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontFamily": "Yeseva One",
+          "fontSize": "28.8px",
+          "fontWeight": "400",
+          "lineHeight": "36px"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "Sturdy aluminum battle with plastic trigger and spray nozzle.",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontSize": "19.2px",
+          "fontWeight": "400",
+          "lineHeight": "28.8px",
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "buttons",
+         "items": [
+          {
+           "label": "Link to Supplier",
+           "href": "https://www.kingpintattoosupply.com/collections/infection-control/products/aluminum-trigger-spray-bottle-12-oz?variant=45802683269402",
+           "target": "_blank",
+           "s": {
+            "color": "rgb(255, 255, 255)",
+            "fontFamily": "Open Sans",
+            "fontSize": "12px",
+            "fontWeight": "600",
+            "lineHeight": "12px",
+            "letterSpacing": "1px",
+            "textAlign": "center",
+            "textTransform": "uppercase",
+            "backgroundColor": "rgb(241, 124, 32)",
+            "border": "2px solid rgb(241, 124, 32)",
+            "borderRadius": "6px",
+            "padding": "12px 24px"
+           }
+          }
+         ],
+         "align": "normal",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "t": "col",
+       "w": 50,
+       "v": "center",
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/03/Equip27.AluminumSprayBottle.png",
+         "w": 1080,
+         "h": 1080,
+         "alt": "",
+         "dw": 556,
+         "radius": "6px",
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 50,
+       "v": "center",
+       "s": {
+        "border": "5px solid rgb(63, 63, 63)",
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "right",
+       "c": [
+        {
+         "t": "h",
+         "l": 3,
+         "html": "Sharps Container",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontFamily": "Yeseva One",
+          "fontSize": "28.8px",
+          "fontWeight": "400",
+          "lineHeight": "36px"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "Safely store and dispose of sharps with this 5qt Refill for Kendall Cabinets.",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontSize": "19.2px",
+          "fontWeight": "400",
+          "lineHeight": "28.8px",
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "buttons",
+         "items": [
+          {
+           "label": "Link to Supplier",
+           "href": "https://www.kingpintattoosupply.com/collections/infection-control/products/sharps-container-5-quart?variant=45802682974490",
+           "target": "_blank",
+           "s": {
+            "color": "rgb(255, 255, 255)",
+            "fontFamily": "Open Sans",
+            "fontSize": "12px",
+            "fontWeight": "600",
+            "lineHeight": "12px",
+            "letterSpacing": "1px",
+            "textAlign": "center",
+            "textTransform": "uppercase",
+            "backgroundColor": "rgb(241, 124, 32)",
+            "border": "2px solid rgb(241, 124, 32)",
+            "borderRadius": "6px",
+            "padding": "12px 24px"
+           }
+          }
+         ],
+         "align": "normal",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "t": "col",
+       "w": 50,
+       "v": "center",
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/03/Equip28.SharpsContainer.png",
+         "w": 1080,
+         "h": 1080,
+         "alt": "",
+         "dw": 556,
+         "radius": "6px",
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 50,
+       "v": "center",
+       "s": {
+        "border": "5px solid rgb(63, 63, 63)",
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "right",
+       "c": [
+        {
+         "t": "h",
+         "l": 3,
+         "html": "Autoclave",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontFamily": "Yeseva One",
+          "fontSize": "28.8px",
+          "fontWeight": "400",
+          "lineHeight": "36px"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "Save time and resources with the All American 50X-120V Electric Autoclave Sterilizer. This compact, portable unit will quickly compensate for its low cost in no time, given there are no additional supplies to purchase, nor any maintenance costs other than electric power consumed.",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontSize": "19.2px",
+          "fontWeight": "400",
+          "lineHeight": "28.8px",
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "space",
+         "h": 25
+        },
+        {
+         "t": "p",
+         "html": "This sterilizer is made of high-quality cast aluminum alloy; its inset container is also made of this high-quality material. Steam pressure tested and factory-approved, the sterilizer has all the special features of the famous All American Pressure Cookers. It meets all requirements for physicians, dentists, first aid stations, hospitals and laboratories.",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontSize": "19.2px",
+          "fontWeight": "400",
+          "lineHeight": "28.8px",
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "space",
+         "h": 25
+        },
+        {
+         "t": "p",
+         "html": "You can expect complete and efficient sterilization procedures for a hygienic and safe workplace at an extremely low cost.The All American Sterilizer is automatic in operation, controlled by a Fenwal thermostat of 250 degrees Fahrenheit or 15 P.S.I. It sterilizes your instruments in approximately 30 minutes and has a 25 quart liquid capacity.",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontSize": "19.2px",
+          "fontWeight": "400",
+          "lineHeight": "28.8px",
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "buttons",
+         "items": [
+          {
+           "label": "Link to Supplier",
+           "href": "https://ultimatetattoosupply.com/products/all-american-50x-120v-electric-autoclave-sterilizer",
+           "target": "_blank",
+           "s": {
+            "color": "rgb(255, 255, 255)",
+            "fontFamily": "Open Sans",
+            "fontSize": "12px",
+            "fontWeight": "600",
+            "lineHeight": "12px",
+            "letterSpacing": "1px",
+            "textAlign": "center",
+            "textTransform": "uppercase",
+            "backgroundColor": "rgb(241, 124, 32)",
+            "border": "2px solid rgb(241, 124, 32)",
+            "borderRadius": "6px",
+            "padding": "12px 24px"
+           }
+          }
+         ],
+         "align": "normal",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "t": "col",
+       "w": 50,
+       "v": "center",
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/03/Equip29.Autoclave.png",
+         "w": 1080,
+         "h": 1080,
+         "alt": "",
+         "dw": 556,
+         "radius": "6px",
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 50,
+       "v": "center",
+       "s": {
+        "border": "5px solid rgb(63, 63, 63)",
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "right",
+       "c": [
+        {
+         "t": "h",
+         "l": 3,
+         "html": "Light Lamp",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontFamily": "Yeseva One",
+          "fontSize": "28.8px",
+          "fontWeight": "400",
+          "lineHeight": "36px"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "The True Color Floor Lamp – 24 Watt By Ott-Lite, Shows Colors Accurately, Reduces Glare &amp; Eye Strain, Height Adjusting Flexible Neck.",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontSize": "19.2px",
+          "fontWeight": "400",
+          "lineHeight": "28.8px",
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "buttons",
+         "items": [
+          {
+           "label": "Link to Supplier",
+           "href": "https://www.kingpintattoosupply.com/collections/lighting/products/true-color-floor-lamp-24-watt",
+           "target": "_blank",
+           "s": {
+            "color": "rgb(255, 255, 255)",
+            "fontFamily": "Open Sans",
+            "fontSize": "12px",
+            "fontWeight": "600",
+            "lineHeight": "12px",
+            "letterSpacing": "1px",
+            "textAlign": "center",
+            "textTransform": "uppercase",
+            "backgroundColor": "rgb(241, 124, 32)",
+            "border": "2px solid rgb(241, 124, 32)",
+            "borderRadius": "6px",
+            "padding": "12px 24px"
+           }
+          }
+         ],
+         "align": "normal",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "t": "col",
+       "w": 50,
+       "v": "center",
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/03/Equip30.LightLamp.png",
+         "w": 1080,
+         "h": 1080,
+         "alt": "",
+         "dw": 556,
+         "radius": "6px",
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 50,
+       "v": "center",
+       "s": {
+        "border": "5px solid rgb(63, 63, 63)",
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "right",
+       "c": [
+        {
+         "t": "h",
+         "l": 3,
+         "html": "Tattoo Armrest",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontFamily": "Yeseva One",
+          "fontSize": "28.8px",
+          "fontWeight": "400",
+          "lineHeight": "36px"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "The TATSoul Travel Armrest fuses the premium quality expected of TATSoul products with easy portability. The Travel Armrest is easily height adjustable and offers a 360° cushion angle range.",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontSize": "19.2px",
+          "fontWeight": "400",
+          "lineHeight": "28.8px",
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "space",
+         "h": 26
+        },
+        {
+         "t": "p",
+         "html": "The TATSoul Travel Armrest is designed to maximize function and durability, while remaining compact enough to conveniently fit into its accompanying travel bag.",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontSize": "19.2px",
+          "fontWeight": "400",
+          "lineHeight": "28.8px",
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "buttons",
+         "items": [
+          {
+           "label": "Link to Supplier",
+           "href": "https://www.tatsoul.com/products/tatsoul-travel-armrest",
+           "target": "_blank",
+           "s": {
+            "color": "rgb(255, 255, 255)",
+            "fontFamily": "Open Sans",
+            "fontSize": "12px",
+            "fontWeight": "600",
+            "lineHeight": "12px",
+            "letterSpacing": "1px",
+            "textAlign": "center",
+            "textTransform": "uppercase",
+            "backgroundColor": "rgb(241, 124, 32)",
+            "border": "2px solid rgb(241, 124, 32)",
+            "borderRadius": "6px",
+            "padding": "12px 24px"
+           }
+          }
+         ],
+         "align": "normal",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "t": "col",
+       "w": 50,
+       "v": "center",
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/03/Equip31.TattooArmRest.png",
+         "w": 1080,
+         "h": 1080,
+         "alt": "",
+         "dw": 556,
+         "radius": "6px",
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 50,
+       "v": "center",
+       "s": {
+        "border": "5px solid rgb(63, 63, 63)",
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "right",
+       "c": [
+        {
+         "t": "h",
+         "l": 3,
+         "html": "Tattoo Client Chair",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontFamily": "Yeseva One",
+          "fontSize": "28.8px",
+          "fontWeight": "400",
+          "lineHeight": "36px"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "The Slim 300 Client Chair provides the perfect mix of style and features. An ultra-slim profile allows this client chair to fit into any shop space but without giving up comfort for your client.",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontSize": "19.2px",
+          "fontWeight": "400",
+          "lineHeight": "28.8px",
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "space",
+         "h": 27
+        },
+        {
+         "t": "p",
+         "html": "The cushions are made from the same softer multi-density foam construction we use in our <a href=\"https://www.tatsoul.com/products/oros-680-tattoo-client-chair\" style=\"color:rgb(47, 124, 255);text-decoration:none;font-weight:600\">Oros 680</a>. The hydraulic foot pump allows the artist to easily raise or lower the chair, and accommodating taller clients is easy with the leg extensions which com standard with this slim line chair. Available in black.",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontSize": "19.2px",
+          "fontWeight": "400",
+          "lineHeight": "28.8px",
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "buttons",
+         "items": [
+          {
+           "label": "Link to Supplier",
+           "href": "https://www.tatsoul.com/products/300-slim-tattoo-client-chair",
+           "target": "_blank",
+           "s": {
+            "color": "rgb(255, 255, 255)",
+            "fontFamily": "Open Sans",
+            "fontSize": "12px",
+            "fontWeight": "600",
+            "lineHeight": "12px",
+            "letterSpacing": "1px",
+            "textAlign": "center",
+            "textTransform": "uppercase",
+            "backgroundColor": "rgb(241, 124, 32)",
+            "border": "2px solid rgb(241, 124, 32)",
+            "borderRadius": "6px",
+            "padding": "12px 24px"
+           }
+          }
+         ],
+         "align": "normal",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "t": "col",
+       "w": 50,
+       "v": "center",
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/03/Equip32.ClientChair.png",
+         "w": 1080,
+         "h": 1080,
+         "alt": "",
+         "dw": 556,
+         "radius": "6px",
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 50,
+       "v": "center",
+       "s": {
+        "border": "5px solid rgb(63, 63, 63)",
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "right",
+       "c": [
+        {
+         "t": "h",
+         "l": 3,
+         "html": "Rolling Chart",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontFamily": "Yeseva One",
+          "fontSize": "28.8px",
+          "fontWeight": "400",
+          "lineHeight": "36px"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "This durable Fellowship Rolling Cart offers a convenient way to keep your tattoo, piercing, and PMU supplies tidy and easily accessible. It features three flat glass shelves that provide ample surface area for your daily essentials.",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontSize": "19.2px",
+          "fontWeight": "400",
+          "lineHeight": "28.8px",
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "space",
+         "h": 26
+        },
+        {
+         "t": "p",
+         "html": "Additionally, you can increase your storage space by adding a separate lockable cabinet to this cart, available separately. The cart is designed with four caster wheels that provide effortless mobility, allowing you to move it around your shop with ease. It is constructed with a metal frame, and the shelves are made of sturdy glass that can be effortlessly wiped clean.",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontSize": "19.2px",
+          "fontWeight": "400",
+          "lineHeight": "28.8px",
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "buttons",
+         "items": [
+          {
+           "label": "Link to Supplier",
+           "href": "https://ultimatetattoosupply.com/collections/furniture/products/fellowship-rolling-cart-black",
+           "target": "_blank",
+           "s": {
+            "color": "rgb(255, 255, 255)",
+            "fontFamily": "Open Sans",
+            "fontSize": "12px",
+            "fontWeight": "600",
+            "lineHeight": "12px",
+            "letterSpacing": "1px",
+            "textAlign": "center",
+            "textTransform": "uppercase",
+            "backgroundColor": "rgb(241, 124, 32)",
+            "border": "2px solid rgb(241, 124, 32)",
+            "borderRadius": "6px",
+            "padding": "12px 24px"
+           }
+          }
+         ],
+         "align": "normal",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "t": "col",
+       "w": 50,
+       "v": "center",
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/03/Equip33.RollingTray.png",
+         "w": 1080,
+         "h": 1080,
+         "alt": "",
+         "dw": 556,
+         "radius": "6px",
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "section",
+   "boxed": true,
+   "c": []
+  }
+ ],
+ "unknown": []
+}

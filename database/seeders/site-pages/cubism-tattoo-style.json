@@ -1,0 +1,114 @@
+{
+ "path": "/cubism-tattoo-style",
+ "title": "Cubism Tattoo Style",
+ "docTitle": "Cubism Tattoo Style – Find Your Inspiration",
+ "hero": {
+  "title": "Cubism Tattoo Style",
+  "s": {
+   "backgroundColor": "rgb(103, 83, 233)",
+   "backgroundImage": "/wp-content/uploads/2025/02/Dark-Art-Photography.jpg",
+   "backgroundSize": "cover",
+   "backgroundPosition": "67% 31%",
+   "paddingTop": "100px",
+   "paddingLeft": "20px",
+   "paddingRight": "20px",
+   "color": "rgb(255, 255, 255)",
+   "overlay": "rgb(0, 0, 0)/0.6"
+  },
+  "ts": {
+   "color": "rgb(255, 255, 255)",
+   "fontFamily": "Yeseva One",
+   "fontSize": "60.8px",
+   "fontWeight": "400",
+   "lineHeight": "76.608px"
+  },
+  "h": 327
+ },
+ "blocks": [
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 100,
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "p",
+         "html": "Cubism tattoos are a celebration of perspective, structure, and abstraction. Inspired by the early 20th-century art movement pioneered by Pablo Picasso and Georges Braque, this style breaks down forms into geometric shapes, sharp angles, and multiple viewpoints. The result is a bold, intellectual, and visually striking tattoo style that invites interpretation and reflection.<br>Rather than aiming for realism, Cubism captures the essence of a subject by deconstructing it. Faces, bodies, animals, and objects are divided into planes, refracted, and rearranged. A single design may show multiple sides of the same subject at once, challenging the viewer to see beyond surface appearance.",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/06/Cubism-1.png",
+         "w": 432,
+         "h": 432,
+         "alt": "",
+         "dw": 432,
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br><br>In tattoo form, Cubism becomes a dynamic fusion of fine art and skin. Artists working in this style often use flat color blocks, thick outlines, intersecting lines, and layered patterns to create depth without relying on shading or realism. Each shape plays a role in building the composition, like a puzzle pieced together with intention and rhythm.<br>Color is used strategically. Some Cubist tattoos are monochrome, focusing on form and structure, while others explode with vibrant palettes reminiscent of Fauvism or abstract expressionism. Each hue is carefully chosen to add contrast, mood, or symbolic weight. Color may not follow traditional rules — instead, it follows emotion and geometry.<br><br>Subjects in Cubism tattoos vary widely. Some designs feature stylized portraits, hands, or eyes fractured into overlapping angles. Others explore nature, architecture, or symbolism through a fragmented lens. Many artists also blend modern themes with classical Cubist technique, creating entirely new forms that feel both historical and futuristic.<br>Cubism tattoos are often asymmetrical, designed to pull the eye across the skin in unexpected ways. They work well on large areas like the upper arm, thigh, chest, or back, where the artist can fully explore shape and movement. The result is a design that feels more like a wearable painting than a traditional tattoo.",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/06/Cubism-2.png",
+         "w": 432,
+         "h": 432,
+         "alt": "",
+         "dw": 432,
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br><br>This style attracts clients who appreciate artistic depth and individuality. It is perfect for those who see tattoos as a form of high art, and who are drawn to abstraction, surrealism, or unconventional beauty. Every Cubist tattoo is a conversation piece, designed to evoke thought and emotion.<br><br>Cubism tattoos are not just ink. They are visual poetry, composed of fragments, angles, and emotion. For those who see the world in pieces and patterns, this style offers a powerful way to turn perception into art.",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "unknown": []
+}

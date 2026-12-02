@@ -1,0 +1,367 @@
+{
+ "path": "/the-most-tattoed-person",
+ "title": "The Most Tattoed Person",
+ "docTitle": "The Most Tattoed Person – Find Your Inspiration",
+ "hero": {
+  "title": "The Most Tattoed Person",
+  "s": {
+   "backgroundColor": "rgb(103, 83, 233)",
+   "backgroundImage": "/wp-content/uploads/2025/02/Dark-Art-Photography.jpg",
+   "backgroundSize": "cover",
+   "backgroundPosition": "67% 31%",
+   "paddingTop": "100px",
+   "paddingLeft": "20px",
+   "paddingRight": "20px",
+   "color": "rgb(255, 255, 255)",
+   "overlay": "rgb(0, 0, 0)/0.6"
+  },
+  "ts": {
+   "color": "rgb(255, 255, 255)",
+   "fontFamily": "Yeseva One",
+   "fontSize": "60.8px",
+   "fontWeight": "400",
+   "lineHeight": "76.608px"
+  },
+  "h": 327
+ },
+ "blocks": [
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 100,
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "p",
+         "html": "<br>The World’s Most Tattooed People: A Journey of Ink and Identity<br>For centuries, the human body has served as a canvas for artistic expression. Some individuals take this to the extreme, transforming themselves into walking works of art through extensive body modifications.<br>As a tattoo artist, you’ll encounter clients with diverse visions for their ink. Understanding their motivations allows you to create designs that bring their personal stories to life.",
+         "s": {
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "row",
+         "justify": "center",
+         "items": "stretch",
+         "gap": 0,
+         "s": {
+          "paddingTop": "15px",
+          "paddingBottom": "15px",
+          "paddingLeft": "15px",
+          "paddingRight": "15px"
+         },
+         "c": [
+          {
+           "t": "col",
+           "w": 50,
+           "s": {
+            "paddingTop": "15px",
+            "paddingBottom": "15px",
+            "paddingLeft": "15px",
+            "paddingRight": "15px"
+           },
+           "pad": 15,
+           "align": "center",
+           "c": [
+            {
+             "t": "img",
+             "src": "/wp-content/uploads/2025/03/Lucky-Diamond-Rich.png",
+             "w": 394,
+             "h": 512,
+             "alt": "",
+             "dw": 394,
+             "align": "center",
+             "m": [
+              0,
+              0
+             ]
+            }
+           ]
+          },
+          {
+           "t": "col",
+           "w": 50,
+           "s": {
+            "paddingTop": "15px",
+            "paddingBottom": "15px",
+            "paddingLeft": "15px",
+            "paddingRight": "15px"
+           },
+           "pad": 15,
+           "align": "center",
+           "c": [
+            {
+             "t": "p",
+             "html": "<strong>The Most Tattooed Man in the World: Lucky Diamond Rich</strong><br>Lucky Diamond Rich, an Aboriginal Australian performance artist, holds the Guinness World Record for being the most tattooed man on the planet.<br>Born Greg Paul McLaren in New Zealand, he has covered every inch of his body with over 1,000 tattoos, including layers of black, white, and colored ink. Even his eyelids, ear canals, gums, and the spaces between his toes bear intricate designs. His middle name, “Diamond,” was given to him by friends who saw him as a “rough diamond.”<br><strong>The Art of Collecting Tattoos</strong><br>Lucky’s journey began at 16 when he joined the circus, performing daring acts such as juggling chainsaws, riding a ten-foot unicycle, and sword swallowing. His first tattoo—a small juggling club on his hip—sparked a passion that would shape his life.<br>At 18, he began investing his earnings as a street performer into more tattoos, integrating his body art into his performances. By 28, he had completed a full-body suit of black ink, which he later layered with white and colored ink to push artistic boundaries even further.<br>Despite his extreme transformation, Lucky Diamond Rich insists he doesn’t feel any different from anyone else. Beyond his life as a performer, he has also worked as a support worker in an Australian rehabilitation center, helping people struggling with addiction.",
+             "m": [
+              0,
+              0
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "t": "row",
+         "justify": "center",
+         "items": "stretch",
+         "gap": 0,
+         "s": {
+          "paddingTop": "15px",
+          "paddingBottom": "15px",
+          "paddingLeft": "15px",
+          "paddingRight": "15px"
+         },
+         "c": [
+          {
+           "t": "col",
+           "w": 50,
+           "s": {
+            "paddingTop": "15px",
+            "paddingBottom": "15px",
+            "paddingLeft": "15px",
+            "paddingRight": "15px"
+           },
+           "pad": 15,
+           "align": "center",
+           "c": [
+            {
+             "t": "img",
+             "src": "/wp-content/uploads/2025/03/Lucky-Diamond-Rich2.png",
+             "w": 179,
+             "h": 234,
+             "alt": "",
+             "dw": 179,
+             "align": "center",
+             "m": [
+              0,
+              0
+             ]
+            }
+           ]
+          },
+          {
+           "t": "col",
+           "w": 50,
+           "s": {
+            "paddingTop": "15px",
+            "paddingBottom": "15px",
+            "paddingLeft": "15px",
+            "paddingRight": "15px"
+           },
+           "pad": 15,
+           "align": "center",
+           "c": [
+            {
+             "t": "img",
+             "src": "/wp-content/uploads/2025/03/Gregory-Paul-Mclaren2.png",
+             "w": 358,
+             "h": 237,
+             "alt": "",
+             "dw": 358,
+             "align": "center",
+             "m": [
+              0,
+              0
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br><br><br><strong>The Most Tattooed Woman in the World: Charlotte Guttenberg</strong><br>In 2015, at age 69, Charlotte Guttenberg claimed the Guinness World Record for the most tattooed woman, with over 98.75% of her body covered in ink—including the back of her head.",
+         "s": {
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "row",
+         "justify": "center",
+         "items": "stretch",
+         "gap": 0,
+         "s": {
+          "paddingTop": "15px",
+          "paddingBottom": "15px",
+          "paddingLeft": "15px",
+          "paddingRight": "15px"
+         },
+         "c": [
+          {
+           "t": "col",
+           "w": 50,
+           "s": {
+            "paddingTop": "15px",
+            "paddingBottom": "15px",
+            "paddingLeft": "15px",
+            "paddingRight": "15px"
+           },
+           "pad": 15,
+           "align": "center",
+           "c": [
+            {
+             "t": "img",
+             "src": "/wp-content/uploads/2025/03/Charlotte-Guttenberg-1.png",
+             "w": 366,
+             "h": 512,
+             "alt": "",
+             "dw": 366,
+             "align": "center",
+             "m": [
+              0,
+              0
+             ]
+            }
+           ]
+          },
+          {
+           "t": "col",
+           "w": 50,
+           "s": {
+            "paddingTop": "15px",
+            "paddingBottom": "15px",
+            "paddingLeft": "15px",
+            "paddingRight": "15px"
+           },
+           "pad": 15,
+           "align": "center",
+           "c": [
+            {
+             "t": "img",
+             "src": "/wp-content/uploads/2025/03/Charlotte-Guttenberg.png",
+             "w": 341,
+             "h": 512,
+             "alt": "",
+             "dw": 341,
+             "align": "center",
+             "m": [
+              0,
+              0
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br><strong>Breaking Records as a Tattooed Senior Citizen</strong><br>Charlotte and her partner have also earned the title of the most tattooed senior citizens, proving that body art knows no age limits.<br>Surprisingly, she didn’t get her first tattoo until her 50th birthday. Once she did, she immediately knew she wanted to pursue a full-body suit. Now, she uses her transformation to inspire others, promoting self-confidence and the cultural beauty of tattoo artistry.<br><strong>Other Notable Heavily Tattooed Individuals</strong><br><strong>Julia Gnuse</strong><br>Julia Gnuse, who previously held the record for the most tattooed woman, turned to ink as a solution for a rare skin disease that caused scarring. Nearly every inch of her body was eventually tattooed as a form of self-expression and protection.",
+         "s": {
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/03/Julia-Gnuse-1-1024x855-1.jpg",
+         "w": 1024,
+         "h": 855,
+         "alt": "",
+         "dw": 1024,
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br><strong>Rick Genest (Zombie Boy)</strong><br>Rick Genest, famously known as Zombie Boy, gained global recognition for his full-body skeleton tattoos. Before his passing in 2019, he worked as an actor and model, even starring in Lady Gaga’s <em>Born This Way</em> music video.<br><br>Tattoos are more than just ink on skin—they are personal stories, statements of identity, and, for some, a lifelong commitment to art. Whether your clients seek a single meaningful design or full-body transformation, understanding their motivations can help you create tattoos that truly resonate.",
+         "s": {
+          "textAlign": "left"
+         },
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 50,
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "img",
+         "src": "/wp-content/plugins/kubio/static/default-assets/default-image.png",
+         "w": 1200,
+         "h": 800,
+         "alt": "",
+         "dw": 556,
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "unknown": []
+}

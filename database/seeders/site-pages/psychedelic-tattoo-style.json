@@ -1,0 +1,114 @@
+{
+ "path": "/psychedelic-tattoo-style",
+ "title": "Psychedelic Tattoo Style",
+ "docTitle": "Psychedelic Tattoo Style – Find Your Inspiration",
+ "hero": {
+  "title": "Psychedelic Tattoo Style",
+  "s": {
+   "backgroundColor": "rgb(103, 83, 233)",
+   "backgroundImage": "/wp-content/uploads/2025/02/Dark-Art-Photography.jpg",
+   "backgroundSize": "cover",
+   "backgroundPosition": "67% 31%",
+   "paddingTop": "100px",
+   "paddingLeft": "20px",
+   "paddingRight": "20px",
+   "color": "rgb(255, 255, 255)",
+   "overlay": "rgb(0, 0, 0)/0.6"
+  },
+  "ts": {
+   "color": "rgb(255, 255, 255)",
+   "fontFamily": "Yeseva One",
+   "fontSize": "60.8px",
+   "fontWeight": "400",
+   "lineHeight": "76.608px"
+  },
+  "h": 327
+ },
+ "blocks": [
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 100,
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "p",
+         "html": "Psychedelic tattoos are visual journeys into the subconscious. Known for their vibrant color palettes, kaleidoscopic patterns, and mind-bending imagery, this style is a celebration of altered states, spiritual awakening, and pure artistic freedom. It’s bold, hypnotic, and unmistakably alive — a style that turns the skin into a canvas for cosmic exploration.",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/06/Psychedelic-1.png",
+         "w": 432,
+         "h": 432,
+         "alt": "",
+         "dw": 432,
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br>Rooted in 1960s counterculture and influenced by psychedelic art, music, and mysticism, this tattoo style distorts reality through vivid visuals. Common themes include third eyes, mushrooms, cosmic beings, sacred geometry, swirling portals, melting faces, and fractal landscapes. Every piece feels like a vision from a dream — or a trip through time and consciousness.<br><br>What defines psychedelic tattoos is their surrealism. Shapes stretch, bend, and dissolve into one another. Elements may repeat, spiral, or morph into abstract forms. The artwork is rarely grounded in realism — instead, it evokes emotion, energy, and awe through movement, distortion, and symbolic intensity.<br>Color is essential. Artists use high-contrast neons, glowing gradients, and rainbow blends to create a hallucinatory effect. UV-reactive ink is sometimes used to make the tattoo glow under blacklight, adding another layer of sensory experience. The palette can be electric and aggressive or soft and cosmic, depending on the vision behind the design.<br><br>Technique varies from artist to artist, but many incorporate dotwork, fine lines, smooth shading, and overlapping patterns to build depth and dimension. The style often fuses elements from visionary art, sacred geometry, new-age spirituality, and surrealist painting — pulling from a wide range of creative and metaphysical sources.<br>Placement is often dictated by the design’s flow. Psychedelic tattoos wrap well around the arms, legs, ribs, and back — areas where movement and curvature can enhance the otherworldly effect. Full sleeves, back pieces, or body panels are common, giving space for the artwork to unfold like a psychedelic tapestry.",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/06/Psychedelic-2.png",
+         "w": 432,
+         "h": 432,
+         "alt": "",
+         "dw": 432,
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br><br>This style is perfect for artists, psychonauts, spiritual seekers, and anyone drawn to vibrant, symbolic, or transcendental visuals. Psychedelic tattoos are personal, expressive, and deeply transformative — visual reminders of expanded perception and inner experience.<br><br>A psychedelic tattoo is not just a piece of art. It is a portal, a vision, a feeling made visible. It turns the body into a prism of color and consciousness — alive with meaning, motion, and mystery.",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "unknown": []
+}

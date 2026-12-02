@@ -1,0 +1,438 @@
+{
+ "path": "/content-license-agreement",
+ "title": "Content License Agreement",
+ "docTitle": "Content License Agreement – Find Your Inspiration",
+ "hero": {
+  "title": "Content License Agreement",
+  "s": {
+   "backgroundColor": "rgb(103, 83, 233)",
+   "backgroundImage": "/wp-content/uploads/2025/02/Dark-Art-Photography.jpg",
+   "backgroundSize": "cover",
+   "backgroundPosition": "67% 31%",
+   "paddingTop": "100px",
+   "paddingLeft": "20px",
+   "paddingRight": "20px",
+   "color": "rgb(255, 255, 255)",
+   "overlay": "rgb(0, 0, 0)/0.6"
+  },
+  "ts": {
+   "color": "rgb(255, 255, 255)",
+   "fontFamily": "Yeseva One",
+   "fontSize": "60.8px",
+   "fontWeight": "400",
+   "lineHeight": "76.608px"
+  },
+  "h": 327
+ },
+ "blocks": [
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 100,
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 100,
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "h",
+         "l": 2,
+         "html": "Image License Agreement",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontFamily": "Yeseva One",
+          "fontSize": "42px",
+          "fontWeight": "400",
+          "lineHeight": "48.006px"
+         },
+         "m": [
+          35,
+          35
+         ]
+        },
+        {
+         "t": "p",
+         "html": "\nThis Image License Agreement (“Agreement”) is between you (“Artist”) and TattooMe.\n",
+         "m": [
+          16,
+          16
+         ]
+        },
+        {
+         "t": "h",
+         "l": 3,
+         "html": "1. Grant of License",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontFamily": "Yeseva One",
+          "fontSize": "25.2px",
+          "fontWeight": "400",
+          "lineHeight": "31.5px"
+         },
+         "m": [
+          25,
+          25
+         ]
+        },
+        {
+         "t": "p",
+         "html": "\nThe Artist gives permission for TattooMe to upload images from Instagram or other social media platforms in order to showcase your work on our website and mobile application. \n\nBy uploading or submitting photographs or still images of tattoos through TattooMe,\nyou grant TattooMe a perpetual, worldwide, non-exclusive, royalty-free license to use,\ndisplay, store, reproduce, adapt, publish, and distribute such images (“Images”).\n",
+         "m": [
+          16,
+          16
+         ]
+        },
+        {
+         "t": "h",
+         "l": 3,
+         "html": "2. Scope of Use",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontFamily": "Yeseva One",
+          "fontSize": "25.2px",
+          "fontWeight": "400",
+          "lineHeight": "31.5px"
+         },
+         "m": [
+          25,
+          25
+         ]
+        },
+        {
+         "t": "p",
+         "html": "\nTattooMe may use the Images for the following purposes:\n",
+         "m": [
+          16,
+          16
+         ]
+        },
+        {
+         "t": "list",
+         "html": "<ul><li>Displaying tattoo artwork within the TattooMe platform</li><li>Maintaining an internal image database of tattoo work</li><li>Marketing and promotional materials related to TattooMe</li><li>Advertising, social media, emails, and similar promotional channels</li><li>Internal business, training, and platform improvement purposes</li></ul>",
+         "s": {
+          "fontFamily": "Arial",
+          "fontSize": "14px",
+          "lineHeight": "20.3px"
+         },
+         "m": [
+          14,
+          14
+         ]
+        },
+        {
+         "t": "h",
+         "l": 3,
+         "html": "3. Ownership",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontFamily": "Yeseva One",
+          "fontSize": "25.2px",
+          "fontWeight": "400",
+          "lineHeight": "31.5px"
+         },
+         "m": [
+          25,
+          25
+         ]
+        },
+        {
+         "t": "p",
+         "html": "\nYou retain full ownership of your Images. This Agreement does not transfer ownership\nof your work to TattooMe.\n",
+         "m": [
+          16,
+          16
+         ]
+        },
+        {
+         "t": "h",
+         "l": 3,
+         "html": "4. Client Likeness and Consent",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontFamily": "Yeseva One",
+          "fontSize": "25.2px",
+          "fontWeight": "400",
+          "lineHeight": "31.5px"
+         },
+         "m": [
+          25,
+          25
+         ]
+        },
+        {
+         "t": "p",
+         "html": "\nYou represent that you have obtained permission from any identifiable individual\nappearing in the Images, including clients whose tattoos or body parts are shown,\nto allow TattooMe to use the Images as described in this Agreement.\n",
+         "m": [
+          16,
+          16
+         ]
+        },
+        {
+         "t": "h",
+         "l": 3,
+         "html": "5. Representations and Warranties",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontFamily": "Yeseva One",
+          "fontSize": "25.2px",
+          "fontWeight": "400",
+          "lineHeight": "31.5px"
+         },
+         "m": [
+          25,
+          25
+         ]
+        },
+        {
+         "t": "p",
+         "html": "\nYou represent and warrant that:\n",
+         "m": [
+          16,
+          16
+         ]
+        },
+        {
+         "t": "list",
+         "html": "<ul><li>You own the Images or have the legal right to license them</li><li>The Images do not infringe intellectual property, privacy, or publicity rights</li><li>The Images comply with applicable laws and regulations</li><li>The Images are not defamatory, obscene, or unlawful</li></ul>",
+         "s": {
+          "fontFamily": "Arial",
+          "fontSize": "14px",
+          "lineHeight": "20.3px"
+         },
+         "m": [
+          14,
+          14
+         ]
+        },
+        {
+         "t": "h",
+         "l": 3,
+         "html": "6. Indemnification",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontFamily": "Yeseva One",
+          "fontSize": "25.2px",
+          "fontWeight": "400",
+          "lineHeight": "31.5px"
+         },
+         "m": [
+          25,
+          25
+         ]
+        },
+        {
+         "t": "p",
+         "html": "\nYou agree to indemnify and hold harmless TattooMe from claims, damages, or liabilities\narising from a breach of this Agreement or the rights you grant under it.\n",
+         "m": [
+          16,
+          16
+         ]
+        },
+        {
+         "t": "h",
+         "l": 3,
+         "html": "7. Electronic Agreement",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontFamily": "Yeseva One",
+          "fontSize": "25.2px",
+          "fontWeight": "400",
+          "lineHeight": "31.5px"
+         },
+         "m": [
+          25,
+          25
+         ]
+        },
+        {
+         "t": "p",
+         "html": "\nThis Agreement is entered into electronically. Your electronic signature indicates\nyour intent to be bound by its terms.\n",
+         "m": [
+          16,
+          16
+         ]
+        },
+        {
+         "t": "h",
+         "l": 3,
+         "html": "8. Acceptance",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontFamily": "Yeseva One",
+          "fontSize": "25.2px",
+          "fontWeight": "400",
+          "lineHeight": "31.5px"
+         },
+         "m": [
+          25,
+          25
+         ]
+        },
+        {
+         "t": "p",
+         "html": "\nBy signing below, you acknowledge that you have read, understand, and agree to this\nImage License Agreement.\n",
+         "m": [
+          16,
+          16
+         ]
+        },
+        {
+         "t": "widget",
+         "kind": "form",
+         "action": "/wp-content/themes/kubio/image-license/image-license-pdf-handler.php",
+         "fields": [
+          {
+           "name": "artist_name",
+           "type": "text",
+           "label": "",
+           "required": true
+          },
+          {
+           "name": "artist_email",
+           "type": "email",
+           "label": "",
+           "required": true
+          },
+          {
+           "name": "human_year",
+           "type": "text",
+           "label": "YYYY",
+           "required": true
+          }
+         ]
+        },
+        {
+         "t": "h",
+         "l": 3,
+         "html": "Signature",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontFamily": "Yeseva One",
+          "fontSize": "25.2px",
+          "fontWeight": "400",
+          "lineHeight": "31.5px"
+         },
+         "m": [
+          25,
+          25
+         ]
+        },
+        {
+         "t": "p",
+         "html": "\nPlease sign below using your mouse or finger.\n",
+         "m": [
+          16,
+          16
+         ]
+        },
+        {
+         "t": "p",
+         "html": "\nBy signing below, you confirm that you are the Artist or authorized representative\nand agree to the Image License Agreement above.\n",
+         "m": [
+          16,
+          16
+         ]
+        },
+        {
+         "t": "embed",
+         "src": "https://tattoome.net/wp-content/themes/kubio/signature-pad.html",
+         "h": 220,
+         "w": 750,
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "Clear Signature",
+         "s": {
+          "color": "rgb(255, 255, 255)",
+          "fontFamily": "Syne",
+          "fontSize": "13.3333px",
+          "fontWeight": "400",
+          "lineHeight": "normal"
+         },
+         "m": [
+          15,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "\n    Submit Image License Agreement\n  ",
+         "s": {
+          "color": "rgb(255, 255, 255)",
+          "fontFamily": "Syne",
+          "fontSize": "13.3333px",
+          "fontWeight": "400",
+          "lineHeight": "normal"
+         },
+         "m": [
+          15,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "unknown": [
+  "BUTTON.button"
+ ]
+}

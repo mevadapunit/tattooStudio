@@ -1,0 +1,72 @@
+{
+ "path": "/deposit-policy",
+ "title": "Deposit Policy",
+ "docTitle": "Deposit Policy – Find Your Inspiration",
+ "hero": {
+  "title": "Deposit Policy",
+  "s": {
+   "backgroundColor": "rgb(103, 83, 233)",
+   "backgroundImage": "/wp-content/uploads/2025/02/Dark-Art-Photography.jpg",
+   "backgroundSize": "cover",
+   "backgroundPosition": "67% 31%",
+   "paddingTop": "100px",
+   "paddingLeft": "20px",
+   "paddingRight": "20px",
+   "color": "rgb(255, 255, 255)",
+   "overlay": "rgb(0, 0, 0)/0.6"
+  },
+  "ts": {
+   "color": "rgb(255, 255, 255)",
+   "fontFamily": "Yeseva One",
+   "fontSize": "60.8px",
+   "fontWeight": "400",
+   "lineHeight": "76.608px"
+  },
+  "h": 327
+ },
+ "blocks": [
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 100,
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "p",
+         "html": "<strong>TattooMe Appointment Deposit &amp; Booking Policy</strong><br><strong>Deposits</strong><br>A deposit may be required to reserve your appointment time and to allow the artist to begin preparing your design. All deposits are applied toward the final cost of your tattoo session.<br>For larger or multi-hour pieces, deposits typically range from <strong>$50–$200</strong>, depending on the length and complexity of the appointment. For smaller pieces (one hour or less), deposits are generally <strong>$50</strong>.<br><strong>Rescheduling &amp; Cancellations</strong><br>Clients must provide at least <strong>48 hours’ notice</strong> to reschedule or cancel an appointment.<br>Clients are permitted <strong>one (1) reschedule</strong> without penalty.<br>Additional reschedule requests may result in <strong>forfeiture of the deposit</strong> and require a new deposit to book again.<br>Failure to provide at least 48 hours’ notice may result in <strong>loss of the deposit</strong>.<br><strong>No-shows</strong> will result in automatic forfeiture of the deposit.<br>Deposits are generally <strong>non-refundable</strong>, especially in cases of no-shows, late cancellations, or multiple rescheduling requests. However, refunds or transfers may be granted at the <strong>discretion of the artist or shop</strong>.<br>If your artist needs to reschedule, your deposit will be <strong>honored and transferred</strong> to the new appointment date.<br><strong>Design Policy</strong><br>Designs are prepared in advance and will be presented on the day of your appointment.<br>Your initial design is included with your booking.<br>Minor adjustments can be made at the appointment.<br>Significant changes, redesigns, or entirely new concepts may require additional fees and/or rescheduling.<br>Design fees are <strong>separate</strong> and do not apply toward the final tattoo cost.<br><strong>Minors</strong><br>Individuals under the age of 18 must have a completed <strong>Under 18 Tattoo Consent and Release Waiver</strong> signed by a parent or legal guardian prior to or on the day of the appointment, in accordance with local laws.<br><strong>Agreement</strong><br>By submitting a deposit, you acknowledge that you have read, understood, and agreed to this policy.<br> ",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "unknown": []
+}

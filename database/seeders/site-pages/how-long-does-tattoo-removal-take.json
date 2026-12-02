@@ -1,0 +1,72 @@
+{
+ "path": "/how-long-does-tattoo-removal-take",
+ "title": "How long does tattoo removal take?",
+ "docTitle": "How long does tattoo removal take? – Find Your Inspiration",
+ "hero": {
+  "title": "How long does tattoo removal take?",
+  "s": {
+   "backgroundColor": "rgb(103, 83, 233)",
+   "backgroundImage": "/wp-content/uploads/2025/02/Dark-Art-Photography.jpg",
+   "backgroundSize": "cover",
+   "backgroundPosition": "67% 31%",
+   "paddingTop": "100px",
+   "paddingLeft": "20px",
+   "paddingRight": "20px",
+   "color": "rgb(255, 255, 255)",
+   "overlay": "rgb(0, 0, 0)/0.6"
+  },
+  "ts": {
+   "color": "rgb(255, 255, 255)",
+   "fontFamily": "Yeseva One",
+   "fontSize": "60.8px",
+   "fontWeight": "400",
+   "lineHeight": "76.608px"
+  },
+  "h": 327
+ },
+ "blocks": [
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 100,
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "p",
+         "html": "<strong>Timelines, Sessions, and What Affects the Process</strong><br>Tattoo removal isn’t an instant fix — it’s a gradual process that unfolds over several months. How long it takes depends on your tattoo, your body, and how consistently you attend your sessions.<br>📅 <strong>Typical Timeline<br></strong> Most tattoos require between <strong>5 to 12 sessions</strong>, spaced <strong>6 to 8 weeks apart</strong>. On average, full removal can take anywhere from <strong>6 months to over a year</strong>, sometimes longer for more complex or stubborn tattoos.<br>🎨 <strong>Factors That Affect Removal Time<br></strong> Several things impact how fast your tattoo fades:<br><strong>Ink color</strong> – Black is fastest to remove. Reds, blues, and greens take longer.<br><br><br><strong>Tattoo age</strong> – Older tattoos fade more easily than fresh ones.<br><br><br><strong>Skin type</strong> – Darker skin tones may need slower treatment to prevent pigment changes.<br><br><br><strong>Placement</strong> – Tattoos on areas with poor circulation, like feet or hands, take longer.<br><br><br><strong>Ink depth and density</strong> – Thick, deeply saturated ink takes more sessions to break down.<br><br><br>💪 <strong>Your Body Plays a Role<br></strong> Laser treatments break the ink into particles, but it’s your immune system that clears them away. Staying hydrated, eating healthy, and avoiding smoking can speed up recovery between sessions and help your body flush the ink faster.<br>🎯 <strong>Consistency is Key<br></strong> Spacing out sessions correctly gives your skin time to heal and your body time to process the ink. Skipping or delaying appointments can extend the overall timeline.<br>Tattoo removal takes time, but with patience and proper care, each session brings you closer to clear skin or a clean slate for new ink.",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "unknown": []
+}

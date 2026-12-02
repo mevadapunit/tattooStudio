@@ -1,0 +1,72 @@
+{
+ "path": "/cultural-influences-on-tattoo-art",
+ "title": "Cultural influences on tattoo art",
+ "docTitle": "Cultural influences on tattoo art – Find Your Inspiration",
+ "hero": {
+  "title": "Cultural influences on tattoo art",
+  "s": {
+   "backgroundColor": "rgb(103, 83, 233)",
+   "backgroundImage": "/wp-content/uploads/2025/02/Dark-Art-Photography.jpg",
+   "backgroundSize": "cover",
+   "backgroundPosition": "67% 31%",
+   "paddingTop": "100px",
+   "paddingLeft": "20px",
+   "paddingRight": "20px",
+   "color": "rgb(255, 255, 255)",
+   "overlay": "rgb(0, 0, 0)/0.6"
+  },
+  "ts": {
+   "color": "rgb(255, 255, 255)",
+   "fontFamily": "Yeseva One",
+   "fontSize": "60.8px",
+   "fontWeight": "400",
+   "lineHeight": "76.608px"
+  },
+  "h": 327
+ },
+ "blocks": [
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 100,
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "p",
+         "html": "<strong>A Global Evolution of Ink</strong><br>Tattoos are more than just personal expression, they carry deep cultural roots that span thousands of years. Every region of the world has contributed to the art form, shaping how tattoos are designed, applied, and understood.<br><strong>⛩️ Traditional Japanese Irezumi<br></strong> Known for full-body designs, waves, koi fish, dragons, and mythological figures, Japanese tattooing tells stories of honor, protection, and spiritual balance. The technique, once done by hand using wooden tools, carries strong symbolism and artistic depth.<br><strong>🏝️ Polynesian &amp; Tribal Tattoos<br></strong> Tattoos in Polynesian cultures represent social status, family lineage, and rites of passage. Geometric patterns, spirals, and symbols are rich in meaning — and many of today’s “tribal” styles stem from these ancient traditions.<br><strong>🧭 Western &amp; American Traditional<br></strong> Bold lines, limited color palettes, and iconic designs like roses, anchors, skulls, and pin-up girls emerged from sailor and military culture in the early 1900s. This style paved the way for tattooing’s acceptance in Western society.<br><strong>💀 Mexican &amp; Chicano Influence<br></strong> Inspired by Day of the Dead traditions and street culture, Chicano tattoos focus on black and grey realism, script lettering, saints, lowriders, and family pride. It’s both an art form and a form of storytelling rooted in identity.<br><strong>🧿 Spiritual &amp; Mystical Tattoos<br></strong> In regions like Thailand and India, tattoos are used for spiritual protection and guidance. Sak Yant tattoos are believed to provide strength, luck, and ward off evil when blessed by a monk or master.<br>Tattoo art continues to evolve, blending tradition with innovation. Understanding its cultural origins deepens respect for the craft and connects modern ink with ancient stories.",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "unknown": []
+}

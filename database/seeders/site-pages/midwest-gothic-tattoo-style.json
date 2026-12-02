@@ -1,0 +1,114 @@
+{
+ "path": "/midwest-gothic-tattoo-style",
+ "title": "Midwest Gothic Tattoo Style",
+ "docTitle": "Midwest Gothic Tattoo Style – Find Your Inspiration",
+ "hero": {
+  "title": "Midwest Gothic Tattoo Style",
+  "s": {
+   "backgroundColor": "rgb(103, 83, 233)",
+   "backgroundImage": "/wp-content/uploads/2025/02/Dark-Art-Photography.jpg",
+   "backgroundSize": "cover",
+   "backgroundPosition": "67% 31%",
+   "paddingTop": "100px",
+   "paddingLeft": "20px",
+   "paddingRight": "20px",
+   "color": "rgb(255, 255, 255)",
+   "overlay": "rgb(0, 0, 0)/0.6"
+  },
+  "ts": {
+   "color": "rgb(255, 255, 255)",
+   "fontFamily": "Yeseva One",
+   "fontSize": "60.8px",
+   "fontWeight": "400",
+   "lineHeight": "76.608px"
+  },
+  "h": 327
+ },
+ "blocks": [
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 100,
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "p",
+         "html": "Midwest Gothic tattoos are a visual hymn to the haunting beauty of rural America. Rooted in decay, folklore, isolation, and forgotten landscapes, this style captures a distinctly American sense of eeriness — not loud or bloody, but quiet, slow, and lingering like a storm on the edge of town.<br>This style pulls from the atmosphere of empty fields, weathered barns, rusted signs, overgrown graveyards, family secrets, and abandoned churches. It reflects both the physical landscape and the emotional weight of the Midwest — themes of loneliness, religion, guilt, nostalgia, and survival are etched into every line. These tattoos are not just images. They are moods, myths, and warnings.",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/06/MidwestGothic-1.png",
+         "w": 432,
+         "h": 432,
+         "alt": "",
+         "dw": 432,
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br><br>Visually, Midwest Gothic tattoos often draw from traditional Americana and blackwork techniques but are reinterpreted through a darker lens. Expect stark contrasts, muted tones, and meticulous linework that creates texture and tension. Some pieces lean toward realism, while others feel like old woodcut prints or vintage ghost stories.<br>Common subjects include scarecrows, crosses, dead trees, crumbling homes, snakes, moths, skeletons in prairie dresses, and animals like crows, coyotes, or deer with haunting eyes. These designs often include spiritual or religious symbolism — but not always in praise. Sometimes it’s critique, sometimes it’s reverence, and sometimes it’s both.<br><br>Color is rare in this style. Black and gray dominate, often with washed-out gradients or heavy shadows that evoke a sense of weight and time. If color is used, it is usually minimal — ochre, rust red, faded denim blue — chosen not for brightness, but for mood. Everything is faded, worn, and real.<br>Artists who work in this style often draw inspiration from Gothic literature, rural photography, early Americana, and the quiet dread found in the spaces between. The style is introspective. It feels like folklore passed down in whispers, like secrets buried beneath a family farmhouse.",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/06/MidwestGothic-2.png",
+         "w": 432,
+         "h": 432,
+         "alt": "",
+         "dw": 432,
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br><br>Midwest Gothic tattoos work beautifully as stand-alone pieces or as full compositions that unfold across the body like chapters in a ghost story. They are especially powerful on the forearms, ribs, back, or chest, where the storytelling space allows for layered imagery and emotional depth.<br><br>This style speaks to those who carry memory like weight, who see beauty in the overlooked, and who feel at home in the space between longing and loss. It is not just about what is seen. It is about what is felt, remembered, and left unsaid.<br><br>A Midwest Gothic tattoo is a worn photograph come to life — quiet, weathered, and full of ghosts.",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "unknown": []
+}

@@ -1,0 +1,434 @@
+[
+    {
+        "id": 1,
+        "body_placement_name": "Front Ankle (Right)",
+        "body_placement_value": "front-ankle-right",
+        "placement_id": 1,
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 2,
+        "body_placement_name": "Front Ankle (Left)",
+        "body_placement_value": "front-ankle-left",
+        "placement_id": 1,
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 3,
+        "body_placement_name": "Front Forearm (Right)",
+        "body_placement_value": "front-forearm-right",
+        "placement_id": 11,
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 4,
+        "body_placement_name": "Front Forearm (Left)",
+        "body_placement_value": "front-forearm-left",
+        "placement_id": 11,
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 5,
+        "body_placement_name": "Front Hand (Right)",
+        "body_placement_value": "front-hand-right",
+        "placement_id": 15,
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 6,
+        "body_placement_name": "Front Hand (Left)",
+        "body_placement_value": "front-hand-left",
+        "placement_id": 15,
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 7,
+        "body_placement_name": "Front Upper Arm (Right)",
+        "body_placement_value": "front-upper-arm-right",
+        "placement_id": 4,
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 8,
+        "body_placement_name": "Front Upper Arm (Left)",
+        "body_placement_value": "front-upper-arm-left",
+        "placement_id": 4,
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 9,
+        "body_placement_name": "Front Elbow (Right)",
+        "body_placement_value": "front-elbow-right",
+        "placement_id": 11,
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 10,
+        "body_placement_name": "Front Elbow (Left)",
+        "body_placement_value": "front-elbow-left",
+        "placement_id": 11,
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 11,
+        "body_placement_name": "Front Thigh (Right)",
+        "body_placement_value": "front-thigh-right",
+        "placement_id": 30,
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 12,
+        "body_placement_name": "Front Thigh (Left)",
+        "body_placement_value": "front-thigh-left",
+        "placement_id": 30,
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 13,
+        "body_placement_name": "Front Knee (Right)",
+        "body_placement_value": "front-knee-right",
+        "placement_id": 18,
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 14,
+        "body_placement_name": "Front Knee (Left)",
+        "body_placement_value": "front-knee-left",
+        "placement_id": 18,
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 15,
+        "body_placement_name": "Front Shin (Right)",
+        "body_placement_value": "front-shin-right",
+        "placement_id": 19,
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 16,
+        "body_placement_name": "Front Shin (Left)",
+        "body_placement_value": "front-shin-left",
+        "placement_id": 19,
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 17,
+        "body_placement_name": "Front Foot (Right)",
+        "body_placement_value": "front-foot-right",
+        "placement_id": 10,
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 18,
+        "body_placement_name": "Front Foot (Left)",
+        "body_placement_value": "front-foot-left",
+        "placement_id": 10,
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 19,
+        "body_placement_name": "Front Head",
+        "body_placement_value": "front-head",
+        "placement_id": 9,
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 20,
+        "body_placement_name": "Front Neck",
+        "body_placement_value": "front-neck",
+        "placement_id": 23,
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 21,
+        "body_placement_name": "Groin",
+        "body_placement_value": "front-groin",
+        "placement_id": 26,
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 22,
+        "body_placement_name": "Abdomen",
+        "body_placement_value": "front-abdomen",
+        "placement_id": 29,
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 23,
+        "body_placement_name": "Left Chest",
+        "body_placement_value": "front-chest-left",
+        "placement_id": 7,
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 24,
+        "body_placement_name": "Right Chest",
+        "body_placement_value": "front-chest-right",
+        "placement_id": 7,
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 25,
+        "body_placement_name": "Front Hip (Left)",
+        "body_placement_value": "front-hip-left",
+        "placement_id": 17,
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 26,
+        "body_placement_name": "Front Hip (Right)",
+        "body_placement_value": "front-hip-right",
+        "placement_id": 17,
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 27,
+        "body_placement_name": "Upper Back",
+        "body_placement_value": "back-upper-back",
+        "placement_id": 3,
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 28,
+        "body_placement_name": "Lower Back",
+        "body_placement_value": "back-lower-back",
+        "placement_id": 3,
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 29,
+        "body_placement_name": "Left Buttock",
+        "body_placement_value": "back-buttock-left",
+        "placement_id": 5,
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 30,
+        "body_placement_name": "Right Buttock",
+        "body_placement_value": "back-buttock-right",
+        "placement_id": 5,
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 31,
+        "body_placement_name": "Left Shoulder Blade",
+        "body_placement_value": "back-shoulderblade-left",
+        "placement_id": 3,
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 32,
+        "body_placement_name": "Right Shoulder Blade",
+        "body_placement_value": "back-shoulderblade-right",
+        "placement_id": 3,
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 33,
+        "body_placement_name": "Left Loin",
+        "body_placement_value": "back-loin-left",
+        "placement_id": 3,
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 34,
+        "body_placement_name": "Right Loin",
+        "body_placement_value": "back-loin-right",
+        "placement_id": 3,
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 35,
+        "body_placement_name": "Left Calf",
+        "body_placement_value": "back-calf-left",
+        "placement_id": 6,
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 36,
+        "body_placement_name": "Right Calf",
+        "body_placement_value": "back-calf-right",
+        "placement_id": 6,
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 37,
+        "body_placement_name": "Back Foot (Left)",
+        "body_placement_value": "back-foot-left",
+        "placement_id": 10,
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 38,
+        "body_placement_name": "Back Foot (Right)",
+        "body_placement_value": "back-foot-right",
+        "placement_id": 10,
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 39,
+        "body_placement_name": "Back Knee (Left)",
+        "body_placement_value": "back-knee-left",
+        "placement_id": 18,
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 40,
+        "body_placement_name": "Back Knee (Right)",
+        "body_placement_value": "back-knee-right",
+        "placement_id": 18,
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 41,
+        "body_placement_name": "Back Thigh (Left)",
+        "body_placement_value": "back-thigh-left",
+        "placement_id": 30,
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 42,
+        "body_placement_name": "Back Thigh (Right)",
+        "body_placement_value": "back-thigh-right",
+        "placement_id": 30,
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 43,
+        "body_placement_name": "Back Shin (Left)",
+        "body_placement_value": "back-shin-left",
+        "placement_id": 19,
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 44,
+        "body_placement_name": "Back Shin (Right)",
+        "body_placement_value": "back-shin-right",
+        "placement_id": 19,
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 45,
+        "body_placement_name": "Back Forearm (Left)",
+        "body_placement_value": "back-forearm-left",
+        "placement_id": 11,
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 46,
+        "body_placement_name": "Back Forearm (Right)",
+        "body_placement_value": "back-forearm-right",
+        "placement_id": 11,
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 47,
+        "body_placement_name": "Back Hand (Left)",
+        "body_placement_value": "back-hand-left",
+        "placement_id": 15,
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 48,
+        "body_placement_name": "Back Hand (Right)",
+        "body_placement_value": "back-hand-right",
+        "placement_id": 15,
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 49,
+        "body_placement_name": "Back Upper Arm (Left)",
+        "body_placement_value": "back-upper-arm-left",
+        "placement_id": 4,
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 50,
+        "body_placement_name": "Back Upper Arm (Right)",
+        "body_placement_value": "back-upper-arm-right",
+        "placement_id": 4,
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 51,
+        "body_placement_name": "Back Elbow (Left)",
+        "body_placement_value": "back-elbow-left",
+        "placement_id": 11,
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 52,
+        "body_placement_name": "Back Elbow (Right)",
+        "body_placement_value": "back-elbow-right",
+        "placement_id": 11,
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 53,
+        "body_placement_name": "Back Head",
+        "body_placement_value": "back-head",
+        "placement_id": 9,
+        "created_at": null,
+        "updated_at": null
+    },
+    {
+        "id": 54,
+        "body_placement_name": "Back Neck",
+        "body_placement_value": "back-neck",
+        "placement_id": 23,
+        "created_at": null,
+        "updated_at": null
+    }
+]

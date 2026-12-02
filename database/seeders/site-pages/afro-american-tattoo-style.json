@@ -1,0 +1,147 @@
+{
+ "path": "/afro-american-tattoo-style",
+ "title": "Afro-American Tattoo Style",
+ "docTitle": "Afro-American Tattoo Style – Find Your Inspiration",
+ "hero": {
+  "title": "Afro-American Tattoo Style",
+  "s": {
+   "backgroundColor": "rgb(103, 83, 233)",
+   "backgroundImage": "/wp-content/uploads/2025/02/Dark-Art-Photography.jpg",
+   "backgroundSize": "cover",
+   "backgroundPosition": "67% 31%",
+   "paddingTop": "100px",
+   "paddingLeft": "20px",
+   "paddingRight": "20px",
+   "color": "rgb(255, 255, 255)",
+   "overlay": "rgb(0, 0, 0)/0.6"
+  },
+  "ts": {
+   "color": "rgb(255, 255, 255)",
+   "fontFamily": "Yeseva One",
+   "fontSize": "60.8px",
+   "fontWeight": "400",
+   "lineHeight": "76.608px"
+  },
+  "h": 327
+ },
+ "blocks": [
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 100,
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "p",
+         "html": "Afro-American tattoo style is a deeply expressive and culturally rooted form of body art that blends ancestral symbolism, personal identity, and contemporary Black artistry. This style is not defined by a single aesthetic, but rather by the stories it tells and the power it carries. It draws from generations of resilience, pride, and creativity, making it one of the most meaningful forms of modern tattoo expression.",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/05/AfroAmerican-3.png",
+         "w": 432,
+         "h": 432,
+         "alt": "",
+         "dw": 432,
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br>These tattoos often pay tribute to African heritage, civil rights leaders, Black icons, tribal patterns, spiritual motifs, and personal milestones. They can reflect the struggles and triumphs of the Black experience while also celebrating Black beauty, culture, family, and strength. Whether bold or subtle, these designs carry weight far beyond their visual impact.<br><br>In recent years, the Afro-American tattoo style has become a movement of its own. Artists working within this realm often blend elements of realism, portraiture, fine line, script, and abstract design to create custom pieces that are unique to the individual. These tattoos may feature powerful imagery such as clenched fists, ancestral masks, natural hair, spiritual symbols, sacred geometry, or portraits of influential figures from the past and present.<br>The use of contrast, texture, and shadow is often emphasized to highlight melanin-rich skin tones in a way that makes the artwork stand out while also feeling harmonized with the body. Great care is taken to ensure the tattoo complements the skin rather than competing with it. Black tattoo artists and clients alike have pioneered innovative shading and color techniques that elevate the visibility and longevity of tattoo work on darker complexions.",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/05/AfroAmerican-1.png",
+         "w": 432,
+         "h": 432,
+         "alt": "",
+         "dw": 432,
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br><br>Cultural significance is a cornerstone of this style. Many clients use tattoos as a way to reconnect with ancestral roots or to honor the sacrifices of those who came before them. Others choose designs that express pride in their identity or spiritual beliefs, turning their body into a living testimony of heritage and truth.<br>There is also a strong current of empowerment in Afro-American tattoos. They serve as declarations of individuality, resistance, healing, and transformation. These tattoos can function as armor, art, or an archive of one’s personal evolution. Every design is deeply intentional, whether it is a quote passed down through generations or a symbolic image that captures a lifetime of meaning.<br><br>The Afro-American tattoo style continues to evolve, shaped by a new generation of Black tattoo artists who are bringing their unique voices and techniques to the forefront of the industry. These artists are not only preserving tradition, they are expanding it — pushing boundaries, breaking stereotypes, and redefining what Black tattooing looks like.<br><br>This style is more than just ink. It is history, spirit, pride, and presence — all worn openly and unapologetically on the skin.",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 100,
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": []
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "unknown": []
+}

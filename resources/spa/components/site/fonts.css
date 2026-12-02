@@ -1,0 +1,58 @@
+/* Font variables of the imported tattoome.net pages (tattoome-next components/wp/fonts.ts). */
+@font-face { font-family: 'TM Chomsky'; src: url('/spa/site/fonts/Chomsky.otf') format('opentype'); font-display: swap; }
+@font-face { font-family: 'TM Killigrew'; src: url('/spa/site/fonts/Killigrew.ttf') format('truetype'); font-display: swap; }
+@font-face { font-family: 'TM Berkahi'; src: url('/spa/site/fonts/BerkahiBlackletter.otf') format('opentype'); font-weight: 700; font-display: swap; unicode-range: U+0000-2012, U+2015-FFFF; }
+@font-face { font-family: 'TM Killigrew Stacatto'; src: url('/spa/site/fonts/KilligrewStacatto.ttf') format('truetype'); font-display: swap; }
+@font-face { font-family: 'TM Ahganirya'; src: url('/spa/site/fonts/Ahganirya.ttf') format('truetype'); font-display: swap; }
+@font-face { font-family: 'TM Biqaby Goku'; src: url('/spa/site/fonts/BiqabyGoku.otf') format('opentype'); font-display: swap; }
+@font-face { font-family: 'TM Riday Parcia'; src: url('/spa/site/fonts/RidayParcia.otf') format('opentype'); font-display: swap; }
+@font-face { font-family: 'TM Scribe Tales'; src: url('/spa/site/fonts/ScribeTales.otf') format('opentype'); font-display: swap; }
+@font-face { font-family: 'TM Obituary'; src: url('/spa/site/fonts/Obituary.ttf') format('truetype'); font-display: swap; }
+@font-face { font-family: 'TM Bayone'; src: url('/spa/site/fonts/Bayone.otf') format('opentype'); font-display: swap; }
+@font-face { font-family: 'TM Alter Bridge'; src: url('/spa/site/fonts/AlterBridge.ttf') format('truetype'); font-display: swap; }
+
+.tm-fonts {
+  --wp-yeseva: 'Yeseva One';
+  --wp-josefin: 'Josefin Sans';
+  --wp-mulish: 'Mulish';
+  --wp-opensans: 'Open Sans';
+  --wp-roboto: 'Roboto';
+  --wp-syne: 'Syne';
+  --wp-syncopate: 'Syncopate';
+  --wp-poppins: 'Poppins';
+  --wp-carter: 'Carter One';
+  --wp-abril: 'Abril Fatface';
+  --wp-orelega: 'Orelega One';
+  --wp-urbanist: 'Urbanist';
+  --wp-playfair: 'Playfair Display';
+  --wp-pirata: 'Pirata One';
+  --wp-unifraktur: 'UnifrakturMaguntia';
+  --wp-manrope: 'Manrope';
+  --wp-fraunces: 'Fraunces';
+  --wp-unifcook: 'UnifrakturCook';
+  --wp-italiana: 'Italiana';
+  --wp-cormorant: 'Cormorant Garamond';
+  --wp-delafield: 'Mrs Saint Delafield';
+  --wp-grenze: 'Grenze Gotisch';
+  --wp-greatvibes: 'Great Vibes';
+  --wp-cinzel: 'Cinzel';
+  --wp-dmserif: 'DM Serif Display';
+  --wp-roboto-slab: 'Roboto Slab';
+  --cf-slab: 'Roboto Slab';
+  --wp-chomsky: 'TM Chomsky';
+  --wp-killigrew: 'TM Killigrew';
+  --wp-berkahi: 'TM Berkahi';
+  --wp-killigs: 'TM Killigrew Stacatto';
+  --wp-ahganirya: 'TM Ahganirya';
+  --wp-biqaby: 'TM Biqaby Goku';
+  --wp-riday: 'TM Riday Parcia';
+  --wp-scribe: 'TM Scribe Tales';
+  --wp-obituary: 'TM Obituary';
+  --wp-bayone: 'TM Bayone';
+  --wp-alterbridge: 'TM Alter Bridge';
+}
+
+/* The legacy hero photo (styles/site.css points at /wp-content/…; the uploads live under /spa/site). */
+.tm-fresh [data-tm-legacy-hero]:not([style*="background-image"]) {
+  background-image: linear-gradient(180deg, rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.35) 60%, var(--tm-bg)), url("/spa/site/wp-content/uploads/2025/02/Dark-Art-Photography.jpg") !important;
+}

@@ -1,0 +1,1253 @@
+/* Public website styles, ported 1:1 from tattoome-next apps/web/src/app/globals.css (pages from tattoome.net, Site pages CMS, themes). */
+/* Pages imported from tattoome.net (components/wp): inline text, lists and inline SVG icons. */
+.wp-inline strong { font-weight: 700; }
+.wp-inline a { color: inherit; text-decoration: none; text-underline-offset: 2px; }
+.wp-inline a:hover { opacity: 0.8; }
+.wp-list ul { list-style: disc; padding-left: 1.5em; }
+.wp-list ol { list-style: decimal; padding-left: 1.5em; }
+.wp-list li { margin: 0.2em 0; }
+.wp-list li > ul, .wp-list li > ol { margin: 0.25em 0; }
+/* Rich text written in Admin › Site pages (TinyMCE): paragraphs, headings, quotes, images. */
+.wp-rich > * + *, .wp-hero-intro > * + * { margin-top: 0.9em; }
+.wp-rich h1 { font-size: 2.25em; line-height: 1.2; }
+.wp-rich h2 { font-size: 1.85em; line-height: 1.25; }
+.wp-rich h3 { font-size: 1.5em; line-height: 1.3; }
+.wp-rich h4 { font-size: 1.25em; line-height: 1.35; }
+.wp-rich h5, .wp-rich h6 { font-size: 1.1em; }
+.wp-rich a { text-decoration: underline; }
+.wp-rich blockquote { border-left: 3px solid #ccc; padding-left: 1em; font-style: italic; }
+.wp-rich img { display: inline-block; max-width: 100%; height: auto; }
+.wp-rich table { width: 100%; border-collapse: collapse; }
+.wp-rich td, .wp-rich th { border: 1px solid #e5e5e5; padding: 0.4em 0.6em; }
+
+.wp-ico svg { width: 100%; height: 100%; fill: currentColor; }
+
+/* /convention-form in the look of the old artists.tattoome.net page: dark fields in Roboto Slab.
+   The shared form components follow these tokens; the rest are size/shape overrides. */
+.cf-legacy {
+  --background: #181818;
+  --foreground: #fff;
+  --card: transparent;
+  --card-foreground: #fff;
+  --input: #3a3a3a;
+  --border: #3a3a3a;
+  --muted: #343a40;
+  --muted-foreground: rgba(255, 255, 255, 0.43);
+  --primary: #fff;
+  --primary-foreground: #020202;
+  --ring: rgba(255, 255, 255, 0.35);
+  --danger: #e43b32;
+  --radius: 10px;
+}
+.cf-legacy h3[id^="cf-"] { display: none; }
+.cf-legacy form label { font-size: 16px; font-weight: 400; line-height: 24px; color: rgba(255, 255, 255, 0.43); }
+.cf-legacy form :is(input:not([type="checkbox"]), textarea, button[aria-haspopup], [class*="sm:h-9"]) { font-size: 14px; }
+.cf-legacy form :is(input:not([type="checkbox"]):not([type="file"]), button[aria-haspopup])[class*="h-10"] { height: 53px !important; padding-inline: 20px; }
+.cf-legacy form textarea { padding: 15px 20px; }
+.cf-legacy form span.pointer-events-none.absolute { display: none; }
+.cf-legacy form input.pl-9 { padding-left: 20px !important; }
+.cf-legacy form span.border-r { background: #343a40; color: #fff; font-size: 16px; padding-inline: 12px; border-color: #495057; }
+.cf-legacy form button[type="submit"] { height: 50px; padding-inline: 24px; border-radius: 10px; font-weight: 600; font-size: 16px; text-transform: uppercase; }
+.cf-legacy form input[type="checkbox"] { accent-color: #fff; }
+/* Upload boxes: label like the other fields (white on the convention form), dark dashed drop zone. */
+.cf-legacy form div.space-y-1\.5 > p:first-child { font-size: 16px; font-weight: 400; line-height: 24px; color: rgba(255, 255, 255, 0.43); }
+.cf-legacy #event-banner > p:first-child { color: #fff; }
+.cf-legacy form [class*="border-dashed"] { min-height: 118px; border-radius: 4px; border-color: #4a4a4a; background: #1c1c1c; }
+.cf-legacy #event-banner [class*="border-dashed"] { min-height: 150px; border-radius: 0; border-color: #6c6c6c; background: #232323; }
+.cf-legacy .cf-keep-case form button[type="submit"] { text-transform: none; }
+
+/* FAQ answers (tattoome.net "cat" accordions): emphasised words show as bold italic and italic
+   paragraphs a shade heavier, as on the original site. */
+.wp-faq-answer em,
+.wp-faq-answer i { font-weight: 600; }
+.wp-faq-answer [style*="italic"] { font-weight: 400; }
+.wp-faq-answer [style*="italic"] strong { font-weight: 700; }
+
+/* ── Theme & animations (Admin › Header & footer › Theme & animations; components/wp/theme-frame.tsx) ── */
+/* Theme fonts (theme-frame.tsx sets the variables; "Original" sets none, so none of this applies).
+   Page titles: the title font. Section headings that used a display font (or none): the heading font.
+   A heading given another font in the page editor keeps it. Captions and paragraphs stay readable. */
+.tm-themed [data-tm-hero-title],
+.tm-themed #main h1:not([style*="font-family"]),
+.tm-themed #main h1[style*="--wp-yeseva"],
+.tm-themed #main h1[style*="--wp-abril"],
+.tm-themed #main h1[style*="--wp-playfair"] {
+  font-family: var(--tm-title), serif !important;
+  font-weight: var(--tm-title-w, 700) !important;
+  letter-spacing: 0.005em !important;
+  line-height: 1.1;
+}
+.tm-themed #main :is(h2, h3, h4):not([style*="font-family"]),
+.tm-themed #main :is(h2, h3, h4)[style*="--wp-yeseva"],
+.tm-themed #main :is(h2, h3, h4)[style*="--wp-abril"],
+.tm-themed #main :is(h2, h3, h4)[style*="--wp-playfair"],
+.tm-themed #main :is(h2, h3, h4)[style*="--wp-orelega"],
+.tm-themed #main :is(h2, h3, h4)[style*="--wp-carter"] {
+  font-family: var(--tm-head), serif !important;
+  font-weight: var(--tm-head-w, 600) !important;
+  letter-spacing: 0.01em !important;
+  line-height: 1.15;
+  font-synthesis: none;
+}
+/* Signature-script accents: italic words inside titles and headings ("Find your *artist*"). */
+.tm-themed :is([data-tm-hero-title], #main h1, #main h2, #main h3, #main p[style*="--wp-yeseva"], #main p[style*="--wp-abril"]) :is(em, i) {
+  font-family: var(--tm-accent), cursive !important;
+  font-style: var(--tm-accent-style, normal);
+  font-weight: 400 !important;
+  font-size: var(--tm-accent-size, 1.3em);
+  color: var(--tm-acc, inherit);
+  line-height: 0.8;
+  letter-spacing: 0;
+  padding: 0 0.08em;
+}
+/* Menus, top bar and footer in the menu font: a touch of tracking reads as "studio". */
+.tm-themed nav[aria-label="Main"] a,
+.tm-themed footer nav a { letter-spacing: 0.08em; }
+
+/* Slides with scroll: pictures leave room for the slide's text on one screen. */
+[data-fx="slides"] [aria-roledescription="slide"] img { width: 100%; max-height: 44vh; object-fit: cover; }
+
+@media (prefers-reduced-motion: no-preference) {
+  /* Scroll reveal: blocks below the fold start hidden and slide in when they reach the screen. */
+  .tm-anim .tm-rv {
+    opacity: 0;
+    transform: translate3d(0, 34px, 0);
+    transition: opacity 0.9s cubic-bezier(0.2, 0.65, 0.3, 1), transform 0.9s cubic-bezier(0.2, 0.65, 0.3, 1);
+    transition-delay: var(--rv-d, 0ms);
+  }
+  .tm-anim [data-anim="zoom"] .tm-rv,
+  .tm-anim[data-anim="zoom"] .tm-rv { transform: scale(0.94); }
+  .tm-anim [data-anim="slide"] .tm-rv,
+  .tm-anim[data-anim="slide"] .tm-rv { transform: translate3d(-48px, 0, 0); }
+  .tm-anim [data-anim="slide"] [data-col]:nth-child(even).tm-rv,
+  .tm-anim[data-anim="slide"] [data-col]:nth-child(even).tm-rv { transform: translate3d(48px, 0, 0); }
+  .tm-anim .tm-rv.tm-in { opacity: 1; transform: none; }
+
+  /* Banner title and text arrive with the page. */
+  .tm-anim [data-tm-hero-title] { animation: tm-hero-in 1s cubic-bezier(0.2, 0.65, 0.3, 1) both; }
+  .tm-anim [data-tm-hero-intro] { animation: tm-hero-in 1s 0.18s cubic-bezier(0.2, 0.65, 0.3, 1) both; }
+  @keyframes tm-hero-in {
+    from { opacity: 0; transform: translate3d(0, 22px, 0); letter-spacing: 0.06em; }
+    to { opacity: 1; transform: none; }
+  }
+
+  /* Pictures in links zoom slightly on hover. */
+  .tm-anim #main a:has(> img),
+  .tm-anim #main a:has(> span > img) { overflow: hidden; }
+  .tm-anim #main a img { transition: transform 0.6s cubic-bezier(0.2, 0.65, 0.3, 1); }
+  .tm-anim #main a:hover img { transform: scale(1.04); }
+}
+
+/* Parallax: banner and section photos stay still while the page moves (computers only;
+   phones handle fixed backgrounds badly). */
+@media (min-width: 1024px) and (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .tm-parallax [data-tm-hero],
+  .tm-parallax #main section.bg-cover[style*="background-image"] { background-attachment: fixed; }
+}
+
+/* Matte finish (Admin › Header & footer › Theme & animations › Finish). A fixed layer of fine grey
+   grain over the whole page: pure white turns soft chalk, deep black turns matte charcoal, and
+   photos lose their gloss. It never catches clicks. "Paper" adds a warm, fibrous paper tone. */
+.tm-matte { position: relative; isolation: isolate; }
+/* The grain is part of the page background (no layer over the page: free while scrolling). */
+.tm-matte { background-image: var(--tm-grain-img) !important; background-size: 200px 200px !important; }
+.tm-matte .tm-footer { background-image: var(--tm-grain-img); background-size: 200px 200px; }
+.tm-paper::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 2147482999;
+  pointer-events: none;
+  mix-blend-mode: multiply;
+  /* Warm paper tone with soft mottling (no stripes): the grain layer above adds the tooth. */
+  background-color: rgba(238, 226, 204, 0.45);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='512' height='512'%3E%3Cfilter id='f'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.008' numOctaves='3' seed='4' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3CfeComponentTransfer%3E%3CfeFuncA type='table' tableValues='0 .18'/%3E%3C/feComponentTransfer%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23f)'/%3E%3C/svg%3E");
+  background-size: 512px 512px;
+}
+/* Photos: a touch less saturation and contrast, like a matte print. */
+
+/* No glossy highlights: shadows become soft and low, like objects on matte card. */
+.tm-matte #main :is([class*="shadow-lg"], [class*="shadow-xl"], [class*="shadow-2xl"]) { box-shadow: 0 10px 30px -18px rgba(0, 0, 0, 0.35) !important; }
+
+/* ══ Noir / bone designs (Admin › Header & footer › Theme & animations › Design) ══════════════════
+   theme-frame.tsx sets the colours (--tm-bg, --tm-surface, --tm-fg, --tm-muted, --tm-line, --tm-acc)
+   and the class "tm-fresh". The imported pages keep their content and layout; this restyles them:
+   one page colour, content in raised cards, readable type, accent buttons and lines. Colours an
+   admin typed into a block are replaced so every page matches. */
+
+/* App pages (directory, locator, contact…) use the design's colours through the UI tokens. */
+.tm-fresh {
+  --background: var(--tm-bg);
+  --foreground: var(--tm-fg);
+  --card: var(--tm-surface);
+  --card-foreground: var(--tm-fg);
+  --popover: var(--tm-surface);
+  --popover-foreground: var(--tm-fg);
+  --muted: var(--tm-surface-2);
+  --muted-foreground: var(--tm-muted);
+  --secondary: var(--tm-surface-2);
+  --secondary-foreground: var(--tm-fg);
+  --accent: var(--tm-surface-2);
+  --accent-foreground: var(--tm-fg);
+  --border: var(--tm-line);
+  --input: var(--tm-line);
+  --primary: var(--tm-acc);
+  --primary-foreground: var(--tm-acc-fg);
+  --ring: var(--tm-acc);
+  background-color: var(--tm-bg) !important;
+  color: var(--tm-muted);
+}
+.tm-noir { color-scheme: dark; }
+.tm-fresh ::selection { background: var(--tm-acc); color: var(--tm-acc-fg); }
+
+/* Buttons used by the design (hero, footer band). */
+.tm-btn {
+  display: inline-flex; align-items: center; gap: 0.6rem;
+  padding: 0.95rem 1.9rem; border-radius: 999px;
+  background: var(--tm-acc); color: var(--tm-acc-fg);
+  font-family: var(--tm-body, var(--wp-mulish)), sans-serif;
+  font-size: 13px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase;
+  border: 1px solid var(--tm-acc);
+  transition: transform 0.3s ease, background-color 0.3s ease, color 0.3s ease, box-shadow 0.3s ease;
+}
+.tm-btn:hover { transform: translateY(-2px); box-shadow: 0 14px 34px -14px var(--tm-acc); }
+.tm-btn-ghost { background: rgba(255, 255, 255, 0.06); color: #fff; border-color: rgba(255, 255, 255, 0.45); backdrop-filter: blur(6px); }
+.tm-btn-ghost:hover { background: #fff; color: #111; box-shadow: none; }
+.tm-btn-line { background: transparent; color: var(--tm-fg); border-color: var(--tm-line); }
+.tm-btn-line:hover { border-color: var(--tm-fg); box-shadow: none; }
+
+/* ── Banner ── */
+.tm-fresh [data-tm-hero] { background-color: #000 !important; display: flex; flex-direction: column; min-height: clamp(360px, 56svh, 620px); }
+.tm-fresh [data-tm-hero][data-compact] { min-height: 0; }
+.tm-fresh [data-tm-hero][data-home] { min-height: calc(100svh - 40px); }
+.tm-fresh [data-tm-hero] > .relative { flex: 1; display: flex; flex-direction: column; }
+.tm-fresh .tm-hero-body { flex: 1; display: flex; flex-direction: column; justify-content: center; width: 100%; padding-top: 48px !important; padding-bottom: 96px !important; }
+.tm-fresh .tm-hero-ov {
+  opacity: 1 !important;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.62) 0%, rgba(0, 0, 0, 0.38) 38%, rgba(0, 0, 0, 0.55) 72%, var(--tm-g1, var(--tm-bg)) 100%) !important;
+}
+.tm-fresh [data-tm-hero][data-compact] .tm-hero-ov { background: rgba(0, 0, 0, 0.72) !important; }
+.tm-fresh [data-tm-hero-title] {
+  font-size: clamp(42px, 6.2vw, 92px) !important;
+  line-height: 1.02 !important;
+  color: #fff !important;
+  text-shadow: 0 6px 40px rgba(0, 0, 0, 0.5);
+}
+.tm-fresh [data-home] [data-tm-hero-title] { font-size: clamp(54px, 9.6vw, 148px) !important; }
+.tm-fresh [data-tm-hero-intro] { font-family: var(--tm-body, var(--wp-mulish)), sans-serif; font-size: 17px; color: rgba(255, 255, 255, 0.82); }
+.tm-fresh [data-tm-hero-title]::after {
+  content: ""; display: block; width: 72px; height: 2px; margin: 26px auto 0; background: var(--tm-acc);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .tm-fresh.tm-anim .tm-eyebrow { animation: tm-hero-in 1s 0.05s cubic-bezier(0.2, 0.65, 0.3, 1) both; }
+  .tm-fresh.tm-anim .tm-hero-ctas { animation: tm-hero-in 1s 0.32s cubic-bezier(0.2, 0.65, 0.3, 1) both; }
+}
+
+/* ── Menu bar ── */
+.tm-fresh nav[aria-label="Main"] > div:not(.tm-glass) { background-image: linear-gradient(180deg, rgba(0, 0, 0, 0.45), transparent); }
+.tm-glass {
+  background-color: color-mix(in srgb, var(--tm-bg) 90%, transparent) !important;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--tm-line);
+  animation: tm-glass-in 0.35s ease both;
+}
+@keyframes tm-glass-in { from { transform: translateY(-100%); } to { transform: none; } }
+.tm-bone .tm-glass { --nav-c: var(--tm-fg); --nav-h: var(--tm-acc); }
+.tm-bone .tm-glass img { filter: invert(1); }
+.tm-bone .tm-glass button[aria-label="Open menu"] { color: var(--tm-fg); }
+.tm-fresh .tm-dd { border: 1px solid var(--tm-line); border-radius: 14px; overflow: hidden; box-shadow: 0 24px 60px -24px rgba(0, 0, 0, 0.6) !important; padding: 6px; }
+.tm-fresh .tm-dd a { border: 0 !important; border-radius: 9px; font-size: 13px !important; letter-spacing: 0.08em; text-transform: uppercase; }
+.tm-fresh .tm-drawer { background: var(--tm-bg) !important; color: var(--tm-fg) !important; border-left: 1px solid var(--tm-line); }
+.tm-bone .tm-drawer img { filter: invert(1); }
+.tm-fresh .tm-drawer :is(a, summary) { color: var(--tm-fg) !important; }
+.tm-fresh nav[aria-label="Main"] a[href]:not([class*="rounded-full"]) { letter-spacing: 0.14em !important; }
+
+/* ── Page content (imported pages and pages built in Site pages) ── */
+.tm-fresh.wp-site #main { font-family: var(--tm-body, var(--wp-mulish)), sans-serif; padding-bottom: 40px; }
+/* Colours typed into blocks give way to the design. Background photos stay. */
+.tm-fresh.wp-site #main [style*="color"],
+.tm-fresh.wp-site #main [class*="text-[#"] { color: inherit !important; }
+.tm-fresh.wp-site #main section { background-color: transparent !important; }
+.tm-fresh.wp-site #main section[style*="background-image"] { background-color: #000 !important; }
+.tm-fresh.wp-site #main section[style*="background-image"] :is(h1, h2, h3, h4, h5, h6, p, li) { color: #fff !important; }
+.tm-fresh.wp-site #main :is(h1, h2, h3, h4, h5, h6) { color: var(--tm-fg) !important; }
+.tm-fresh.wp-site #main :is(strong, b) { color: var(--tm-fg); }
+.tm-fresh.wp-site #main :is(p, li, .wp-inline) a:not([class*="rounded"]) { color: var(--tm-acc) !important; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+.tm-fresh.wp-site #main :is(p, li) { line-height: 1.75; }
+
+/* Sections breathe; section titles get an accent rule. */
+.tm-fresh.wp-site #main > section { padding-top: clamp(28px, 4vw, 56px); padding-bottom: clamp(28px, 4vw, 56px); }
+.tm-fresh.wp-site #main h2:not([class*="text-"]) { font-size: clamp(34px, 4.2vw, 58px) !important; line-height: 1.08 !important; letter-spacing: -0.005em !important; }
+.tm-fresh.wp-site #main h2:not([class*="text-"])::after { content: ""; display: block; width: 56px; height: 2px; margin: 18px 0 6px; background: var(--tm-acc); }
+.tm-fresh.wp-site #main [style*="text-align:center"] h2::after,
+.tm-fresh.wp-site #main [style*="text-align: center"] h2::after,
+.tm-fresh.wp-site #main h2[style*="text-align:center"]::after { margin-inline: auto; }
+.tm-fresh.wp-site #main [data-col] > div > h4:only-child,
+.tm-fresh.wp-site #main [data-row]:only-child > [data-col]:only-child h4 { font-size: clamp(22px, 2.3vw, 32px) !important; }
+
+/* Boxes with a background or border (cards): raised surface, soft line, round corners, lift on hover. */
+.tm-fresh.wp-site #main [data-col] > div:is([style*="background-color"], [style*="border"]):not([style*="background-image"]) {
+  background-color: var(--tm-surface) !important;
+  border: 1px solid var(--tm-line) !important;
+  border-radius: 20px !important;
+  overflow: hidden;
+  transition: transform 0.45s cubic-bezier(0.2, 0.65, 0.3, 1), border-color 0.45s ease, box-shadow 0.45s ease;
+}
+.tm-fresh.wp-site #main [data-col] > div:is([style*="background-color"], [style*="border"]):has(a):hover {
+  transform: translateY(-6px);
+  border-color: color-mix(in srgb, var(--tm-acc) 60%, transparent) !important;
+  box-shadow: 0 30px 60px -30px rgba(0, 0, 0, 0.55);
+}
+.tm-fresh.wp-site #main [data-col] > div:is([style*="background-color"], [style*="border"]) figure img { border-radius: 0 !important; width: 100% !important; }
+.tm-fresh.wp-site #main [data-col] > div:is([style*="background-color"], [style*="border"]) h4 { font-size: clamp(19px, 1.6vw, 23px) !important; line-height: 1.3 !important; }
+
+/* Pictures, video and embeds: rounded, with a hairline. */
+.tm-fresh.wp-site #main figure img,
+.tm-fresh.wp-site #main video,
+.tm-fresh.wp-site #main iframe { border-radius: 18px; }
+.tm-fresh.wp-site #main video { border: 1px solid var(--tm-line); box-shadow: 0 40px 80px -40px rgba(0, 0, 0, 0.7); }
+.tm-noir.wp-site #main figure img[src*=".jpg"]:not([src*="uploads%2F2026"]) { box-shadow: 0 0 0 1px var(--tm-line); }
+
+/* Buttons from the page editor. */
+.tm-fresh.wp-site #main a.inline-flex:not(.tm-btn):has(> span.wp-inline) {
+  border-radius: 999px !important; padding: 0.85rem 1.8rem !important;
+  background: var(--tm-acc) !important; color: var(--tm-acc-fg) !important; border: 0 !important;
+  font-size: 13px !important; font-weight: 600 !important; letter-spacing: 0.14em !important; text-transform: uppercase;
+}
+
+/* Slideshows (styles, subjects). */
+.tm-fresh.wp-site #main [data-slide] img { border-radius: 16px !important; transition: transform 0.6s cubic-bezier(0.2, 0.65, 0.3, 1), filter 0.6s ease; }
+.tm-fresh.wp-site #main [data-slide] a:hover img { transform: scale(1.03); }
+.tm-fresh.wp-site #main [data-slide] span {
+  margin-top: 14px; color: var(--tm-fg) !important;
+  font-family: var(--tm-ui, var(--wp-mulish)), serif !important; font-size: 13px !important; font-weight: 600;
+  letter-spacing: 0.22em; text-transform: uppercase;
+}
+.tm-fresh.wp-site #main .group\/car > button { color: var(--tm-muted) !important; }
+.tm-fresh.wp-site #main .group\/car > button:hover { color: var(--tm-acc) !important; }
+.tm-fresh.wp-site #main .group\/car > button[aria-label*="slideshow"] { background: var(--tm-surface) !important; border: 1px solid var(--tm-line); }
+
+/* Blog lists, tables, lines, accordions. */
+.tm-fresh.wp-site #main article { background: var(--tm-surface) !important; border: 1px solid var(--tm-line); border-radius: 18px; padding: 14px 14px 20px !important; }
+.tm-fresh.wp-site #main article img { border-radius: 12px; }
+.tm-fresh.wp-site #main hr { border-color: var(--tm-line) !important; }
+.tm-fresh.wp-site #main :is(td, th) { border-color: var(--tm-line) !important; }
+.tm-fresh.wp-site #main details { border-color: var(--tm-line) !important; }
+.tm-fresh.wp-site #main :is(input, textarea, select) { background: var(--tm-surface); color: var(--tm-fg); border-color: var(--tm-line); border-radius: 10px; }
+
+/* ── Footer ── */
+.tm-marquee { overflow: hidden; color: var(--tm-fg); }
+.tm-marquee-track { display: flex; width: max-content; }
+@media (prefers-reduced-motion: no-preference) {
+  .tm-marquee-track { animation: tm-marquee 46s linear infinite; }
+  .tm-marquee:hover .tm-marquee-track { animation-play-state: paused; }
+}
+@keyframes tm-marquee { to { transform: translateX(-50%); } }
+.tm-bone .tm-footer img { filter: none; }
+.tm-footer .tm-social a:hover { color: var(--tm-acc); opacity: 1; }
+
+/* Fresh designs: fine-tuning. */
+.tm-fresh nav[aria-label="Main"] a[href]:not([class*="rounded-full"]) { letter-spacing: 0.07em !important; }
+
+.tm-fresh footer.tm-footer nav a { letter-spacing: 0.02em; font-size: 16px; }
+/* The TattooMe wordmark picture (black on white) reads as white on black in the noir design. */
+.tm-noir.wp-site #main img[src*="TattooFont_tm"] { filter: invert(1); border-radius: 18px !important; box-shadow: 0 0 0 1px var(--tm-line), 0 30px 60px -30px rgba(0, 0, 0, 0.8); }
+/* Pages in the old artists-app look follow the design too. */
+.tm-fresh .cf-legacy {
+  --background: var(--tm-bg); --foreground: var(--tm-fg); --input: var(--tm-line); --border: var(--tm-line);
+  --muted: var(--tm-surface-2); --muted-foreground: var(--tm-muted);
+  --primary: var(--tm-acc); --primary-foreground: var(--tm-acc-fg); --ring: var(--tm-acc);
+  background-color: var(--tm-bg) !important; color: var(--tm-fg) !important;
+  font-family: var(--tm-body, var(--cf-slab)), sans-serif !important;
+}
+.tm-fresh .cf-legacy form label { color: var(--tm-muted); }
+.tm-fresh [data-tm-legacy-hero]:not([style*="background-image"]) { background-image: linear-gradient(180deg, rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.35) 60%, var(--tm-bg)), url("/wp-content/uploads/2025/02/Dark-Art-Photography.jpg") !important; background-size: cover; background-position: 67% 31%; }
+.tm-fresh [data-tm-legacy-hero] { padding-top: 90px !important; padding-bottom: 90px !important; }
+.tm-fresh [data-tm-legacy-hero] [data-tm-hero-title] { font-family: var(--tm-title), serif !important; }
+
+/* ── Fresh designs: one type scale and one page width (1320px) for header, content and footer ── */
+.tm-fresh { --tm-wrap: 1320px; }
+/* Top strip and menu bar: larger and wider (1440px). */
+.tm-fresh .tm-topbar > div { max-width: 1440px !important; }
+.tm-fresh nav[aria-label="Main"] > div > div { max-width: 1440px !important; }
+/* Where the menu button also shows, logo + links + button need more room, or the links slide over the logo. */
+@media (min-width: 1600px) { .tm-fresh nav[aria-label="Main"] > div > div { max-width: 1536px !important; } }
+.tm-fresh .tm-topbar-unused,
+.tm-fresh .tm-topbar { font-size: 13.5px; letter-spacing: 0.04em; }
+@media (min-width: 1024px) {
+  .tm-fresh nav[aria-label="Main"] > div > div { min-height: 92px; padding-left: 24px; padding-right: 24px; }
+  .tm-fresh nav[aria-label="Main"] > div.tm-glass > div { min-height: 74px; }
+  .tm-fresh nav[aria-label="Main"] > div > div > a img { height: 42px !important; max-width: 280px; }
+  .tm-fresh nav[aria-label="Main"] > div.tm-glass > div > a img { height: 38px !important; }
+  .tm-fresh nav[aria-label="Main"] > div > div > div > ul > li > a { font-size: 15px !important; letter-spacing: 0.04em !important; }
+  .tm-fresh nav[aria-label="Main"] a[class*="rounded-full"] { padding: 11px 24px; font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; font-family: var(--tm-body, var(--wp-mulish)), sans-serif; }
+}
+@media (max-width: 1023px) { .tm-fresh nav[aria-label="Main"] > div > div > a img { height: 36px !important; } }
+
+/* Banner: calmer title sizes. */
+.tm-fresh [data-tm-hero-title] { font-size: clamp(38px, 4.4vw, 70px) !important; line-height: 1.08 !important; }
+.tm-fresh [data-home] [data-tm-hero-title] { font-size: clamp(46px, 5.6vw, 96px) !important; }
+.tm-fresh [data-tm-hero-title]::after { margin-top: 22px; width: 64px; }
+.tm-fresh .tm-hero-body { max-width: var(--tm-wrap) !important; }
+
+/* Content: same width as the header; tighter, even section rhythm. */
+.tm-fresh.wp-site #main section > div.max-w-\[1232px\] { max-width: var(--tm-wrap); }
+.tm-fresh.wp-site #main > section { padding-top: clamp(22px, 2.6vw, 44px); padding-bottom: clamp(22px, 2.6vw, 44px); }
+/* Type scale: section titles 28–40px, intros 19–22px, card titles 18–20px, text 16px. */
+.tm-fresh.wp-site #main :is(h2, h3):not([class*="text-"]) { font-size: clamp(28px, 2.5vw, 40px) !important; line-height: 1.15 !important; }
+.tm-fresh.wp-site #main h1:not([class*="text-"]) { font-size: clamp(32px, 3vw, 48px) !important; line-height: 1.12 !important; }
+.tm-fresh.wp-site #main h4:not([class*="text-"]) { font-size: clamp(19px, 1.45vw, 22px) !important; line-height: 1.45 !important; }
+.tm-fresh.wp-site #main [data-col] > div:is([style*="background-color"], [style*="border"]) h4 { font-size: clamp(17px, 1.25vw, 20px) !important; }
+.tm-fresh.wp-site #main :is(h5, h6):not([class*="text-"]) { font-size: 17px !important; }
+.tm-fresh.wp-site #main :is(p, li) { font-size: 16px; }
+/* A heading alone in its block is a section title: same size and accent rule as h2. */
+.tm-fresh.wp-site #main [data-row]:only-child > [data-col]:only-child > div > h4:only-child,
+.tm-fresh.wp-site #main [data-col] > div > h4:only-child { font-size: clamp(26px, 2.2vw, 34px) !important; line-height: 1.2 !important; }
+.tm-fresh.wp-site #main [data-col] > div > h4:only-child::after { content: ""; display: block; width: 56px; height: 2px; margin: 16px auto 4px; background: var(--tm-acc); }
+.tm-fresh.wp-site #main [data-col]:has(> div > h4:only-child) { text-align: center; }
+/* Carousel titles directly above a slideshow. */
+.tm-fresh.wp-site #main :is(h1, h2, h3, h4) + .group\/car { margin-top: 18px; }
+
+/* Pictures with see-through backgrounds (dark text on nothing) get a paper backing on the dark design. */
+.tm-noir.wp-site #main figure img[src*=".png"] { background-color: #f4f0e8; }
+.tm-fresh.wp-site #main figure img[style*="border"] { border-color: var(--tm-line) !important; border-width: 1px !important; }
+
+/* Footer: calmer sizes, same width. */
+.tm-fresh .tm-footer .max-w-\[1232px\] { max-width: var(--tm-wrap); }
+.tm-fresh .tm-footer h2 { font-size: clamp(32px, 3.4vw, 54px) !important; }
+.tm-fresh .tm-marquee { padding-top: 14px; padding-bottom: 14px; }
+.tm-fresh .tm-marquee-track span.px-8 { font-size: clamp(22px, 2vw, 30px) !important; }
+
+/* ══ Home page of the noir / bone designs (components/wp/home) and motion ══════════════════════ */
+.tm-home { color: var(--tm-muted); font-family: var(--tm-body, var(--wp-mulish)), sans-serif; }
+.tm-sec { padding-block: clamp(64px, 8vw, 128px); position: relative; }
+.tm-sec + .tm-sec::before { content: none; position: absolute; top: 0; left: 50%; width: min(1256px, calc(100% - 40px)); height: 1px; transform: translateX(-50%); background: var(--tm-line); }
+
+/* Section labels: "02 —— SEARCH". */
+.tm-kicker { display: inline-flex; align-items: center; gap: 14px; font-family: var(--tm-body, var(--wp-mulish)), sans-serif; font-size: 12px; font-weight: 600; letter-spacing: 0.28em; text-transform: uppercase; color: var(--tm-acc); }
+.tm-kicker-line { width: 44px; height: 1px; background: currentColor; opacity: 0.6; }
+.tm-h2 {
+  font-family: var(--tm-head, var(--wp-yeseva)), serif; font-weight: var(--tm-head-w, 500);
+  font-size: clamp(30px, 3.2vw, 50px); line-height: 1.1; letter-spacing: -0.015em; color: var(--tm-fg);
+  font-variation-settings: "opsz" 96;
+}
+.tm-h2 :is(em, i) { font-style: italic; color: var(--tm-acc); }
+.tm-lead { font-family: var(--tm-head, var(--wp-yeseva)), serif; font-size: clamp(22px, 2vw, 30px); line-height: 1.4; color: var(--tm-fg); font-weight: 400; }
+.tm-lead :is(em, i) { font-style: italic; color: var(--tm-acc); }
+.tm-lead strong { font-weight: 600; }
+.tm-link-arrow { display: inline-flex; align-items: center; gap: 10px; padding-bottom: 6px; border-bottom: 1px solid var(--tm-line); font-size: 13px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: var(--tm-fg); transition: border-color 0.3s, color 0.3s; }
+.tm-link-arrow:hover { border-color: var(--tm-acc); color: var(--tm-acc); }
+.tm-noir .tm-wordmark { filter: invert(1); mix-blend-mode: screen; }
+.tm-bone .tm-wordmark { mix-blend-mode: multiply; }
+
+/* Film. */
+.tm-film { border-radius: 26px; overflow: hidden; border: 1px solid var(--tm-line); background: #000; box-shadow: 0 50px 100px -50px rgba(0, 0, 0, 0.8); }
+.tm-play { background: linear-gradient(180deg, transparent 40%, rgba(0, 0, 0, 0.35)); }
+
+/* Picture tiles. */
+.tm-tile { position: relative; display: block; overflow: hidden; border-radius: 22px; border: 1px solid var(--tm-line); background: #f4f0e8; transition: transform 0.6s cubic-bezier(0.2, 0.7, 0.2, 1), box-shadow 0.6s, border-color 0.6s; }
+.tm-tile-pic img { transition: transform 0.9s cubic-bezier(0.2, 0.7, 0.2, 1); }
+.tm-tile:hover { transform: translateY(-6px); border-color: color-mix(in srgb, var(--tm-acc) 60%, transparent); box-shadow: 0 40px 70px -40px rgba(0, 0, 0, 0.7); }
+.tm-tile:hover .tm-tile-pic img { transform: scale(1.035); }
+.tm-tile-go, .tm-bento-go { position: absolute; top: 16px; right: 16px; display: grid; place-items: center; width: 46px; height: 46px; border-radius: 999px; background: var(--tm-acc); color: var(--tm-acc-fg); transform: scale(0.6) rotate(-45deg); opacity: 0; transition: transform 0.5s cubic-bezier(0.2, 0.7, 0.2, 1), opacity 0.4s; }
+.tm-tile:hover .tm-tile-go, .tm-bento:hover .tm-bento-go { transform: none; opacity: 1; }
+
+/* Pinned gallery: cards move sideways while the page scrolls. */
+.tm-gallery-track { display: flex; gap: 22px; width: max-content; padding-inline: max(20px, calc((100vw - 1256px) / 2)); will-change: transform; }
+.tm-gcard { position: relative; flex: none; width: clamp(260px, 24vw, 360px); aspect-ratio: 3 / 4; border-radius: 22px; overflow: hidden; border: 1px solid var(--tm-line); background: var(--tm-surface); }
+.tm-gcard-pic { position: absolute; inset: 0; }
+.tm-gcard-pic img { transition: transform 0.9s cubic-bezier(0.2, 0.7, 0.2, 1), filter 0.6s; filter: saturate(0.85); }
+.tm-gcard:hover .tm-gcard-pic img { transform: scale(1.06); filter: saturate(1.05); }
+.tm-gcard-shade { position: absolute; inset: 0; background: linear-gradient(180deg, transparent 45%, rgba(0, 0, 0, 0.82)); }
+.tm-gcard-cap { position: absolute; left: 22px; right: 22px; bottom: 20px; display: flex; align-items: baseline; gap: 14px; color: #fff; }
+.tm-gcard-n { font-size: 12px; font-weight: 600; letter-spacing: 0.2em; color: var(--tm-acc); }
+.tm-gcard-t { font-family: var(--tm-head), serif; font-size: 24px; line-height: 1.15; }
+.tm-gcard-more { display: flex; flex-direction: column; justify-content: center; align-items: flex-start; padding: 36px; background: var(--tm-surface-2); color: var(--tm-fg); }
+.tm-gcard-more .tm-h2 { font-size: 34px; }
+.tm-progress { height: 2px; background: var(--tm-line); border-radius: 2px; overflow: hidden; }
+.tm-progress > span { display: block; height: 100%; width: 100%; background: var(--tm-acc); transform-origin: left; transform: scaleX(0); }
+.tm-gallery-swipe { display: flex; gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 0 20px 8px; scrollbar-width: none; }
+.tm-gallery-swipe::-webkit-scrollbar { display: none; }
+.tm-gallery-swipe .tm-gcard { width: 72vw; max-width: 340px; scroll-snap-align: start; }
+
+/* Moving rows. */
+.tm-rowmarquee { overflow: hidden; }
+.tm-rowmarquee-track { display: flex; gap: 18px; width: max-content; animation: tm-marquee 70s linear infinite; }
+.tm-rowmarquee-track.is-rev { animation-direction: reverse; animation-duration: 80s; }
+.tm-rowmarquee:hover .tm-rowmarquee-track { animation-play-state: paused; }
+.tm-mcard { position: relative; flex: none; width: clamp(150px, 15vw, 230px); aspect-ratio: 1; border-radius: 18px; overflow: hidden; background: #f4f0e8; border: 1px solid var(--tm-line); }
+.tm-mcard img { transition: transform 0.7s cubic-bezier(0.2, 0.7, 0.2, 1); }
+.tm-mcard:hover img { transform: scale(1.07); }
+.tm-mcard-t { position: absolute; inset: auto 0 0; padding: 26px 14px 12px; background: linear-gradient(180deg, transparent, rgba(0, 0, 0, 0.8)); color: #fff; font-size: 12px; font-weight: 600; letter-spacing: 0.18em; text-transform: uppercase; opacity: 0; transform: translateY(8px); transition: opacity 0.4s, transform 0.4s; }
+.tm-mcard:hover .tm-mcard-t { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) { .tm-rowmarquee { overflow-x: auto; } .tm-rowmarquee-track { animation: none; } }
+
+/* Bento cards. */
+.tm-bento { position: relative; border-radius: 24px; overflow: hidden; border: 1px solid var(--tm-line); background: var(--tm-surface); isolation: isolate; }
+.tm-bento-pic { position: absolute; inset: 0; }
+.tm-bento-pic img { transition: transform 1.1s cubic-bezier(0.2, 0.7, 0.2, 1); }
+.tm-bento:hover .tm-bento-pic img { transform: scale(1.06); }
+.tm-bento-shade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0, 0, 0, 0) 35%, rgba(0, 0, 0, 0.88)); transition: opacity 0.5s; }
+.tm-bento-t { position: absolute; left: 26px; right: 70px; bottom: 24px; color: #fff; font-family: var(--tm-head), serif; font-size: clamp(19px, 1.5vw, 23px); line-height: 1.25; }
+.tm-bento-t.is-big { font-size: clamp(24px, 2.3vw, 36px); max-width: 560px; }
+
+/* Reveal on scroll: text rises, pictures unveil. --d staggers. */
+@media (prefers-reduced-motion: no-preference) {
+  .tm-anim .tm-home [data-rv] { opacity: 0; transform: translate3d(0, 36px, 0); transition: opacity 1s cubic-bezier(0.2, 0.7, 0.2, 1) var(--d, 0ms), transform 1.1s cubic-bezier(0.2, 0.7, 0.2, 1) var(--d, 0ms); }
+  /* Pictures: rise and settle from a slight zoom (transform/opacity only: runs on the GPU). */
+  .tm-anim .tm-home [data-rv="img"] { transform: translate3d(0, 48px, 0) scale(0.97); }
+  .tm-anim .tm-home [data-rv="img"] :is(video, img) { transform: scale(1.1); transition: transform 1.4s cubic-bezier(0.2, 0.7, 0.2, 1) var(--d, 0ms); }
+  .tm-anim .tm-home [data-rv].is-in { opacity: 1; transform: none; }
+
+  .tm-anim .tm-home [data-rv="img"].is-in :is(video, img) { transform: none; }
+  .tm-anim .tm-home .tm-bento[data-rv="img"].is-in:hover .tm-bento-pic img { transform: scale(1.06); }
+
+  /* Banner: title words rise in; text drifts up and fades while scrolling away. */
+  .tm-split .tm-w { display: inline-block; overflow: hidden; vertical-align: bottom; padding-bottom: 0.08em; margin-bottom: -0.08em; }
+  .tm-split .tm-w > span { display: inline-block; transform: translate3d(0, 105%, 0); animation: tm-word 1.1s cubic-bezier(0.2, 0.75, 0.2, 1) forwards; animation-delay: calc(0.15s + var(--i) * 0.09s); }
+  .tm-fresh.tm-anim [data-tm-hero-title].tm-split { animation: none !important; }
+
+}
+@keyframes tm-word { to { transform: none; } }
+/* The banner photo moves with the scroll script instead of a fixed background on these designs. */
+/* Fixed backgrounds repaint the whole screen on every scroll step: off on these designs. */
+.tm-fresh.tm-parallax :is([data-tm-hero], #main section) { background-attachment: scroll !important; }
+/* The new home sets its own type: the general page-content rules above don't apply to it. */
+.tm-fresh.wp-site #main .tm-home .tm-h2 { font-size: clamp(30px, 3.2vw, 50px) !important; line-height: 1.1 !important; letter-spacing: -0.015em !important; }
+.tm-fresh.wp-site #main .tm-home .tm-gcard-more .tm-h2 { font-size: 34px !important; }
+.tm-fresh.wp-site #main .tm-home .tm-h2::after { content: none; }
+.tm-fresh.wp-site #main .tm-home .tm-lead { font-size: clamp(22px, 2vw, 30px); line-height: 1.4; }
+.tm-fresh.wp-site #main .tm-home .tm-kicker { font-size: 12px; line-height: 1.4; }
+
+.tm-fresh.wp-site #main .tm-home .tm-h2.is-long { font-size: clamp(24px, 2.1vw, 34px) !important; line-height: 1.3 !important; max-width: 920px; margin-inline: auto; }
+.tm-bento-shade { background: linear-gradient(180deg, rgba(0, 0, 0, 0) 22%, rgba(0, 0, 0, 0.72) 58%, rgba(0, 0, 0, 0.95)) !important; }
+/* Rows with their own background (e.g. the Ink Lover topic panel over the banner) become a raised card. */
+.tm-fresh.wp-site #main [data-row]:is([style*="background-color"], [style*="border"]):not([style*="background-image"]) {
+  background-color: var(--tm-surface) !important;
+  border: 1px solid var(--tm-line) !important;
+  border-radius: 24px !important;
+  box-shadow: 0 50px 90px -50px rgba(0, 0, 0, 0.8);
+}
+.tm-fresh.wp-site #main [data-row][style*="background-color"] :is(p, li) { color: var(--tm-muted) !important; }
+
+/* Performance: sections far off screen are not laid out or painted until they come near. */
+.tm-rowmarquee-track, .tm-marquee-track { will-change: transform; }
+.tm-gcard-pic img { filter: none; }
+/* Divider lines typed into imported pages (bright blue on the original) take the accent. */
+.tm-fresh.wp-site #main span[style*="border-top"] { border-top-color: color-mix(in srgb, var(--tm-acc) 70%, transparent) !important; }
+
+/* Home cards: hover (same priority as the page rules, so the zoom always works). */
+.tm-fresh.wp-site #main .tm-home :is(.tm-bento, .tm-gcard, .tm-mcard, .tm-tile) img { transition: transform 0.9s cubic-bezier(0.2, 0.7, 0.2, 1); }
+.tm-fresh.wp-site #main .tm-home .tm-bento.is-in:hover .tm-bento-pic img,
+.tm-fresh.wp-site #main .tm-home .tm-gcard:hover .tm-gcard-pic img,
+.tm-fresh.wp-site #main .tm-home .tm-mcard:hover img,
+.tm-fresh.wp-site #main .tm-home .tm-tile:hover .tm-tile-pic img { transform: scale(1.07); }
+.tm-bento { transition: border-color 0.5s ease, box-shadow 0.5s ease, opacity 1s cubic-bezier(0.2, 0.7, 0.2, 1) var(--d, 0ms), transform 1.1s cubic-bezier(0.2, 0.7, 0.2, 1) var(--d, 0ms) !important; }
+.tm-bento:hover { border-color: color-mix(in srgb, var(--tm-acc) 65%, transparent); box-shadow: 0 40px 80px -40px rgba(0, 0, 0, 0.85); }
+.tm-bento-t { transition: transform 0.5s cubic-bezier(0.2, 0.7, 0.2, 1); display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; text-shadow: 0 2px 18px rgba(0, 0, 0, 0.55); }
+.tm-bento-t.is-big { -webkit-line-clamp: 4; }
+.tm-bento:hover .tm-bento-t { transform: translateY(-6px); }
+.tm-bento:hover .tm-bento-shade { opacity: 0.85; }
+.tm-gcard { transition: border-color 0.5s ease, transform 0.5s cubic-bezier(0.2, 0.7, 0.2, 1); }
+.tm-gcard:hover { border-color: color-mix(in srgb, var(--tm-acc) 65%, transparent); }
+.tm-gcard-t { text-shadow: 0 2px 16px rgba(0, 0, 0, 0.6); }
+
+/* ── Gradient section backgrounds (Theme & animations › Gradient section backgrounds) ──
+   Every section gets a diagonal gradient (--tm-g1 → --tm-g2), alternating direction so neighbouring
+   sections read apart; the grain sits on top. Sections with their own photo keep it. */
+/* Each section: a vertical gradient, alternating top→bottom and bottom→top, so every section ends
+   in the colour the next one starts with: the page reads as one smooth flow, without seams. */
+.tm-grad {
+  --tm-sec-grad: var(--tm-grain-img, none), linear-gradient(180deg, var(--tm-g1) 0%, var(--tm-g2) 100%);
+  --tm-sec-grad-rev: var(--tm-grain-img, none), linear-gradient(180deg, var(--tm-g2) 0%, var(--tm-g1) 100%);
+  background-color: var(--tm-g1) !important;
+}
+.tm-grad .tm-home > :is(.tm-sec, .tm-band),
+.tm-grad.wp-site #main > section:not([style*="background-image"]),
+.tm-grad #main > section:not([style*="background-image"]),
+.tm-grad .tm-footer > section {
+  background-image: var(--tm-sec-grad) !important;
+  background-size: 200px 200px, 100% 100% !important;
+  background-repeat: repeat, no-repeat !important;
+}
+.tm-grad .tm-home > :is(.tm-sec, .tm-band):nth-child(even),
+.tm-grad.wp-site #main > section:not([style*="background-image"]):nth-child(even) { background-image: var(--tm-sec-grad-rev) !important; }
+.tm-grad .tm-home > .tm-band > div { background: transparent; }
+.tm-grad.wp-site #main, .tm-grad .tm-home { background: transparent; }
+/* The footer's columns and bottom line sit on one gradient, the reverse of the band above them. */
+/* Footer: the band continues from the last section (dark → slate), the columns come back (slate → dark). */
+.tm-grad .tm-footer { background-image: var(--tm-sec-grad) !important; background-size: 200px 200px, 100% 100% !important; background-repeat: repeat, no-repeat !important; }
+.tm-grad .tm-footer > section { background-image: var(--tm-sec-grad-rev) !important; }
+.tm-grad .tm-footer .tm-marquee { background: color-mix(in srgb, var(--tm-g1) 70%, #000); }
+
+/* ── Scroll buttons (every public page): ↑ back to the top, ↓ next section ── */
+.tm-scrollbtns { position: fixed; right: max(16px, env(safe-area-inset-right)); bottom: max(18px, env(safe-area-inset-bottom)); z-index: 45; display: flex; flex-direction: column; gap: 10px; pointer-events: none; }
+.tm-scrollbtn {
+  pointer-events: auto; display: grid; place-items: center; width: 46px; height: 46px; border-radius: 999px;
+  background: color-mix(in srgb, var(--tm-surface, #1b1b1b) 88%, transparent); color: var(--tm-fg, #fff);
+  border: 1px solid var(--tm-line, rgba(255, 255, 255, 0.15)); box-shadow: 0 14px 30px -12px rgba(0, 0, 0, 0.55);
+  backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+  transition: opacity 0.35s ease, transform 0.35s cubic-bezier(0.2, 0.7, 0.2, 1), background-color 0.25s, color 0.25s, border-color 0.25s;
+}
+.tm-scrollbtn:hover, .tm-scrollbtn:focus-visible { background: var(--tm-acc, #2f7cff); color: var(--tm-acc-fg, #fff); border-color: var(--tm-acc, #2f7cff); outline: none; }
+.tm-scrollbtn[data-off] { opacity: 0; transform: translateY(12px) scale(0.85); pointer-events: none; }
+@media (max-width: 640px) { .tm-scrollbtn { width: 42px; height: 42px; } }
+
+/* Slider of the gallery section. */
+.tm-slider { display: flex; gap: 22px; overflow-x: auto; scroll-padding-inline: max(20px, calc((100vw - 1256px) / 2)); padding: 6px max(20px, calc((100vw - 1256px) / 2)) 10px; scrollbar-width: none; cursor: grab; overscroll-behavior-x: contain; }
+.tm-slider::-webkit-scrollbar { display: none; }
+.tm-slider > * { scroll-snap-align: start; }
+.tm-slider.is-drag { cursor: grabbing; scroll-snap-type: none; }
+.tm-slider.is-drag a { pointer-events: none; }
+.tm-slider .tm-gcard { width: clamp(250px, 23vw, 350px); }
+.tm-arrow { display: grid; place-items: center; width: 48px; height: 48px; border-radius: 999px; border: 1px solid var(--tm-line); color: var(--tm-fg); transition: background-color 0.25s, color 0.25s, border-color 0.25s, transform 0.25s; }
+.tm-arrow:hover { background: var(--tm-acc); border-color: var(--tm-acc); color: var(--tm-acc-fg); transform: translateY(-1px); }
+
+/* ── Home polish: feature cards, line-art tiles, product shelf ── */
+.tm-fresh.wp-site #main .tm-home .tm-h2.tm-h2-xl { font-size: clamp(38px, 4vw, 64px) !important; line-height: 1.04 !important; }
+.tm-feature { position: relative; isolation: isolate; overflow: hidden; display: flex; flex-direction: column; align-items: flex-start; gap: 14px; height: 100%; padding: clamp(28px, 3vw, 44px); border-radius: 26px; border: 1px solid var(--tm-line); background: linear-gradient(160deg, color-mix(in srgb, var(--tm-surface) 92%, transparent), color-mix(in srgb, var(--tm-surface-2) 70%, transparent)); transition: transform 0.5s cubic-bezier(0.2, 0.7, 0.2, 1), border-color 0.4s, box-shadow 0.5s; }
+.tm-feature:hover { transform: translateY(-6px); border-color: color-mix(in srgb, var(--tm-acc) 60%, transparent); box-shadow: 0 40px 80px -40px rgba(0, 0, 0, 0.8); }
+.tm-feature-ico { display: grid; place-items: center; width: 64px; height: 64px; border-radius: 18px; color: var(--tm-acc); background: color-mix(in srgb, var(--tm-acc) 12%, transparent); border: 1px solid color-mix(in srgb, var(--tm-acc) 35%, transparent); margin-bottom: 8px; }
+.tm-feature-t { font-family: var(--tm-head), serif; font-size: clamp(24px, 2vw, 32px); line-height: 1.15; color: var(--tm-fg); }
+.tm-feature-p { font-size: 16px; line-height: 1.7; color: var(--tm-muted); max-width: 46ch; }
+.tm-feature-cta { margin-top: auto; padding-top: 12px; display: inline-flex; align-items: center; gap: 10px; font-size: 13px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: var(--tm-acc); }
+.tm-feature-glow { display: none; position: absolute; z-index: -1; right: -20%; top: -40%; width: 70%; aspect-ratio: 1; border-radius: 50%; background: radial-gradient(closest-side, color-mix(in srgb, var(--tm-acc) 18%, transparent), transparent); opacity: 0.6; transition: opacity 0.5s, transform 0.8s; }
+.tm-feature:hover .tm-feature-glow { opacity: 1; transform: scale(1.15); }
+
+/* Subjects: clip-art becomes fine light line art on dark tiles. */
+.tm-noir .tm-mcard { background: linear-gradient(160deg, var(--tm-surface), var(--tm-surface-2)); }
+.tm-noir .tm-mcard img.tm-lineart { filter: invert(1) grayscale(1) contrast(1.1); mix-blend-mode: screen; padding: 14%; opacity: 0.88; }
+.tm-noir .tm-mcard:hover img.tm-lineart { opacity: 1; }
+.tm-bone .tm-mcard img.tm-lineart { mix-blend-mode: multiply; padding: 12%; }
+/* Bento cards whose picture is clip-art on white: the same light-on-dark treatment. */
+.tm-noir .tm-bento.is-light { background: linear-gradient(160deg, var(--tm-surface), var(--tm-surface-2)); }
+.tm-noir .tm-bento.is-light .tm-bento-pic img { filter: invert(1) grayscale(1) contrast(1.05); mix-blend-mode: screen; opacity: 0.75; }
+
+/* Spotlight: products on one paper shelf, shop name underneath. */
+.tm-shelf { display: flex; flex-direction: column; overflow: hidden; border-radius: 22px; border: 1px solid var(--tm-line); background: var(--tm-surface); transition: transform 0.5s cubic-bezier(0.2, 0.7, 0.2, 1), border-color 0.4s, box-shadow 0.5s; }
+.tm-shelf:hover { transform: translateY(-6px); border-color: color-mix(in srgb, var(--tm-acc) 60%, transparent); box-shadow: 0 40px 80px -40px rgba(0, 0, 0, 0.8); }
+.tm-shelf-pic { position: relative; display: block; aspect-ratio: 4 / 3; overflow: hidden; background: var(--tm-surface-2); }
+.tm-shelf-cap { display: flex; align-items: center; justify-content: space-between; padding: 16px 20px; font-size: 13px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--tm-fg); }
+.tm-shelf:hover .tm-shelf-cap { color: var(--tm-acc); }
+.tm-fresh.wp-site #main .tm-home .tm-shelf:hover .tm-shelf-pic img { transform: scale(1.04); }
+.tm-fresh.wp-site #main .tm-home .tm-mcard:hover img.tm-lineart { transform: scale(1.06); }
+
+/* ── One design system for the home: one corner radius, one hover, one rhythm ── */
+.tm-home { --tm-r: 22px; }
+.tm-home :is(.tm-film, .tm-feature, .tm-gcard, .tm-bento, .tm-shelf, .tm-tile) { border-radius: var(--tm-r) !important; }
+.tm-home .tm-mcard { border-radius: calc(var(--tm-r) - 6px); }
+.tm-home :is(.tm-feature, .tm-gcard, .tm-bento, .tm-shelf) { border: 1px solid var(--tm-line); }
+.tm-home :is(.tm-feature, .tm-shelf, .tm-bento):hover,
+.tm-home .tm-gcard:hover { border-color: color-mix(in srgb, var(--tm-acc) 60%, transparent) !important; box-shadow: 0 40px 80px -40px rgba(0, 0, 0, 0.8); }
+.tm-home .tm-sec { padding-block: clamp(72px, 7vw, 112px); }
+.tm-home .tm-sec:first-child { padding-top: clamp(72px, 6vw, 96px); }
+/* Long section titles read as a statement: smaller, left, measured line length. */
+.tm-fresh.wp-site #main .tm-home .tm-h2.is-long { margin-inline: 0; max-width: 820px; }
+
+/* Banner "Scroll" hint: a mouse outline with a moving dot and a crisp label. */
+.tm-scroll-cue { color: rgba(255, 255, 255, 0.85); transition: color 0.3s, transform 0.3s; }
+.tm-scroll-cue:hover { color: #fff; }
+.tm-mouse { position: relative; display: block; width: 24px; height: 38px; border: 2px solid currentColor; border-radius: 14px; opacity: 0.9; }
+.tm-mouse > span { position: absolute; left: 50%; top: 7px; width: 4px; height: 8px; margin-left: -2px; border-radius: 4px; background: var(--tm-acc, #fff); }
+.tm-scroll-label { font-family: var(--tm-body, var(--wp-mulish)), sans-serif; font-size: 11px; font-weight: 600; letter-spacing: 0.32em; text-transform: uppercase; padding-left: 0.32em; -webkit-font-smoothing: antialiased; }
+@media (prefers-reduced-motion: no-preference) {
+  .tm-mouse > span { animation: tm-mouse 1.8s cubic-bezier(0.6, 0, 0.4, 1) infinite; }
+}
+@keyframes tm-mouse { 0% { opacity: 0; transform: translateY(-3px); } 30% { opacity: 1; } 70% { opacity: 1; transform: translateY(9px); } 100% { opacity: 0; transform: translateY(12px); } }
+/* The banner text group: no blurry text from a half-pixel offset. */
+.tm-fresh [data-tm-hero] .tm-hero-body { backface-visibility: hidden; -webkit-font-smoothing: antialiased; }
+/* No plain strip between the last section and the footer: the gradients run straight into it. */
+.tm-grad.wp-site #main { padding-bottom: 0 !important; }
+
+/* ══ Black ↔ white sections (noir design with gradient sections) ══════════════════════════════
+   Sections alternate: dark (black → graphite, white text) and light (white → light grey, black
+   text). Light sections swap the colour variables, so every card, heading, link and button inside
+   them follows automatically. */
+.tm-noir.tm-grad .tm-home > section:nth-child(even),
+.tm-noir.tm-grad.wp-site #main:not(:has(> .tm-home)) {
+  --tm-fg: #111111;
+  --tm-muted: rgba(17, 17, 17, 0.7);
+  --tm-surface: #f6f6f5;
+  --tm-surface-2: #ebebea;
+  --tm-line: rgba(0, 0, 0, 0.1);
+  --tm-acc: #a07c2a;
+  --tm-acc-fg: #ffffff;
+  color: var(--tm-muted);
+  color-scheme: light;
+  background-image: var(--tm-grain-img, none), linear-gradient(180deg, #e9e9e7 0%, #d6d6d4 100%) !important;
+  background-size: 200px 200px, 100% 100% !important;
+  background-repeat: repeat, no-repeat !important;
+}
+/* Dark sections all run the same way (black at the top), so each light band sits between them cleanly. */
+.tm-noir.tm-grad .tm-home > section:nth-child(odd) { background-image: var(--tm-sec-grad) !important; }
+/* Content pages: one white → light grey background for the whole content (no stripes from the
+   imported pages' many small sections); the banner and footer stay black. */
+.tm-noir.tm-grad.wp-site #main:not(:has(> .tm-home)) > section:not([style*="background-image"]) { background-image: none !important; background-color: transparent !important; }
+.tm-noir.tm-grad.wp-site #main:not(:has(> .tm-home)) { padding-bottom: clamp(48px, 5vw, 80px) !important; }
+/* Light sections: pictures as they are (no light-on-dark treatment), soft shadows. */
+.tm-noir.tm-grad .tm-home > section:nth-child(even) .tm-mcard img.tm-lineart { filter: none; mix-blend-mode: multiply; opacity: 1; }
+.tm-noir.tm-grad .tm-home > section:nth-child(even) .tm-mcard { background: #f6f6f5; box-shadow: 0 10px 30px -18px rgba(0, 0, 0, 0.35); }
+.tm-noir.tm-grad .tm-home > section:nth-child(even) .tm-bento.is-light { background: #f6f6f5; }
+.tm-noir.tm-grad .tm-home > section:nth-child(even) .tm-bento.is-light .tm-bento-pic img { filter: none; mix-blend-mode: normal; opacity: 1; }
+.tm-noir.tm-grad .tm-home > section:nth-child(even) :is(.tm-feature, .tm-shelf, .tm-gcard) { box-shadow: 0 18px 40px -28px rgba(0, 0, 0, 0.35); }
+.tm-noir.tm-grad .tm-home > section:nth-child(even) :is(.tm-feature, .tm-shelf, .tm-bento):hover { box-shadow: 0 30px 60px -32px rgba(0, 0, 0, 0.4); }
+.tm-noir.tm-grad .tm-home > section:nth-child(even) .tm-feature { background: #f6f6f5; }
+.tm-noir.tm-grad .tm-home > section:nth-child(even) .tm-film { border-color: rgba(0, 0, 0, 0.08); }
+
+/* ── Matte texture everywhere: sections (above), cards and panels too, so nothing looks glossy ── */
+.tm-matte :is(.tm-feature, .tm-mcard, .tm-shelf-cap, .tm-gcard-more, .tm-scrollbtn, .tm-tile),
+.tm-matte.wp-site #main :is([data-col] > div[style*="background-color"]:not([style*="background-image"]), [data-row][style*="background-color"]:not([style*="background-image"]), article) {
+  background-image: var(--tm-grain-img), none !important;
+  background-size: 200px 200px !important;
+  background-repeat: repeat !important;
+}
+.tm-matte .tm-feature { background-image: var(--tm-grain-img), linear-gradient(160deg, var(--tm-surface), var(--tm-surface-2)) !important; background-size: 200px 200px, 100% 100% !important; }
+.tm-slider.is-wheel { scroll-snap-type: none; }
+
+/* Snap to cards only on touch screens (a mouse wheel / drag glides freely). */
+@media (pointer: coarse) { .tm-slider { scroll-snap-type: x mandatory; } }
+
+/* ── Rounded corners for every picture on the public pages ── */
+.tm-frame #main :is(img, video, iframe, picture):not(.wp-ico *, svg *, [width="16"], [width="20"], [width="24"]) { border-radius: var(--tm-img-r, 16px); }
+/* Linked pictures zoom on hover: the link clips them to the same rounded shape. */
+.tm-frame #main a:has(> img), .tm-frame #main a:has(> span > img), .tm-frame #main figure:has(img) { border-radius: var(--tm-img-r, 16px); overflow: hidden; }
+/* Pictures inside cards follow the card's own corners. */
+.tm-frame #main :is(.tm-bento, .tm-gcard, .tm-mcard, .tm-shelf, .tm-tile) img,
+.tm-frame #main article img { border-radius: 0; }
+.tm-frame #main article :is(a, figure):has(img) { border-radius: 12px; }
+.tm-frame #main article img { border-radius: 12px; }
+
+/* ── Rounded corners on every picture of the public pages (noir / bone designs) ──
+   Pictures that are already round (avatars) or are drawn inside a rounded card keep their shape. */
+.tm-fresh #main :is(img, video, iframe):not([class*="rounded"]):not(.tm-lineart) { border-radius: 16px !important; }
+.tm-fresh #main :is(.tm-bento, .tm-gcard, .tm-shelf, .tm-mcard, .tm-film, article) :is(img, video) { border-radius: 0 !important; }
+.tm-fresh #main [data-col] > div:is([style*="background-color"], [style*="border"]) figure img { border-radius: 0 !important; }
+
+/* ── 3D depth (noir / bone designs; components/wp/tilt-3d.tsx) ──
+   Cards and pictures tilt towards the mouse in perspective, lift off the page with a layered shadow
+   and catch a soft light where the pointer is. Buttons press in like real keys. */
+.tm-fresh :has(> .tm-tilting) { perspective: 1100px; }
+.tm-fresh .tm-tilting { transform-style: preserve-3d; transition: rotate 0.12s linear, box-shadow 0.35s ease, translate 0.35s ease; translate: 0 -6px; position: relative; z-index: 2;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.12), 0 14px 28px -10px rgba(0, 0, 0, 0.35), 0 40px 70px -30px rgba(0, 0, 0, 0.55) !important; }
+.tm-fresh :is(.tm-feature, .tm-shelf, .tm-gcard, .tm-bento, .tm-mcard, .tm-tile, .tm-film),
+.tm-fresh #main :is(article, [data-col] > div[style*="background-color"], a:has(> img)) { transition: rotate 0.6s cubic-bezier(0.2, 0.8, 0.2, 1), translate 0.5s cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 0.5s ease; }
+.tm-fresh .tm-tilting::before { content: ""; position: absolute; inset: 0; z-index: 3; border-radius: inherit; pointer-events: none;
+  background: radial-gradient(420px circle at var(--mx, 50%) var(--my, 50%), rgba(255, 255, 255, 0.14), transparent 60%); mix-blend-mode: soft-light; }
+/* Resting depth: every card sits slightly above its background. */
+.tm-fresh :is(.tm-feature, .tm-shelf, .tm-bento, .tm-mcard, .tm-tile),
+.tm-fresh #main :is(article, [data-col] > div[style*="background-color"]) { box-shadow: 0 1px 0 rgba(255, 255, 255, 0.06) inset, 0 10px 24px -14px rgba(0, 0, 0, 0.45); }
+/* Buttons: a raised key that presses in. */
+.tm-fresh :is(.tm-btn, .tm-btn-ghost, .tm-arrow, .tm-scrollbtn) { box-shadow: 0 1px 0 rgba(255, 255, 255, 0.22) inset, 0 -2px 0 rgba(0, 0, 0, 0.18) inset, 0 8px 18px -8px rgba(0, 0, 0, 0.5); transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s, color 0.2s; }
+.tm-fresh :is(.tm-btn, .tm-btn-ghost, .tm-arrow, .tm-scrollbtn):hover { transform: translateY(-2px); box-shadow: 0 1px 0 rgba(255, 255, 255, 0.25) inset, 0 -2px 0 rgba(0, 0, 0, 0.18) inset, 0 14px 26px -10px rgba(0, 0, 0, 0.55); }
+.tm-fresh :is(.tm-btn, .tm-btn-ghost, .tm-arrow, .tm-scrollbtn):active { transform: translateY(1px); box-shadow: 0 2px 6px -2px rgba(0, 0, 0, 0.5) inset; }
+/* Headings stand off the page a little. */
+.tm-fresh .tm-h2, .tm-fresh .tm-hero-body h1 { text-shadow: 0 1px 0 rgba(0, 0, 0, 0.25), 0 10px 30px rgba(0, 0, 0, 0.25); }
+.tm-noir.tm-grad .tm-home > section:nth-child(even) .tm-h2, .tm-noir.tm-grad.wp-site #main:not(:has(> .tm-home)) :is(h1, h2) { text-shadow: 0 1px 0 rgba(255, 255, 255, 0.6), 0 8px 22px rgba(0, 0, 0, 0.12); }
+@media (prefers-reduced-motion: reduce) { .tm-fresh .tm-tilting { rotate: none !important; translate: none; } }
+
+/* ── Footer: solid black, all of it (band, marquee, columns, bottom line) ── */
+.tm-fresh .tm-footer, .tm-fresh .tm-footer > section, .tm-fresh .tm-footer .tm-marquee, .tm-fresh .tm-footer > div {
+  background-color: #000 !important;
+  background-image: var(--tm-grain-img, none) !important;
+  background-size: 200px 200px !important;
+  background-repeat: repeat !important;
+}
+.tm-bone .tm-footer { --tm-fg: #f4f4f4; --tm-muted: rgba(240, 240, 240, 0.68); --tm-line: rgba(255, 255, 255, 0.11); color: var(--tm-muted); }
+
+/* ── Footer call-to-action band: a clean black panel (soft light from the top centre, a thin gold
+   line along its top edge) that runs straight into the black footer. ── */
+.tm-fresh .tm-footer > section.tm-foot-band {
+  --tm-fg: #f4f4f4;
+  --tm-muted: rgba(240, 240, 240, 0.72);
+  --tm-acc: #c9a24b;
+  --tm-acc-fg: #0d0d0d;
+  color: var(--tm-fg);
+  border-top: 0;
+  background-color: #000 !important;
+  background-image: var(--tm-grain-img, none), radial-gradient(120% 90% at 50% 0%, #1c1c1c 0%, #0a0a0a 55%, #000 100%) !important;
+  box-shadow: inset 0 1px 0 rgba(201, 162, 75, 0.55), 0 -24px 48px -24px rgba(0, 0, 0, 0.35);
+  background-size: 200px 200px, 100% 100% !important;
+  background-repeat: repeat, no-repeat !important;
+}
+.tm-fresh .tm-footer > section.tm-foot-band > div { padding-top: clamp(80px, 8vw, 128px); padding-bottom: clamp(80px, 8vw, 128px); }
+
+/* Light areas of the noir design (content pages, light home sections, footer band): the UI kit's
+   colour set goes back to its light values, so forms, selects and cards built with it stay readable. */
+.tm-noir.tm-grad.wp-site #main:not(:has(> .tm-home)),
+.tm-noir.tm-grad .tm-home > section:nth-child(even) {
+  --background: oklch(0.935 0.006 265); /* soft grey page: no glare behind white cards */
+  --foreground: oklch(0.2 0.012 265);
+  --card: oklch(0.988 0.002 265); /* off-white, easier on the eyes than pure white */
+  --card-foreground: oklch(0.17 0 0);
+  --popover: oklch(0.992 0.002 265);
+  --popover-foreground: oklch(0.17 0 0);
+  --muted: oklch(0.95 0.004 265);
+  --muted-foreground: oklch(0.52 0.015 265);
+  --border: oklch(0.895 0.006 265);
+  --input: oklch(0.88 0.005 270);
+  --ring: oklch(0.62 0.19 258);
+  --ink: oklch(0.17 0 0);
+  --ink-foreground: oklch(0.99 0 0);
+  --primary: oklch(0.62 0.19 258); /* #2F7CFF */
+  --primary-foreground: oklch(0.99 0 0);
+  --primary-soft: oklch(0.95 0.03 258);
+  --accent: oklch(0.71 0.17 52); /* #F17C20 */
+  --accent-foreground: oklch(0.17 0 0);
+  --accent-soft: oklch(0.95 0.04 60);
+  --success: oklch(0.7 0.11 168); /* #4EBA9A */
+  --success-soft: oklch(0.95 0.04 168);
+  --warning: oklch(0.8 0.15 85);
+  --warning-soft: oklch(0.96 0.05 90);
+  --danger: oklch(0.6 0.21 25);
+  --danger-soft: oklch(0.96 0.03 25);
+  --sidebar: oklch(0.975 0.003 265);
+  --row-hover: oklch(0.945 0.03 258);
+  --card-border: oklch(0.2 0.02 265 / 0.09);
+  --shadow-card: 0 0 0 1px oklch(0.2 0.02 265 / 0.03), 0 1px 2px rgb(16 24 40 / 0.05), 0 4px 12px -4px rgb(16 24 40 / 0.07), 0 12px 32px -16px rgb(16 24 40 / 0.1);
+  --shadow-card-hover: 0 0 0 1px oklch(0.2 0.02 265 / 0.04), 0 2px 4px rgb(16 24 40 / 0.06), 0 10px 24px -8px rgb(16 24 40 / 0.12), 0 24px 48px -24px rgb(16 24 40 / 0.18);
+  --shadow-header: 0 1px 0 oklch(0.2 0.02 265 / 0.06), 0 6px 16px -10px rgb(16 24 40 / 0.14);
+  --chart-1: #2f7cff;
+  --chart-2: #f17c20;
+  --chart-3: #1baf7a;
+  --chart-4: #eda100;
+  --chart-5: #6250d6;
+  --chart-grid: oklch(0.9 0.006 265);
+  --shimmer: oklch(0.915 0.004 265);
+  --scrollbar-thumb: oklch(0.2 0.02 265 / 0.16);
+  --scrollbar-thumb-hover: oklch(0.2 0.02 265 / 0.32);
+  --glass: oklch(0.975 0.003 265 / 0.8);
+  --glass-edge: oklch(1 0 0 / 0.7);
+  --glow-1: transparent; /* light theme: no purple page glow */
+  --glow-2: transparent;
+  --sidebar-top: oklch(0.975 0.003 265);
+  --sidebar-bottom: oklch(0.975 0.003 265);
+  --sidebar-glow: transparent;
+  --sidebar-glow-2: transparent;
+  --nav-active-from: oklch(0.95 0.03 258);
+  --nav-active-to: oklch(0.95 0.03 258);
+  --nav-active-ring: oklch(0.62 0.19 258 / 0.2);
+  --shimmer-highlight: oklch(0.975 0.002 270);
+  color-scheme: light;
+}
+
+/* ── Banner titles: their own font (Admin › Header & footer › Theme & animations › Banner titles),
+   tattoo lettering by default. Blackletter reads best a touch larger and without tracking. ── */
+.tm-fresh.tm-frame [data-tm-hero-title],
+.tm-fresh.tm-frame [data-tm-legacy-hero] [data-tm-hero-title],
+.tm-fresh.tm-frame [data-tm-hero-title] .tm-w {
+  font-family: var(--tm-banner, var(--tm-title)), serif !important;
+  font-weight: var(--tm-banner-w, 400) !important;
+  letter-spacing: 0.01em !important;
+  font-synthesis: none;
+}
+.tm-fresh.tm-frame [data-tm-hero-title] { font-size: clamp(44px, 5.2vw, 84px) !important; line-height: 1.12 !important; text-shadow: none !important; filter: drop-shadow(0 2px 0 rgba(0, 0, 0, 0.35)) drop-shadow(0 12px 26px rgba(0, 0, 0, 0.5)); }
+/* The word-by-word reveal clips each word; a soft text shadow inside it showed as a dark box. */
+.tm-fresh.tm-frame [data-tm-hero-title] :is(.tm-w, .tm-w *) { text-shadow: none !important; }
+/* Room inside each clipped word for tall capitals and swashes (Ahganirya's F reaches above the line). */
+.tm-fresh.tm-frame [data-tm-hero-title] .tm-w { padding: 0.5em 0.1em 0.12em !important; margin: -0.5em -0.1em -0.12em !important; }
+.tm-fresh.tm-frame [data-tm-hero-title] { padding-top: 0.3em !important; }
+.tm-fresh.tm-frame [data-home] [data-tm-hero-title] { font-size: clamp(52px, 6.4vw, 112px) !important; }
+
+/* ── Section headings in their own font (default Cinzel); lead text and card intros stay in the
+   title serif so long sentences aren't set in capitals. ── */
+.tm-frame.tm-fresh .tm-h2,
+.tm-frame.tm-fresh.wp-site #main .tm-home .tm-h2,
+.tm-frame.tm-fresh.wp-site #main :is(h2, h3):not([class*="text-"]) { letter-spacing: var(--tm-head-ls, -0.01em) !important; font-variation-settings: normal; }
+.tm-frame.tm-fresh .tm-lead { font-family: var(--tm-title), serif; }
+.tm-frame.tm-themed #main h4:not([class*="text-"]) { font-family: var(--tm-title), serif !important; letter-spacing: 0 !important; }
+
+/* ── Picture cards (picture + title + link on a coloured card, e.g. Ink Lover): every picture fills
+   the top of its card edge to edge at the same height, so all cards line up. ── */
+.tm-fresh.wp-site #main div[style*="background-color"]:has(figure img):has(h4, h3) { overflow: hidden; }
+.tm-fresh.wp-site #main div[style*="background-color"]:has(figure img):has(h4, h3) figure:has(img) { border-radius: 0 !important; overflow: hidden; margin-top: 0; }
+.tm-fresh.wp-site #main div[style*="background-color"]:has(figure img):has(h4, h3) figure img { width: 100% !important; height: auto !important; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 0 !important; }
+
+/* ── Linked pictures with a caption strip or icon laid over them (Styles / Subjects galleries):
+   the rounded link holds its overlays, so the corners stay round everywhere (also while the
+   picture zooms on hover or the card tilts). ── */
+.tm-fresh #main a:has(> img) { position: relative; isolation: isolate; border-radius: var(--tm-img-r, 16px); overflow: hidden; }
+.tm-fresh #main .relative:has(> a > img) { border-radius: var(--tm-img-r, 16px); }
+.tm-fresh #main a:has(> img) > :is(span, div)[class*="absolute"] { border-radius: 0; }
+
+/* ── Titles: matte, flat ink on both backgrounds (no glow). Light text on the dark sections is a soft
+   off-white rather than pure white, so it sits in the matte finish like the dark titles do on light. ── */
+.tm-frame.tm-fresh :is(.tm-h2, .tm-foot-band h2, #main h2, #main h3) { text-shadow: none !important; }
+.tm-frame.tm-noir .tm-home > section:nth-child(odd) .tm-h2,
+.tm-frame.tm-noir .tm-foot-band h2,
+.tm-frame.tm-noir .tm-gcard-more .tm-h2 { color: #e9e5dc !important; }
+.tm-frame.tm-noir.tm-grad .tm-home > section:nth-child(even) .tm-h2 { color: #161616 !important; }
+
+/* The 3D tilt on hover is switched off (components/wp/tilt-3d.tsx no longer mounted); cards keep
+   their shadows and the usual lift / zoom on hover. */
+.tm-fresh .tm-tilting { rotate: none !important; translate: none !important; }
+
+/* Search cards on the home page: the section's own banner picture on top of each card. */
+.tm-feature-pic { display: block; width: 100%; overflow: hidden; border-radius: 16px; margin-bottom: 10px; box-shadow: 0 14px 30px -18px rgba(0, 0, 0, 0.55); }
+.tm-feature-pic img { display: block; width: 100%; height: auto; border-radius: 0 !important; transition: transform 0.6s cubic-bezier(0.2, 0.7, 0.2, 1); }
+.tm-feature:hover .tm-feature-pic img { transform: scale(1.03); }
+
+/* ── Section titles everywhere in the section font (Admin › Theme › Section headings): home sections
+   and every page's H2 — also those the imported pages set in another font. Blackletter keeps its
+   letter joins (no tracking: Chrome drops ligatures when letters are spaced) and gets wider word gaps. ── */
+.tm-frame.tm-fresh.tm-themed #main h2:not([class*="text-"]),
+.tm-frame.tm-fresh .tm-h2,
+.tm-frame.tm-fresh .tm-foot-band h2,
+.tm-frame.tm-fresh.tm-themed #main [data-col] > div > :is(h5, h6):not([class*="text-"]):first-child:has(+ p) {
+  font-family: var(--tm-head), serif !important;
+  font-weight: var(--tm-head-w, 600) !important;
+  letter-spacing: var(--tm-head-ls, -0.01em) !important;
+  word-spacing: var(--tm-head-ws, normal);
+  font-kerning: normal;
+  font-synthesis: none;
+}
+.tm-frame.tm-fresh .tm-h2 :is(em, i) { font-family: inherit !important; font-style: normal !important; font-size: 1em !important; }
+/* The body text's font features (ss01, cv…) must not reach the titles: in blackletter they swap in
+   alternate letters with odd gaps. Words styled inside a title follow the title's font. */
+.tm-frame.tm-fresh.tm-themed #main h2:not([class*="text-"]),
+.tm-frame.tm-fresh .tm-h2,
+.tm-frame.tm-fresh .tm-foot-band h2,
+.tm-frame.tm-fresh.tm-themed #main [data-col] > div > :is(h5, h6):not([class*="text-"]):first-child:has(+ p),
+.tm-frame.tm-fresh [data-tm-hero-title] { font-feature-settings: normal !important; font-variant-ligatures: normal; }
+.tm-frame.tm-fresh.tm-themed #main h2:not([class*="text-"]) :is(span, strong, b)[style*="font-family"] { font-family: inherit !important; font-weight: inherit !important; letter-spacing: inherit !important; }
+/* A small heading that leads a text column (About Us "Mission Statement") is that section's title:
+   same font and size as the other section titles. */
+.tm-frame.tm-fresh.tm-themed #main [data-col] > div > :is(h5, h6):not([class*="text-"]):first-child:has(+ p) { font-size: clamp(30px, 3vw, 40px) !important; line-height: 1.15 !important; margin-bottom: 14px !important; }
+.tm-frame.tm-fresh.tm-themed #main [data-col] > div > :is(h5, h6):first-child:has(+ p) :is(strong, b) { font-weight: inherit; }
+
+/* ── Imported-page spacers: a section whose boxes are all empty is dropped, and a section holding only
+   a divider (line + icon) is tightened so the divider sits just above the title that follows. ── */
+.tm-frame.tm-fresh.wp-site #main > section:has([data-col]):not([style*="background-image"]):not(:has([data-col] > div:not(:empty), [data-col][style*="background-image"])) { display: none !important; }
+.tm-frame.tm-fresh.wp-site #main > section:has(.wp-ico):not(:has(h1, h2, h3, h4, h5, h6, p, img, a, li, button, iframe, video, form)) { padding-top: 28px !important; padding-bottom: 0 !important; }
+.tm-frame.tm-fresh.wp-site #main > section:has(.wp-ico):not(:has(h1, h2, h3, h4, h5, h6, p, img, a, li, button, iframe, video, form)) :is([data-row], [data-col], [data-col] > div) { padding-top: 0 !important; padding-bottom: 0 !important; }
+.tm-frame.tm-fresh.wp-site #main > section:has(.wp-ico):not(:has(h1, h2, h3, h4, h5, h6, p, img, a, li, button, iframe, video, form)) + section { padding-top: 0 !important; }
+/* A row of cards split into its own section (no title of its own) continues the grid above it. */
+.tm-frame.tm-fresh.wp-site #main > section:has([data-col] img) + section:has([data-col] img):not(:has(h1, h2, span.h-0 + .wp-ico)) { padding-top: 0 !important; margin-top: calc(-1 * clamp(22px, 2.6vw, 44px)); }
+
+/* ── Conventions "Search Filter" panel: black with white lettering; its small headings (and the result
+   count) in the clean text font, which reads better than blackletter at this size. ── */
+.tm-frame.tm-fresh #main section[aria-labelledby="conventions-filter"] {
+  background: radial-gradient(120% 140% at 50% 0%, #1c1c1c 0%, #0b0b0b 60%, #000 100%) !important;
+  border: 1px solid rgba(201, 162, 75, 0.35) !important;
+  box-shadow: 0 18px 40px -18px rgba(0, 0, 0, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.06) !important;
+  color: #f2f0ea !important;
+}
+.tm-frame.tm-fresh #main section[aria-labelledby="conventions-filter"] > div:first-child { border-color: rgba(255, 255, 255, 0.12) !important; }
+.tm-frame.tm-fresh #main section[aria-labelledby="conventions-filter"] :is(h2, label, button, span, svg) { color: #f2f0ea !important; }
+.tm-frame.tm-fresh #main section[aria-labelledby="conventions-filter"] label { color: rgba(242, 240, 234, 0.75) !important; letter-spacing: 0.08em; text-transform: uppercase; font-size: 11px; }
+.tm-frame.tm-fresh #main section[aria-labelledby="conventions-filter"] :is(select, input, button[role="combobox"], [data-slot="select-trigger"], [aria-haspopup]) {
+  background: #141414 !important;
+  border: 1px solid rgba(255, 255, 255, 0.18) !important;
+  color: #fff !important;
+}
+.tm-frame.tm-fresh #main section[aria-labelledby="conventions-filter"] select option { background: #141414; color: #fff; }
+.tm-frame.tm-fresh #main section[aria-labelledby="conventions-filter"] button:hover:not(:disabled) { background: rgba(255, 255, 255, 0.08) !important; }
+.tm-frame.tm-fresh #main :is(#conventions-filter, #conventions-results) {
+  font-family: var(--tm-body, var(--wp-josefin)), system-ui, sans-serif !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.12em !important;
+  word-spacing: normal !important;
+  text-transform: uppercase;
+  font-size: 15px !important;
+}
+.tm-frame.tm-fresh #main #conventions-filter { color: #fff !important; }
+.tm-frame.tm-fresh #main #conventions-results { color: #161616 !important; }
+
+/* ── Carved titles in the matte finish. Light backgrounds: deep charcoal letters, a thin light edge
+   below and a faint dark one above (the cut catching the light). Dark backgrounds: soft bone-white
+   letters with the cut's shadow along the top and a faint light edge below. No glow.
+   (:is(…, #tm-x) lifts these to the same weight as the older "no shadow" rule that names #main.) ── */
+.tm-frame.tm-fresh :is(#main .tm-home > section:nth-child(even) .tm-h2, #tm-x),
+.tm-frame.tm-fresh.tm-themed.wp-site #main:not(:has(> .tm-home)) > section:not([style*="background-image"]) :is(h1, h2):not([class*="text-"]):not([data-tm-hero-title]),
+.tm-frame.tm-fresh.tm-themed.wp-site #main:not(:has(> .tm-home)) > section:not([style*="background-image"]) [data-col] > div > :is(h5, h6):not([class*="text-"]):first-child:has(+ p),
+.tm-frame.tm-fresh.tm-themed #main #conventions-results {
+  color: #1f1d1b !important;
+  text-shadow: none !important;
+}
+/* Dark backgrounds: titles in plain pure white (no shading, shadow or edge). Older note: was shaded (dark under the top lip, light
+   toward the bottom), with a crisp black top edge and a light lower edge. The box is extended so tails
+   and swashes stay inside the clipped fill. */
+.tm-frame.tm-fresh :is(#main .tm-home > section:nth-child(odd) .tm-h2, #tm-x),
+.tm-frame.tm-fresh :is(.tm-foot-band h2, #tm-x),
+.tm-frame.tm-fresh :is(#main .tm-gcard-more .tm-h2, #tm-x),
+.tm-frame.tm-fresh.wp-site #main:not(:has(> .tm-home)) > section[style*="background-image"] :is(h1, h2):not([class*="text-"]) {
+  color: #fff !important;
+  background-image: none !important;
+  -webkit-background-clip: border-box !important;
+  background-clip: border-box !important;
+  text-shadow: none !important;
+  padding-top: 0.15em !important; padding-bottom: 0.25em !important; margin-top: -0.15em !important; margin-bottom: -0.25em !important;
+  filter: none !important; /* secondary gold layer under each letter */
+}
+/* The gold accent word keeps its colour, carved the same way. */
+.tm-frame.tm-fresh :is(#main .tm-home .tm-h2, #tm-x) :is(em, i) { color: var(--tm-acc, #c9a24b) !important; }
+
+/* ── Gallery card captions (home "Tattoo Styles"): crisp and readable. A deeper shade at the bottom
+   hides the artist names baked into some pictures; the title keeps the section font's letter joins
+   (no tracking, no body font features) with proper word gaps. ── */
+.tm-frame.tm-fresh .tm-gcard-shade { background: linear-gradient(180deg, transparent 38%, rgba(0, 0, 0, 0.55) 66%, rgba(0, 0, 0, 0.94) 100%) !important; }
+.tm-frame.tm-fresh .tm-gcard-t {
+  color: #fff !important;
+  letter-spacing: 0 !important;
+  word-spacing: 0.28em;
+  font-feature-settings: normal !important;
+  font-variant-ligatures: normal;
+  font-synthesis: none;
+  font-size: 26px;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.9) !important;
+  opacity: 1 !important;
+}
+.tm-frame.tm-fresh .tm-gcard-n { color: var(--tm-acc) !important; opacity: 1 !important; }
+
+/* Small widget headings (list headers such as the locator's "All artists") read in the clean text font:
+   blackletter falls apart at these sizes. */
+.tm-frame.tm-fresh #main :is(h2, h3).text-sm,
+.tm-frame.tm-fresh #main :is(h2, h3).text-base,
+.tm-frame.tm-fresh #main :is(h2, h3).text-xs {
+  font-family: var(--tm-body, var(--wp-josefin)), system-ui, sans-serif !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.1em !important;
+  word-spacing: normal !important;
+  text-transform: uppercase;
+  font-size: 12px !important;
+}
+
+/* ── Phones: imported pages nest padding three deep (section box, row, column), which squeezed cards
+   to ~230px. Keep only the page's 16px gutter; picture cards are centred (title, text and button). ── */
+@media (max-width: 767px) {
+  .tm-frame.tm-fresh.wp-site #main [data-row] { padding-left: 0 !important; padding-right: 0 !important; }
+  .tm-frame.tm-fresh.wp-site #main [data-col] { padding-left: 0 !important; padding-right: 0 !important; }
+  /* A row drawn as a card (its own background or border) keeps an inner gutter, and every box in it
+     lines up on the same edge (the step number with its text). */
+  .tm-frame.tm-fresh.wp-site #main [data-row]:is([style*="background"], [style*="border"]) { padding-left: 4px !important; padding-right: 4px !important; }
+  .tm-frame.tm-fresh.wp-site #main [data-row]:is([style*="background"], [style*="border"]) > [data-col] > div { padding-left: 16px !important; padding-right: 16px !important; }
+  /* Calmer rhythm: imported sections stacked tall gaps on phones. */
+  .tm-frame.tm-fresh.wp-site #main > section { padding-top: 18px !important; padding-bottom: 18px !important; }
+  .tm-frame.tm-fresh.wp-site #main div[style*="background-color"]:has(figure img):has(h3, h4),
+  .tm-frame.tm-fresh.wp-site #main div[style*="background-color"]:has(figure img):has(h3, h4) :is(h3, h4, p) { text-align: center !important; }
+  .tm-frame.tm-fresh.wp-site #main div[style*="background-color"]:has(figure img):has(h3, h4) .flex.flex-wrap { justify-content: center !important; }
+  .tm-frame.tm-fresh.wp-site #main [data-col] figure { align-items: center; }
+  .tm-frame.tm-fresh.wp-site #main [data-col] figure img { width: 100% !important; max-width: 100% !important; }
+}
+
+/* ── Product cards (Equipment): a title, text and a supplier button beside a picture. Titles in a
+   readable serif (blackletter breaks apart on long product names), everything left-aligned, and the
+   content centred in the card's height so it doesn't leave an empty block under the button. ── */
+.tm-frame.tm-fresh.wp-site #main [data-col] > div:has(> h3.wp-inline:first-child + p) {
+  display: flex; flex-direction: column; justify-content: center;
+  text-align: left !important;
+}
+.tm-frame.tm-fresh.wp-site #main [data-col]:has(> div > h3.wp-inline:first-child + p) { text-align: left !important; --wp-justify: flex-start !important; }
+.tm-frame.tm-fresh.wp-site #main [data-col] > div > h3.wp-inline:first-child:has(+ p) {
+  font-family: var(--tm-head, var(--wp-yeseva)), Georgia, serif !important;
+  font-weight: 400 !important;
+  font-size: clamp(24px, 2.2vw, 32px) !important;
+  line-height: 1.2 !important;
+  letter-spacing: 0 !important;
+  word-spacing: normal !important;
+  font-feature-settings: normal !important;
+  text-align: left !important;
+  margin-bottom: 14px !important;
+  color: #1f1d1b !important;
+  text-shadow: none !important;
+}
+.tm-frame.tm-fresh.wp-site #main [data-col] > div:has(> h3.wp-inline:first-child + p) .flex.flex-wrap { justify-content: flex-start !important; margin-top: 8px !important; }
+
+/* ── Footer call-to-action band, final look: warm bronze light at the top fading into black, gold
+   eyebrow between two thin gold rules, white blackletter title closed by a gold diamond, light
+   subtitle, a gold pill and a white outline pill. ── */
+.tm-frame.tm-fresh .tm-footer > section.tm-foot-band {
+  background-color: #141414 !important;
+  background-image:
+    var(--tm-grain-img, none),
+    linear-gradient(180deg, #7d6a3c 0%, #5a4c2d 14%, #34301f 34%, #1d1c19 60%, #161616 100%) !important;
+  background-size: 200px 200px, 100% 100% !important;
+  background-repeat: repeat, no-repeat !important;
+  box-shadow: none !important;
+}
+.tm-frame.tm-fresh .tm-footer > section.tm-foot-band > div { padding-top: clamp(64px, 6.5vw, 112px); padding-bottom: clamp(64px, 6.5vw, 112px); }
+.tm-foot-band .tm-band-eyebrow { font-size: 15px; letter-spacing: 0.28em; color: #d4ad5a; }
+.tm-foot-band .tm-band-rule { display: inline-block; width: clamp(48px, 7vw, 100px); height: 1px; background: currentColor; opacity: 0.75; }
+.tm-frame.tm-fresh .tm-foot-band h2 { font-size: clamp(34px, 4.4vw, 72px) !important; line-height: 1.08 !important; color: #fff !important; }
+.tm-foot-band .tm-band-dot {
+  display: inline-block; width: 0.22em; height: 0.22em; margin-left: 0.18em;
+  background: #d4ad5a; transform: rotate(45deg) translateY(-0.04em); vertical-align: 0.05em;
+}
+.tm-frame.tm-fresh .tm-foot-band h2 + p { color: rgba(255, 255, 255, 0.88) !important; font-size: clamp(15px, 1.2vw, 19px); }
+.tm-frame.tm-fresh .tm-foot-band .tm-btn:not(.tm-btn-line) { background: linear-gradient(180deg, #e0bb6a, #c9a24b) !important; color: #141414 !important; border-color: transparent !important; }
+.tm-frame.tm-fresh .tm-foot-band .tm-btn-line { background: transparent !important; color: #fff !important; border: 1px solid rgba(255, 255, 255, 0.85) !important; }
+.tm-frame.tm-fresh .tm-foot-band .tm-btn-line:hover { background: #fff !important; color: #141414 !important; }
+.tm-frame.tm-fresh .tm-foot-band .tm-btn { padding-left: 32px; padding-right: 32px; min-height: 56px; }
+.tm-frame.tm-fresh .tm-foot-band h2 + p { max-width: 46rem !important; font-family: var(--tm-body, var(--wp-josefin)), system-ui, sans-serif !important; font-weight: 400; letter-spacing: 0; }
+.tm-foot-band .tm-band-eyebrow { font-family: var(--tm-body, var(--wp-josefin)), system-ui, sans-serif; font-size: clamp(14px, 1.15vw, 19px); }
+.tm-frame.tm-fresh .tm-foot-band .tm-btn { font-family: var(--tm-body, var(--wp-josefin)), system-ui, sans-serif !important; font-weight: 500 !important; letter-spacing: 0.04em !important; font-size: 15px !important; }
+
+/* Artist directory (/artist-profile): its panel and result headings in a clean serif. */
+.tm-frame.tm-fresh :is(#main .tm-dir .tm-dir-title, #tm-x) {
+  font-family: var(--tm-head, var(--wp-yeseva)), Georgia, serif !important;
+  font-weight: 400 !important;
+  letter-spacing: 0 !important;
+  word-spacing: normal !important;
+  font-feature-settings: normal !important;
+  text-transform: none !important;
+  color: #fff !important;
+  text-shadow: none !important;
+}
+.tm-frame.tm-fresh :is(#main .tm-dir .tm-dir-title, #tm-x) strong { font-weight: 400; color: var(--tm-acc, #c9a24b); }
+.tm-frame.tm-fresh #main .tm-dir select { color-scheme: dark; }
+
+/* Headings inside app pages (artist profile: Amenities, Meet the Artist, Gallery, Regular Working Hours)
+   in the section font keep its letter joins: no body font features, no tracking, wider word gaps. */
+.tm-frame.tm-fresh #main h2 { font-feature-settings: normal !important; letter-spacing: var(--tm-head-ls, 0) !important; word-spacing: var(--tm-head-ws, normal); font-synthesis: none; }
+
+/* Artist profile (/a/{username}): its headings stay in the profile's slab serif, as on the tattoome.net
+   artist page (Amenities, Meet the Artist, Gallery, Regular Working Hours, the artist's name). */
+.tm-frame.tm-fresh :is(#main .tm-artist-page :is(h1, h2, h3), #tm-x) {
+  font-family: var(--wp-roboto-slab), Georgia, serif !important;
+  font-weight: 600 !important;
+  letter-spacing: 0 !important;
+  word-spacing: normal !important;
+  text-transform: none !important;
+  text-shadow: none !important;
+  color: #fff !important;
+}
+/* The artist profile runs edge to edge in black (its banner full width), like the tattoome.net artist page. */
+.tm-frame #main:has(> .tm-artist-page) { max-width: none !important; padding: 0 !important; background: #000; }
+
+/* ── Cancellation policy (/cancel-appointment-policy): admin text (Heading 2 + bullet lists) as a clean
+   policy sheet: serif headings with a short gold rule, each list in a dark panel with a gold edge. ── */
+.tm-policy { background: #161616 !important; border: 1px solid rgba(255, 255, 255, 0.1) !important; border-radius: 18px !important; }
+.tm-frame.tm-fresh.tm-themed :is(#main .tm-policy.tm-policy.tm-policy h2, #tm-x) {
+  font-family: var(--tm-head, var(--wp-yeseva)), Georgia, serif !important;
+  font-weight: 400 !important;
+  font-size: clamp(21px, 1.8vw, 25px) !important;
+  line-height: 1.25 !important;
+  letter-spacing: 0 !important;
+  word-spacing: normal !important;
+  text-transform: none !important;
+  text-shadow: none !important;
+  color: #fff !important;
+  margin: 34px 0 14px !important;
+}
+.tm-frame.tm-fresh.tm-themed :is(#main .tm-policy.tm-policy.tm-policy h2:first-child, #tm-x) { margin-top: 0 !important; }
+.tm-frame.tm-fresh.tm-themed :is(#main .tm-policy.tm-policy.tm-policy h2, #tm-x)::after { content: ""; display: block; width: 40px; height: 2px; margin-top: 10px; background: #c9a24b; }
+.tm-policy ul {
+  margin: 0; padding: 18px 22px 18px 42px; border-radius: 12px;
+  background: #0f0f0f; border: 1px solid rgba(255, 255, 255, 0.08); border-left: 3px solid #c9a24b;
+  display: grid; gap: 10px;
+}
+.tm-policy li { list-style: disc; padding-left: 4px; color: rgba(255, 255, 255, 0.86); font-size: 15px; line-height: 1.65; }
+.tm-policy li::marker { color: #c9a24b; }
+.tm-policy p { color: rgba(255, 255, 255, 0.86); font-size: 15px; line-height: 1.7; }
+.tm-policy a { color: #ecd59f; text-decoration: underline; text-underline-offset: 3px; }
+
+/* App setup guide: gold accents instead of the panel blue (buttons, step badges, tour progress). */
+.tm-guide {
+  --primary: #c9a24b; --primary-foreground: #141414; --primary-soft: rgba(201, 162, 75, 0.14);
+  --color-primary: #c9a24b; --color-primary-foreground: #141414; --color-primary-soft: rgba(201, 162, 75, 0.14);
+}
+.tm-guide .nav-active { background: rgba(201, 162, 75, 0.12) !important; box-shadow: inset 0 0 0 1px rgba(201, 162, 75, 0.4) !important; border-color: transparent !important; }
+.tm-guide .nav-active::before, .tm-guide .nav-active::after { display: none !important; }
+
+/* Text written as a small heading under an icon (Artist page "Key Points"): it's a paragraph, so it
+   reads in the body font at a comfortable size. */
+.tm-frame.tm-fresh.wp-site #main [data-col] > div > *:has(.wp-ico) + :is(h4, h5, h6) {
+  font-family: var(--tm-body, var(--wp-josefin)), system-ui, sans-serif !important;
+  font-size: 15px !important; font-weight: 400 !important; line-height: 1.65 !important;
+  letter-spacing: 0 !important; color: #3a3836 !important; margin-top: 14px !important;
+}
+
+/* Tablets: four-across columns (25%) are too narrow, show them two per row; buttons never break. */
+@media (min-width: 768px) and (max-width: 1023px) {
+  .tm-frame.tm-fresh.wp-site #main [data-col]:is([style*="--w:25%"], [style*="--w: 25%"], [style*="--w:24"], [style*="--w:20%"]) { --w: 50% !important; }
+}
+.tm-frame.tm-fresh.wp-site #main [data-col] a.inline-flex { white-space: nowrap; }
+
+/* Long-form text (legal pages: Privacy Policy, Deposit Policy…): a column with many paragraphs reads
+   left-aligned at a comfortable size, in a measured column, on every screen. */
+.tm-frame.tm-fresh.wp-site #main [data-col] > div:has(> :is(p, ul, ol):nth-of-type(8)) {
+  text-align: left !important; max-width: 780px; margin-inline: auto;
+}
+.tm-frame.tm-fresh.wp-site #main [data-col] > div:has(> :is(p, ul, ol):nth-of-type(8)) :is(p, li) {
+  text-align: left !important; font-size: 15px !important; line-height: 1.7 !important;
+}
+.tm-frame.tm-fresh.wp-site #main [data-col] > div:has(> :is(p, ul, ol):nth-of-type(8)) :is(h1, h2, h3, h4, h5, h6) { text-align: left !important; }
+/* …and the same when the whole document is one paragraph broken into lines (imported legal pages). */
+.tm-frame.tm-fresh.wp-site #main [data-col] p:has(> br:nth-of-type(12)) {
+  text-align: left !important; max-width: 780px; margin-inline: auto !important;
+  font-size: 15px !important; line-height: 1.8 !important; color: #3a3836;
+}
+.tm-frame.tm-fresh.wp-site #main [data-col] p:has(> br:nth-of-type(12)) strong { color: #161616; font-weight: 700; }
+
+/* ── Artist page (and any page built the same way), desktop polish ── */
+/* A video followed by a title: room between them. */
+.tm-frame.tm-fresh.wp-site #main [data-col] > div > div:has(> video) { margin-bottom: clamp(32px, 4vw, 64px) !important; }
+/* An intro paragraph under a centred full-width title reads centred, in a measured column. */
+.tm-frame.tm-fresh.wp-site #main [data-col]:is([style*="--w:99"], [style*="--w:100%"]) > div > h2[style*="text-align:center"] + p {
+  text-align: center !important; max-width: 860px; margin-inline: auto !important; font-size: clamp(15px, 1.2vw, 18px) !important; line-height: 1.7 !important; color: #3a3836 !important;
+}
+/* Icon points (Key Points) in a plain row: each one a white card (rows that already are a panel, like
+   Ink Lover's, are left alone), icon chip in gold instead of the old blue. */
+.tm-frame.tm-fresh.wp-site #main [data-row]:not([style*="background"]) > [data-col] > div:has(> *:first-child .wp-ico):has(> :is(h4, h5, h6)) {
+  height: 100%; background: #fff !important; border: 1px solid rgba(0, 0, 0, 0.07); border-radius: 16px;
+  padding: 28px 26px !important; box-shadow: 0 10px 30px -18px rgba(0, 0, 0, 0.35);
+}
+.tm-frame.tm-fresh.wp-site #main [data-row]:not([style*="background"]) > [data-col] > div > *:first-child span[style*="47, 124, 255"][style*="border-radius"] {
+  background-color: rgba(201, 162, 75, 0.14) !important; color: #a07c2a !important;
+}
+.tm-frame.tm-fresh.wp-site #main [style*="solid rgb(47, 124, 255)"] { border-top-color: rgba(160, 124, 42, 0.55) !important; }
+.tm-frame.tm-fresh.wp-site #main .wp-ico[style*="color:rgb(47, 124, 255)"] { color: #a07c2a !important; }
+
+/* Numbered feature cards (number | text | picture): every row a card, including the first one that was
+   saved without a background, with air between cards and very tall
+   pictures trimmed so a card doesn't leave a big empty block beside the text. */
+.tm-frame.tm-fresh.wp-site #main [data-row]:has(> [data-col][style*="--w:10%"]):has(> [data-col][style*="--w:50%"]) {
+  background-color: rgb(246, 246, 245) !important; border: 1px solid rgb(214, 214, 214) !important; border-radius: 18px;
+  padding-top: clamp(20px, 3.2vw, 44px) !important; padding-bottom: clamp(20px, 3.2vw, 44px) !important;
+  margin-bottom: clamp(16px, 2vw, 28px) !important; box-shadow: 0 14px 40px -28px rgba(0, 0, 0, 0.45);
+}
+.tm-frame.tm-fresh.wp-site #main [data-row]:has(> [data-col][style*="--w:10%"]):has(> [data-col][style*="--w:50%"]) > [data-col][style*="--w:40%"] { justify-content: flex-start; }
+.tm-frame.tm-fresh.wp-site #main [data-row]:has(> [data-col][style*="--w:10%"]):has(> [data-col][style*="--w:50%"]) > [data-col][style*="--w:50%"] img {
+  max-height: 470px; object-fit: cover; object-position: center top;
+}
+
+/* Picture cards with a title, text and button (Mandatory Items): one white card holding everything,
+   picture edge to edge on top, button at the bottom so a row of cards lines up. */
+.tm-frame.tm-fresh.wp-site #main [data-col] > div:has(> figure:first-child + :is(h3, h4)):has(> p):has(a.inline-flex) {
+  display: flex; flex-direction: column; height: 100%;
+  background: #fff !important; border: 1px solid rgba(0, 0, 0, 0.08); border-radius: 16px; overflow: hidden;
+  box-shadow: 0 12px 32px -20px rgba(0, 0, 0, 0.4); padding: 0 0 22px !important;
+}
+.tm-frame.tm-fresh.wp-site #main [data-col] > div:has(> figure:first-child + :is(h3, h4)):has(> p):has(a.inline-flex) > figure img {
+  width: 100% !important; max-width: 100% !important; aspect-ratio: 4 / 3; object-fit: cover; border: 0 !important; border-radius: 0 !important;
+}
+.tm-frame.tm-fresh.wp-site #main [data-col] > div:has(> figure:first-child + :is(h3, h4)):has(> p):has(a.inline-flex) > :not(figure) { padding-inline: 22px; }
+.tm-frame.tm-fresh.wp-site #main [data-col] > div:has(> figure:first-child + :is(h3, h4)):has(> p):has(a.inline-flex) > :is(h3, h4) { margin-top: 20px !important; margin-bottom: 8px !important; }
+.tm-frame.tm-fresh.wp-site #main [data-col] > div:has(> figure:first-child + :is(h3, h4)):has(> p):has(a.inline-flex) > p { font-size: 15px !important; line-height: 1.65 !important; color: #4a4744 !important; }
+.tm-frame.tm-fresh.wp-site #main [data-col] > div:has(> figure:first-child + :is(h3, h4)):has(> p):has(a.inline-flex) > div:has(a.inline-flex) { margin-top: auto !important; padding-top: 16px; }
+
+/* An empty trailing section (nothing inside its container) adds no space. */
+.tm-frame.tm-fresh.wp-site #main > section:not([style*="background-image"]):not(:has(> div > *)) { display: none !important; }
+/* Numbered feature cards on phones: same inner gutter as the other cards (the first card has no saved
+   background, so the generic card-row rule missed it). On tablets: number and text across the top, the
+   picture full width below, instead of a squeezed text column. */
+@media (max-width: 767px) {
+  .tm-frame.tm-fresh.wp-site #main [data-row]:has(> [data-col][style*="--w:10%"]):has(> [data-col][style*="--w:50%"]) { padding-left: 4px !important; padding-right: 4px !important; }
+  .tm-frame.tm-fresh.wp-site #main [data-row]:has(> [data-col][style*="--w:10%"]):has(> [data-col][style*="--w:50%"]) > [data-col] > div { padding-left: 16px !important; padding-right: 16px !important; }
+}
+@media (min-width: 768px) and (max-width: 1023px) {
+  .tm-frame.tm-fresh.wp-site #main [data-row]:has(> [data-col][style*="--w:10%"]):has(> [data-col][style*="--w:50%"]) > [data-col][style*="--w:10%"] { --w: 12% !important; }
+  .tm-frame.tm-fresh.wp-site #main [data-row]:has(> [data-col][style*="--w:10%"]):has(> [data-col][style*="--w:50%"]) > [data-col][style*="--w:40%"] { --w: 88% !important; }
+  .tm-frame.tm-fresh.wp-site #main [data-row]:has(> [data-col][style*="--w:10%"]):has(> [data-col][style*="--w:50%"]) > [data-col][style*="--w:50%"] { --w: 100% !important; padding-inline: 24px !important; }
+  .tm-frame.tm-fresh.wp-site #main [data-row]:has(> [data-col][style*="--w:10%"]):has(> [data-col][style*="--w:50%"]) > [data-col][style*="--w:50%"] img { width: 100% !important; max-width: 100% !important; max-height: 420px; }
+}
+/* Pictures stacked one under another (Artist "Key Reasons", plans, sales cycle): space between them and
+   the same width, so they read as a tidy column instead of touching blocks of different sizes. */
+.tm-frame.tm-fresh.wp-site #main [data-col] > div > figure + :is(figure, div:has(> .wp-ico)),
+.tm-frame.tm-fresh.wp-site #main [data-col] > div > div:has(> .wp-ico) + figure { margin-top: clamp(20px, 2.6vw, 36px) !important; }
+.tm-frame.tm-fresh.wp-site #main [data-col] > div:has(> figure ~ figure) > figure img {
+  width: min(100%, 820px) !important; max-width: 100% !important; height: auto !important; border-radius: 14px;
+  box-shadow: 0 14px 36px -24px rgba(0, 0, 0, 0.5);
+}
+.tm-frame.tm-fresh.wp-site #main [data-col] > div:has(> figure ~ figure) > figure > a { display: block; width: min(100%, 820px) !important; max-width: 100% !important; margin-inline: auto; }
+.tm-frame.tm-fresh.wp-site #main [data-col] > div:has(> figure ~ figure) > figure > a img { width: 100% !important; }

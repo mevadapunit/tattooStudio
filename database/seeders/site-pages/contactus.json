@@ -1,0 +1,295 @@
+{
+ "path": "/contactus",
+ "title": "Contact Us",
+ "docTitle": "Contact Us – Find Your Inspiration",
+ "hero": {
+  "title": "Contact Us",
+  "s": {
+   "backgroundColor": "rgb(103, 83, 233)",
+   "backgroundImage": "/wp-content/uploads/2025/02/Dark-Art-Photography.jpg",
+   "backgroundSize": "cover",
+   "backgroundPosition": "67% 31%",
+   "paddingTop": "100px",
+   "paddingLeft": "20px",
+   "paddingRight": "20px",
+   "color": "rgb(255, 255, 255)",
+   "overlay": "rgb(0, 0, 0)/0.6"
+  },
+  "ts": {
+   "color": "rgb(255, 255, 255)",
+   "fontFamily": "Yeseva One",
+   "fontSize": "60.8px",
+   "fontWeight": "400",
+   "lineHeight": "76.608px"
+  },
+  "h": 327
+ },
+ "blocks": [
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "8px",
+      "paddingBottom": "8px",
+      "paddingLeft": "8px",
+      "paddingRight": "8px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 40,
+       "v": "end",
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 8,
+       "align": "left",
+       "c": [
+        {
+         "t": "h",
+         "l": 6,
+         "html": "Contact Info",
+         "s": {
+          "color": "rgb(47, 124, 255)",
+          "fontFamily": "Yeseva One",
+          "fontSize": "14.4px",
+          "fontWeight": "400",
+          "lineHeight": "20.16px",
+          "letterSpacing": "1px",
+          "textTransform": "uppercase"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "h",
+         "l": 2,
+         "html": "Let’s Chat",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontFamily": "Yeseva One",
+          "fontSize": "48px",
+          "fontWeight": "400",
+          "lineHeight": "54.864px"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "Get in touch with us to discuss your design needs.",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "t": "col",
+       "w": 30,
+       "v": "end",
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 8,
+       "align": "center",
+       "c": [
+        {
+         "t": "iconlist",
+         "items": [
+          {
+           "html": "951-415-5054"
+          },
+          {
+           "html": "info@tattoome.net"
+          },
+          {
+           "html": "623 W PCH Unit H, Long Beach CA 90806"
+          }
+         ],
+         "s": {
+          "color": "rgb(13, 13, 13)"
+         },
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "t": "col",
+       "w": 30,
+       "v": "end",
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 8,
+       "align": "center",
+       "c": [
+        {
+         "t": "iconlist",
+         "items": [
+          {
+           "html": "Facebook",
+           "href": "https://www.facebook.com/profile.php?id=61573123924891"
+          },
+          {
+           "html": "YouTube",
+           "href": "https://www.youtube.com/@TattooMeApp"
+          },
+          {
+           "html": "Instagram",
+           "href": "https://www.instagram.com/tattoome_app/"
+          }
+         ],
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontWeight": "600",
+          "lineHeight": "24px"
+         },
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "section",
+   "boxed": true,
+   "s": {
+    "backgroundColor": "rgb(217, 231, 255)",
+    "color": "rgb(13, 13, 13)"
+   },
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "boxShadow": "rgba(0, 0, 0, 0.16) 0px 19px 38px 0px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 50,
+       "v": "end",
+       "s": {
+        "backgroundColor": "rgb(255, 255, 255)",
+        "backgroundImage": "/wp-content/uploads/2025/02/kubio-image-440.png",
+        "backgroundSize": "cover",
+        "backgroundPosition": "50% 50%"
+       },
+       "pad": 0,
+       "align": "center",
+       "c": []
+      },
+      {
+       "t": "col",
+       "w": 50,
+       "v": "end",
+       "s": {
+        "backgroundColor": "rgb(255, 255, 255)",
+        "paddingTop": "30px",
+        "paddingBottom": "30px",
+        "paddingLeft": "30px",
+        "paddingRight": "30px"
+       },
+       "pad": 0,
+       "align": "left",
+       "c": [
+        {
+         "t": "h",
+         "l": 3,
+         "html": "Contact me",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontFamily": "Yeseva One",
+          "fontSize": "28.8px",
+          "fontWeight": "700",
+          "lineHeight": "36px"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "widget",
+         "kind": "contact",
+         "fields": [
+          {
+           "name": "wpforms[fields][6]",
+           "type": "text",
+           "label": ""
+          },
+          {
+           "name": "wpforms[fields][1][first]",
+           "type": "text",
+           "label": "First",
+           "required": true
+          },
+          {
+           "name": "wpforms[fields][1][last]",
+           "type": "text",
+           "label": "Last",
+           "required": true
+          },
+          {
+           "name": "wpforms[fields][4]",
+           "type": "text",
+           "label": "Email or or"
+          },
+          {
+           "name": "wpforms[fields][5]",
+           "type": "text",
+           "label": "Phone"
+          },
+          {
+           "name": "wpforms[fields][2]",
+           "type": "email",
+           "label": "Email *",
+           "required": true
+          },
+          {
+           "name": "wpforms[fields][3]",
+           "type": "textarea",
+           "label": "Comment or Message"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "unknown": []
+}

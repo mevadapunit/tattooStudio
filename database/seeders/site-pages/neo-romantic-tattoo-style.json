@@ -1,0 +1,114 @@
+{
+ "path": "/neo-romantic-tattoo-style",
+ "title": "Neo-Romantic Tattoo Style",
+ "docTitle": "Neo-Romantic Tattoo Style – Find Your Inspiration",
+ "hero": {
+  "title": "Neo-Romantic Tattoo Style",
+  "s": {
+   "backgroundColor": "rgb(103, 83, 233)",
+   "backgroundImage": "/wp-content/uploads/2025/02/Dark-Art-Photography.jpg",
+   "backgroundSize": "cover",
+   "backgroundPosition": "67% 31%",
+   "paddingTop": "100px",
+   "paddingLeft": "20px",
+   "paddingRight": "20px",
+   "color": "rgb(255, 255, 255)",
+   "overlay": "rgb(0, 0, 0)/0.6"
+  },
+  "ts": {
+   "color": "rgb(255, 255, 255)",
+   "fontFamily": "Yeseva One",
+   "fontSize": "60.8px",
+   "fontWeight": "400",
+   "lineHeight": "76.608px"
+  },
+  "h": 327
+ },
+ "blocks": [
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 100,
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "p",
+         "html": "Neo-Romantic tattoos are a modern tribute to emotion, beauty, and the timeless power of storytelling. This style draws inspiration from the Romantic art and literary movement of the 18th and 19th centuries — where passion, melancholy, nature, and personal expression took center stage. In its modern tattoo form, it channels that same spirit through soft lines, dreamy compositions, and an emphasis on mood over realism.<br>Neo-Romantic tattoos feel poetic. They are filled with longing, mystery, symbolism, and soul. You might see a delicate face turned toward a storm, a flower blooming from a wound, or a figure surrounded by the quiet glow of the moon. These tattoos are not about loud statements. They are about subtle impact, personal depth, and intimate storytelling.",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/06/NeoRomantic-2.png",
+         "w": 432,
+         "h": 432,
+         "alt": "",
+         "dw": 432,
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br><br>Visually, the style blends realism with illustrative and painterly elements. Artists often use soft shading, flowing lines, and graceful composition to guide the viewer’s eye across the piece. The goal is to evoke emotion — not just with the subject matter, but with the atmosphere created by the tattoo itself.<br>Subjects often include portraits, romantic or tragic figures, flowing fabric, weathered hands, celestial bodies, birds, wilted flowers, or surreal dream-like scenes. Symbolism is essential. Every element represents something felt — love, loss, beauty, fragility, hope, or transformation.<br><br>Color is used with sensitivity. Many Neo-Romantic tattoos are done in black and gray to emphasize mood and shadow. Others introduce soft washes of muted color — dusty roses, faded blues, antique gold, and pale skin tones — that feel like oil paintings or faded photographs. Highlights are placed carefully to create softness and glow, rather than sharp contrast.<br>Composition is usually elegant and balanced. These tattoos are often placed on parts of the body where flow and movement can enhance the storytelling — the ribs, back, chest, forearm, or thigh. Larger compositions allow for layered imagery and symbolic depth, while smaller pieces can still carry powerful emotion in a single moment.",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/06/NeoRomantic-3.png",
+         "w": 432,
+         "h": 432,
+         "alt": "",
+         "dw": 432,
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br><br>This style is ideal for clients who want their tattoos to feel like visual poetry. It speaks to artists, writers, romantics, and those with a love for subtlety, softness, and inner emotion. It is deeply personal and often meditative, inviting quiet reflection rather than attention.<br><br>A Neo-Romantic tattoo is a whisper to the soul. It is a memory, a feeling, a vision caught in time — inked with intention and guided by the heart.",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "unknown": []
+}

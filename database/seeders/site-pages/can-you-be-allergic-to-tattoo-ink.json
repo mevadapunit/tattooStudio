@@ -1,0 +1,72 @@
+{
+ "path": "/can-you-be-allergic-to-tattoo-ink",
+ "title": "Can you be allergic to tattoo ink?",
+ "docTitle": "Can you be allergic to tattoo ink? – Find Your Inspiration",
+ "hero": {
+  "title": "Can you be allergic to tattoo ink?",
+  "s": {
+   "backgroundColor": "rgb(103, 83, 233)",
+   "backgroundImage": "/wp-content/uploads/2025/02/Dark-Art-Photography.jpg",
+   "backgroundSize": "cover",
+   "backgroundPosition": "67% 31%",
+   "paddingTop": "100px",
+   "paddingLeft": "20px",
+   "paddingRight": "20px",
+   "color": "rgb(255, 255, 255)",
+   "overlay": "rgb(0, 0, 0)/0.6"
+  },
+  "ts": {
+   "color": "rgb(255, 255, 255)",
+   "fontFamily": "Yeseva One",
+   "fontSize": "60.8px",
+   "fontWeight": "400",
+   "lineHeight": "76.608px"
+  },
+  "h": 327
+ },
+ "blocks": [
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 100,
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "p",
+         "html": "<strong>⚠️ Can You Be Allergic to Tattoo Ink?</strong><br><strong>Signs and Symptoms to Watch Out For</strong><br>While tattooing is generally safe when done by professionals, some individuals can have allergic reactions to certain pigments or ingredients in tattoo ink. Knowing the signs early can help you respond quickly and avoid serious skin issues.<br>🔴 <strong>Common Allergen: Red Ink<br></strong> Red ink is the most frequently reported cause of tattoo allergies. It often contains mercury sulfide or other metallic compounds that can trigger skin irritation or an immune response. Other bright pigments like yellow, green, and blue can also be problematic in rare cases.<br>💥 <strong>Immediate Reactions<br></strong> Allergic symptoms can show up during or shortly after getting a tattoo. These may include redness, swelling, itchiness, rashes, or small bumps around the tattooed area. In some cases, the skin may feel hot or painful to the touch.<br>⏳ <strong>Delayed Reactions<br></strong> Some allergic responses occur weeks, months, or even years after the tattoo is healed. These reactions might include scaly patches, raised bumps, or inflammation that flares up randomly. Certain inks can become reactive when exposed to sunlight or heat.<br>🚨 <strong>Serious Signs to Watch For<br></strong> If you notice intense swelling, oozing, pus, fever, or difficulty breathing, seek medical help immediately. These symptoms could indicate a more severe allergic or infectious reaction that requires urgent treatment.<br>🧪 <strong>Preventative Measures<br></strong> Always consult with your tattoo artist about the ink they use, especially if you have sensitive skin or known allergies. A patch test on a small area can help determine if your skin will react to a specific pigment before committing to a full design.<br>Understanding your body’s response to ink is crucial for a safe and comfortable tattoo experience.",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "unknown": []
+}

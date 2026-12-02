@@ -1,0 +1,930 @@
+{
+ "path": "/scratchers-2",
+ "title": "Apprentice",
+ "docTitle": "Apprentice – Find Your Inspiration",
+ "hero": {
+  "title": "Apprentice",
+  "s": {
+   "backgroundColor": "rgb(103, 83, 233)",
+   "backgroundImage": "/wp-content/uploads/2025/02/Dark-Art-Photography.jpg",
+   "backgroundSize": "cover",
+   "backgroundPosition": "67% 31%",
+   "paddingTop": "100px",
+   "paddingLeft": "20px",
+   "paddingRight": "20px",
+   "color": "rgb(255, 255, 255)",
+   "overlay": "rgb(0, 0, 0)/0.6"
+  },
+  "ts": {
+   "color": "rgb(255, 255, 255)",
+   "fontFamily": "Yeseva One",
+   "fontSize": "60.8px",
+   "fontWeight": "400",
+   "lineHeight": "76.608px"
+  },
+  "h": 327
+ },
+ "blocks": [
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 80,
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "p",
+         "html": "At TattooMe we are here to educate and inform both Customers and Artists alike.  We have compiled an extensive set of guides to help you on your journey.",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontSize": "19.2px",
+          "fontWeight": "400",
+          "lineHeight": "28.8px"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "We have joined forces with <a href=\"https://learn.tattooing101.com/artist-accelerator-salespage-1\" style=\"color:rgb(47, 124, 255);text-decoration:none;font-weight:600\">tattooing101.com</a> to provide you the education needed to be a successful Artist",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 33.3,
+       "s": {
+        "backgroundColor": "rgba(204, 204, 204, 0.2)",
+        "borderRadius": "6px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/03/tatFAQ1-1.jpg",
+         "w": 686,
+         "h": 446,
+         "alt": "",
+         "dw": 381,
+         "radius": "6px",
+         "align": "center",
+         "href": "/scratchers",
+         "target": "_blank",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "row",
+         "justify": "center",
+         "items": "stretch",
+         "gap": 0,
+         "c": [
+          {
+           "t": "col",
+           "w": 100,
+           "s": {
+            "paddingTop": "30px",
+            "paddingBottom": "30px",
+            "paddingLeft": "30px",
+            "paddingRight": "30px"
+           },
+           "pad": 0,
+           "align": "left",
+           "c": [
+            {
+             "t": "h",
+             "l": 4,
+             "html": "Tattoo FAQ for Scratchers",
+             "s": {
+              "color": "rgb(13, 13, 13)",
+              "fontFamily": "Yeseva One",
+              "fontSize": "22.4px",
+              "fontWeight": "400",
+              "lineHeight": "31.36px"
+             },
+             "m": [
+              0,
+              20
+             ]
+            },
+            {
+             "t": "buttons",
+             "items": [
+              {
+               "label": "Read more",
+               "icon": {
+                "svg": "<svg version=\"1.1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" viewBox=\"0 0 512 545.5\"><path d=\"M145.5 108.5l168 168L325 288l-11.5 11.5-168 168-22.5-23L279.5 288 123 131.5zm112 0l168 168L437 288l-11.5 11.5-168 168-22.5-23L391.5 288 235 131.5z\"></path></svg>",
+                "size": 15,
+                "h": 16,
+                "color": "rgb(153, 153, 153)"
+               },
+               "iconAfter": true,
+               "href": "/scratchers",
+               "target": "_blank",
+               "s": {
+                "color": "rgb(153, 153, 153)",
+                "fontWeight": "600",
+                "lineHeight": "24px"
+               }
+              }
+             ],
+             "align": "normal",
+             "link": true,
+             "m": [
+              0,
+              0
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "t": "col",
+       "w": 33.3,
+       "s": {
+        "backgroundColor": "rgba(204, 204, 204, 0.2)",
+        "borderRadius": "6px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/03/tattooarmexercice-1.jpg",
+         "w": 686,
+         "h": 446,
+         "alt": "",
+         "dw": 381,
+         "radius": "6px",
+         "align": "center",
+         "href": "/arm-exercises-for-tattoo-artists",
+         "target": "_blank",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "row",
+         "justify": "center",
+         "items": "stretch",
+         "gap": 0,
+         "c": [
+          {
+           "t": "col",
+           "w": 100,
+           "s": {
+            "paddingTop": "30px",
+            "paddingBottom": "30px",
+            "paddingLeft": "30px",
+            "paddingRight": "30px"
+           },
+           "pad": 0,
+           "align": "left",
+           "c": [
+            {
+             "t": "h",
+             "l": 4,
+             "html": "Necessary Arm Exercises",
+             "s": {
+              "color": "rgb(13, 13, 13)",
+              "fontFamily": "Yeseva One",
+              "fontSize": "22.4px",
+              "fontWeight": "400",
+              "lineHeight": "31.36px"
+             },
+             "m": [
+              0,
+              20
+             ]
+            },
+            {
+             "t": "buttons",
+             "items": [
+              {
+               "label": "Read more",
+               "icon": {
+                "svg": "<svg version=\"1.1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" viewBox=\"0 0 512 545.5\"><path d=\"M145.5 108.5l168 168L325 288l-11.5 11.5-168 168-22.5-23L279.5 288 123 131.5zm112 0l168 168L437 288l-11.5 11.5-168 168-22.5-23L391.5 288 235 131.5z\"></path></svg>",
+                "size": 15,
+                "h": 16,
+                "color": "rgb(153, 153, 153)"
+               },
+               "iconAfter": true,
+               "href": "/arm-exercises-for-tattoo-artists",
+               "s": {
+                "color": "rgb(153, 153, 153)",
+                "fontWeight": "600",
+                "lineHeight": "24px"
+               }
+              }
+             ],
+             "align": "normal",
+             "link": true,
+             "m": [
+              0,
+              0
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "t": "col",
+       "w": 33.3,
+       "s": {
+        "backgroundColor": "rgba(204, 204, 204, 0.2)",
+        "borderRadius": "6px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/03/tattooLearn-1.jpg",
+         "w": 686,
+         "h": 446,
+         "alt": "",
+         "dw": 381,
+         "radius": "6px",
+         "align": "center",
+         "href": "/start-drawing",
+         "target": "_blank",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "row",
+         "justify": "center",
+         "items": "stretch",
+         "gap": 0,
+         "c": [
+          {
+           "t": "col",
+           "w": 100,
+           "s": {
+            "paddingTop": "30px",
+            "paddingBottom": "30px",
+            "paddingLeft": "30px",
+            "paddingRight": "30px"
+           },
+           "pad": 0,
+           "align": "left",
+           "c": [
+            {
+             "t": "h",
+             "l": 4,
+             "html": "How To Start Drawing",
+             "s": {
+              "color": "rgb(13, 13, 13)",
+              "fontFamily": "Yeseva One",
+              "fontSize": "22.4px",
+              "fontWeight": "400",
+              "lineHeight": "31.36px"
+             },
+             "m": [
+              0,
+              20
+             ]
+            },
+            {
+             "t": "buttons",
+             "items": [
+              {
+               "label": "Read more",
+               "icon": {
+                "svg": "<svg version=\"1.1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" viewBox=\"0 0 512 545.5\"><path d=\"M145.5 108.5l168 168L325 288l-11.5 11.5-168 168-22.5-23L279.5 288 123 131.5zm112 0l168 168L437 288l-11.5 11.5-168 168-22.5-23L391.5 288 235 131.5z\"></path></svg>",
+                "size": 15,
+                "h": 16,
+                "color": "rgb(153, 153, 153)"
+               },
+               "iconAfter": true,
+               "href": "/start-drawing",
+               "s": {
+                "color": "rgb(153, 153, 153)",
+                "fontWeight": "600",
+                "lineHeight": "24px"
+               }
+              }
+             ],
+             "align": "normal",
+             "link": true,
+             "m": [
+              0,
+              0
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 33.3,
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/03/Link_ArtistAccelerator2.png",
+         "w": 536,
+         "h": 322,
+         "alt": "",
+         "dw": 351,
+         "align": "center",
+         "href": "https://tattooing101.com/online-tattoo-courses/",
+         "target": "_blank",
+         "cap": "Start Learning to be a Tattoo Artist",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "t": "col",
+       "w": 33.3,
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/03/Link_TattooForum2.png",
+         "w": 533,
+         "h": 323,
+         "alt": "",
+         "dw": 351,
+         "align": "center",
+         "href": "https://tattooing101.com/forums/",
+         "target": "_blank",
+         "cap": "Tattoo Forum",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "t": "col",
+       "w": 33.3,
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/03/Link_AI-GeneratedArt.png",
+         "w": 466,
+         "h": 304,
+         "alt": "",
+         "dw": 351,
+         "align": "center",
+         "href": "https://tattooing101.com/news/ai-generated-art-how-will-it-affect-tattoo-artists/",
+         "target": "_blank",
+         "cap": "AI Generated Art",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 33.3,
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/03/Link_NewTechnology.png",
+         "w": 530,
+         "h": 310,
+         "alt": "",
+         "dw": 351,
+         "align": "center",
+         "href": "https://tattooing101.com/news/how-new-technology-is-helping-tattoo-artists/",
+         "target": "_blank",
+         "cap": "How New Technology Is helping Artists",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "t": "col",
+       "w": 33.3,
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/03/Link_LifeOfATattooArtist.png",
+         "w": 525,
+         "h": 317,
+         "alt": "",
+         "dw": 351,
+         "align": "center",
+         "href": "https://tattooing101.com/news/life-of-a-tattoo-artist/",
+         "target": "_blank",
+         "cap": "Life of a Tattoo Artist",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "t": "col",
+       "w": 33.3,
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/03/Link_Threats.png",
+         "w": 529,
+         "h": 309,
+         "alt": "",
+         "dw": 351,
+         "align": "center",
+         "href": "https://tattooing101.com/news/tattoo-industry-threats/",
+         "target": "_blank",
+         "cap": "Threats to the Tattoo Industry",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 33.3,
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/03/Link_JobForArtisticPeople.png",
+         "w": 523,
+         "h": 313,
+         "alt": "",
+         "dw": 351,
+         "align": "center",
+         "href": "https://tattooing101.com/entrepreneurship/guide-to-the-best-jobs-for-artistic-people/",
+         "target": "_blank",
+         "cap": "Jobs for Artistic People",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "t": "col",
+       "w": 33.3,
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/03/Link_Scholarship.png",
+         "w": 520,
+         "h": 303,
+         "alt": "",
+         "dw": 351,
+         "align": "center",
+         "href": "https://tattooing101.com/news/tattooing-101-scholarship-program/",
+         "target": "_blank",
+         "cap": "Scholarship Program",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "t": "col",
+       "w": 33.3,
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/03/Link_InksBanned.png",
+         "w": 527,
+         "h": 326,
+         "alt": "",
+         "dw": 351,
+         "align": "center",
+         "href": "https://tattooing101.com/news/are-tattoo-inks-being-banned-in-the-uk/",
+         "target": "_blank",
+         "cap": "Inks Being Banned in the UK",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 33.3,
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/03/Link_laser.png",
+         "w": 548,
+         "h": 307,
+         "alt": "",
+         "dw": 351,
+         "align": "center",
+         "href": "https://tattooing101.com/news/hurts-so-good-the-strange-world-of-laser-tattoos/",
+         "target": "_blank",
+         "cap": "Laser Tattoo",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "t": "col",
+       "w": 33.3,
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/03/Link_TrashPolka.png",
+         "w": 525,
+         "h": 314,
+         "alt": "",
+         "dw": 351,
+         "align": "center",
+         "href": "https://tattooing101.com/learn/styles/trash-polka/",
+         "target": "_blank",
+         "cap": "Trash Polka",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "t": "col",
+       "w": 33.3,
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/03/Link_SyntheticSkin.png",
+         "w": 524,
+         "h": 310,
+         "alt": "",
+         "dw": 351,
+         "align": "center",
+         "href": "https://tattooing101.com/tattoo-facts/everything-you-never-knew-about-synthetic-skin-for-tattoos/",
+         "target": "_blank",
+         "cap": "Synthetic Skin",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 33.3,
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/03/Link_Robot.png",
+         "w": 526,
+         "h": 312,
+         "alt": "",
+         "dw": 351,
+         "align": "center",
+         "href": "https://tattooing101.com/news/robot-tattooing-the-future-of-ink/",
+         "target": "_blank",
+         "cap": "Robot Tattooing",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "t": "col",
+       "w": 33.3,
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/03/Link_contaminated.png",
+         "w": 533,
+         "h": 322,
+         "alt": "",
+         "dw": 351,
+         "align": "center",
+         "href": "https://tattooing101.com/tattoo-facts/contaminated-ink-devastates-tattoo-industry/",
+         "target": "_blank",
+         "cap": "Contaminated Ink",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "t": "col",
+       "w": 33.3,
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/03/Link_dontCopy.png",
+         "w": 527,
+         "h": 323,
+         "alt": "",
+         "dw": 351,
+         "align": "center",
+         "href": "https://tattooing101.com/learn/business/the-tricky-world-of-tattoo-copying/",
+         "target": "_blank",
+         "cap": "Don’t Copy",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "unknown": []
+}

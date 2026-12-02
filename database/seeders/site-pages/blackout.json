@@ -1,0 +1,114 @@
+{
+ "path": "/blackout",
+ "title": "Blackout",
+ "docTitle": "Blackout – Find Your Inspiration",
+ "hero": {
+  "title": "Blackout",
+  "s": {
+   "backgroundColor": "rgb(103, 83, 233)",
+   "backgroundImage": "/wp-content/uploads/2025/02/Dark-Art-Photography.jpg",
+   "backgroundSize": "cover",
+   "backgroundPosition": "67% 31%",
+   "paddingTop": "100px",
+   "paddingLeft": "20px",
+   "paddingRight": "20px",
+   "color": "rgb(255, 255, 255)",
+   "overlay": "rgb(0, 0, 0)/0.6"
+  },
+  "ts": {
+   "color": "rgb(255, 255, 255)",
+   "fontFamily": "Yeseva One",
+   "fontSize": "60.8px",
+   "fontWeight": "400",
+   "lineHeight": "76.608px"
+  },
+  "h": 327
+ },
+ "blocks": [
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 100,
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "p",
+         "html": "Blackout tattoos are among the boldest and most visually powerful forms of body art. Built entirely from solid black ink, this style makes a strong statement both artistically and symbolically. Whether used for coverage, contrast, or pure expression, blackout tattoos transform the body into a striking canvas of negative space and monochrome intensity.",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/06/Blackout-2.png",
+         "w": 432,
+         "h": 432,
+         "alt": "",
+         "dw": 432,
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br>This style involves covering large areas of skin with solid black pigment. While some designs are purely filled-in sections of black, many modern blackout pieces incorporate detailed patterns, geometric elements, optical illusions, and negative space techniques. The result is often dramatic, architectural, and impossible to ignore.<br><br>Originally, blackout tattoos were sometimes used to cover old work or scars. But over time, they evolved into a full-fledged aesthetic with their own philosophy and beauty. Today, blackout is seen as a form of minimalist rebellion — a commitment to contrast, clarity, and pure design.<br>Some artists push this even further by integrating tribal inspiration, mandala outlines, dotwork fades, or stark cutouts into the solid black base. Others create intricate negative space designs, where untouched skin becomes part of the artwork, highlighted by the dense black surrounding it. In this way, blackout is not just about removing or hiding — it is about reshaping and redefining.<br><br>Blackout tattoos demand technical mastery. Achieving a smooth, even field of solid black ink requires precision, patience, and the ability to control saturation over a wide area of skin. The skin must be treated carefully to avoid overworking, and healing needs to be closely managed to preserve the richness of the pigment.<br>Because of their intensity and scale, blackout tattoos are typically done over multiple sessions. The experience can be physically and mentally demanding for both the artist and the client, but the final result is powerful and deeply personal.<br><br>This style is not for the faint of heart. It is often chosen by people who want their body art to reflect strength, transformation, or a clean break from the past. It represents letting go, starting over, or fully committing to a specific aesthetic. For others, it is simply about the beauty of pure form and deep contrast.",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/06/Blackout-3.png",
+         "w": 432,
+         "h": 432,
+         "alt": "",
+         "dw": 432,
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "<br><br>Blackout tattoos are bold, unapologetic, and transformative. They challenge the idea of what a tattoo should be and embrace the power of simplicity taken to its most extreme form. For those who dare, it is a style that leaves a lasting impression — visually, symbolically, and emotionally.",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "unknown": []
+}

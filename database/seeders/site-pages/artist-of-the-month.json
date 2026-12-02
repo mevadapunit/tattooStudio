@@ -1,0 +1,217 @@
+{
+ "path": "/artist-of-the-month",
+ "title": "Artist Of The Month",
+ "docTitle": "Artist Of The Month – Find Your Inspiration",
+ "hero": {
+  "title": "Artist Of The Month",
+  "s": {
+   "backgroundColor": "rgb(103, 83, 233)",
+   "backgroundImage": "/wp-content/uploads/2025/02/Dark-Art-Photography.jpg",
+   "backgroundSize": "cover",
+   "backgroundPosition": "67% 31%",
+   "paddingTop": "100px",
+   "paddingLeft": "20px",
+   "paddingRight": "20px",
+   "color": "rgb(255, 255, 255)",
+   "overlay": "rgb(0, 0, 0)/0.6"
+  },
+  "ts": {
+   "color": "rgb(255, 255, 255)",
+   "fontFamily": "Yeseva One",
+   "fontSize": "60.8px",
+   "fontWeight": "400",
+   "lineHeight": "76.608px"
+  },
+  "h": 327
+ },
+ "blocks": [
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 100,
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "section",
+   "boxed": true,
+   "c": [
+    {
+     "t": "row",
+     "justify": "center",
+     "items": "stretch",
+     "gap": 0,
+     "s": {
+      "paddingTop": "15px",
+      "paddingBottom": "15px",
+      "paddingLeft": "15px",
+      "paddingRight": "15px"
+     },
+     "c": [
+      {
+       "t": "col",
+       "w": 50,
+       "v": "center",
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "right",
+       "c": [
+        {
+         "t": "h",
+         "l": 2,
+         "html": "June 2026",
+         "s": {
+          "color": "rgb(13, 13, 13)",
+          "fontFamily": "Yeseva One",
+          "fontSize": "48px",
+          "fontWeight": "400",
+          "lineHeight": "54.864px"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "Los Angeles Top Tattoo Artist",
+         "s": {
+          "color": "rgb(47, 124, 255)",
+          "fontSize": "33px",
+          "fontWeight": "600",
+          "lineHeight": "55.2px",
+          "textShadow": "0 3px 6px rgba(0, 0, 0, 0.3)"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "Ebone Capone",
+         "s": {
+          "color": "rgb(47, 124, 255)",
+          "fontSize": "33px",
+          "fontWeight": "600",
+          "lineHeight": "55.2px",
+          "textShadow": "0 3px 6px rgba(0, 0, 0, 0.3)"
+         },
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "Founder <a href=\"https://www.instagram.com/unmrkd.la/\" style=\"color:rgb(47, 124, 255);text-decoration:none;font-weight:600\">@unmrkd.la</a>",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "p",
+         "html": "Personal <a href=\"https://www.instagram.com/unmrkd_ebone/\" style=\"color:rgb(47, 124, 255);text-decoration:none;font-weight:600\">@unmrkd_ebone</a>.",
+         "m": [
+          0,
+          0
+         ]
+        },
+        {
+         "t": "buttons",
+         "items": [
+          {
+           "label": "Follow On IG",
+           "href": "https://www.instagram.com/ebone.capone/",
+           "target": "_blank",
+           "s": {
+            "color": "rgb(255, 255, 255)",
+            "fontSize": "12px",
+            "fontWeight": "600",
+            "lineHeight": "12px",
+            "letterSpacing": "1px",
+            "textAlign": "center",
+            "textTransform": "uppercase",
+            "backgroundColor": "rgb(241, 124, 32)",
+            "border": "2px solid rgb(241, 124, 32)",
+            "borderRadius": "6px",
+            "padding": "12px 24px"
+           }
+          }
+         ],
+         "align": "normal",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "t": "col",
+       "w": 50,
+       "v": "center",
+       "s": {
+        "paddingTop": "15px",
+        "paddingBottom": "15px",
+        "paddingLeft": "15px",
+        "paddingRight": "15px"
+       },
+       "pad": 15,
+       "align": "center",
+       "c": [
+        {
+         "t": "img",
+         "src": "/wp-content/uploads/2025/07/ebone2.png",
+         "w": 327,
+         "h": 317,
+         "alt": "",
+         "dw": 327,
+         "radius": "6px",
+         "align": "center",
+         "m": [
+          0,
+          0
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "unknown": []
+}
